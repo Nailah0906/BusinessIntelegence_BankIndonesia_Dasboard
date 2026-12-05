@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import {
   Card,
   Bars,
@@ -18,6 +19,9 @@ export default function ArtistRelationships({
   const safeCollaborators = Array.isArray(collaborators)
     ? collaborators
     : data?.industry_artists?.top_collaborative ?? []
+  const safePopular = Array.isArray(data?.industry_artists?.top_popular)
+    ? data.industry_artists.top_popular
+    : []
 
   const sailorProfile = data?.q1_sailor?.profile ?? {}
   const sailorCollaborators = Array.isArray(data?.q1_sailor?.collaborators)
@@ -36,6 +40,40 @@ export default function ArtistRelationships({
   const notableWorksCount = Number(
     safeMeta?.notable_with_notoriety_date ?? 0
   )
+
+  // Gabungkan daftar artis unik untuk fitur pencarian & detail
+  const artistDirectory = Array.from(
+    new Map(
+      [...safeArtists, ...safeCollaborators, ...safePopular]
+        .filter((item) => item && item.id !== undefined)
+        .map((item) => [item.id, item])
+    ).values()
+  )
+
+  const [artistQuery, setArtistQuery] = useState('')
+  const [selectedArtistId, setSelectedArtistId] = useState(null)
+
+  const normalizedQuery = artistQuery.trim().toLowerCase()
+  const filteredDirectory = artistDirectory.filter((artist) => {
+    if (!normalizedQuery) return true
+    return (
+      String(artist.name || '').toLowerCase().includes(normalizedQuery) ||
+      String(artist.primary_genre || '').toLowerCase().includes(normalizedQuery)
+    )
+  })
+
+  const selectedArtist =
+    artistDirectory.find((artist) => artist.id === selectedArtistId) ??
+    filteredDirectory[0] ??
+    artistDirectory[0] ??
+    null
+
+  const handlePickArtistByName = (name) => {
+    const match = artistDirectory.find((artist) => artist.name === name)
+    if (match) {
+      setSelectedArtistId(match.id)
+    }
+  }
 
   return (
     <>
@@ -100,11 +138,87 @@ export default function ArtistRelationships({
         </Card>
       )}
 
-      {/* 3. Analisis Pengaruh & Kolaborasi Artis */}
+      {/* 3. Pencarian & Detail Artis */}
+      <div className="mt-4">
+        <Card
+          title="Artist Search & Detail"
+          sub="Search by artist name or genre, or click any bar below to inspect metrics."
+        >
+          <div className="toolbar mt-4">
+            <label className="search">
+              <Icon i={9} />
+              <input
+                aria-label="Search artist profile"
+                placeholder="Search artist or genre…"
+                value={artistQuery}
+                onChange={(e) => setArtistQuery(e.target.value)}
+              />
+            </label>
+
+            {artistQuery && (
+              <button onClick={() => setArtistQuery('')}>Clear</button>
+            )}
+          </div>
+
+          <div className="grid-cards mt-4">
+            <div className="details">
+              <div className="eyebrow">
+                MATCHING ARTISTS ({filteredDirectory.length})
+              </div>
+
+              {filteredDirectory.length > 0 ? (
+                filteredDirectory.slice(0, 8).map((artist) => (
+                  <button
+                    key={artist.id}
+                    onClick={() => setSelectedArtistId(artist.id)}
+                  >
+                    <strong>{artist.name}</strong>{' '}
+                    <span className="sub">· {artist.primary_genre}</span>
+                  </button>
+                ))
+              ) : (
+                <p className="empty">No artist matches that search.</p>
+              )}
+            </div>
+
+            <div className="details">
+              <div className="eyebrow">ARTIST DETAIL</div>
+
+              {selectedArtist ? (
+                <>
+                  <h2>{selectedArtist.name}</h2>
+                  <p className="sub">
+                    {selectedArtist.type} · {selectedArtist.primary_genre}
+                  </p>
+                  <p>
+                    Active period: {selectedArtist.debut_year ?? '—'}–
+                    {selectedArtist.latest_year ?? '—'}
+                  </p>
+                  <p>
+                    Total works: {selectedArtist.total_works ?? 0} (
+                    {selectedArtist.notable_works ?? 0} notable ·{' '}
+                    {selectedArtist.notable_rate ?? 0}%)
+                  </p>
+                  <p>
+                    Collaborators: {selectedArtist.collaborator_count ?? 0}
+                  </p>
+                  <p>
+                    Influenced others: {selectedArtist.influenced_others ?? 0}
+                  </p>
+                </>
+              ) : (
+                <p className="empty">Select an artist to inspect details.</p>
+              )}
+            </div>
+          </div>
+        </Card>
+      </div>
+
+      {/* 4. Analisis Pengaruh & Kolaborasi Artis */}
       <div className="grid-cards mt-4">
         <Card
           title="Top Influential Artists"
-          sub="Influenced others · top 10"
+          sub="Influenced others · top 10 (click to inspect)"
         >
           {safeArtists.length > 0 ? (
             <Bars
@@ -112,6 +226,7 @@ export default function ArtistRelationships({
                 String(artist.name),
                 Number(artist.influenced_others || 0),
               ])}
+              onPick={handlePickArtistByName}
             />
           ) : (
             <p className="empty">No matching artists found.</p>
@@ -120,7 +235,7 @@ export default function ArtistRelationships({
 
         <Card
           title="Top Collaborative Artists"
-          sub="Number of collaborators · top 10"
+          sub="Number of collaborators · top 10 (click to inspect)"
         >
           {safeCollaborators.length > 0 ? (
             <Bars
@@ -128,6 +243,7 @@ export default function ArtistRelationships({
                 String(artist.name),
                 Number(artist.collaborator_count || 0),
               ])}
+              onPick={handlePickArtistByName}
             />
           ) : (
             <p className="empty">No collaborator data available.</p>
