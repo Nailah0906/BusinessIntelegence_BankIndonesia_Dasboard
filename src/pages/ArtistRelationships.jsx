@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import SailorImpactSection from '../components/SailorImpactSection'
 import {
   Card,
   Bars,
@@ -298,6 +299,9 @@ export default function ArtistRelationships({
           )}
         </Card>
       </div>
+
+      {/* 5. Analisis Pengaruh & Dampak Kolaborator Sailor Shift */}
+      <SailorImpactSection sailorData={data?.q1_sailor} />
     </>
   )
 }
