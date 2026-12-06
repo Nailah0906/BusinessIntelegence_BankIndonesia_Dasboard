@@ -1,3 +1,4 @@
+
 import {
   Card,
   Bars,
@@ -84,17 +85,17 @@ export default function Overview({
                   ${nodeCounts
                     .map((x, i) => {
                       const start =
-                        nodeCounts
+                        (nodeCounts
                           .slice(0, i)
                           .reduce((s, a) => s + a[1], 0) /
-                        meta.total_nodes *
+                          meta.total_nodes) *
                         100
 
                       const end =
-                        nodeCounts
+                        (nodeCounts
                           .slice(0, i + 1)
                           .reduce((s, a) => s + a[1], 0) /
-                        meta.total_nodes *
+                          meta.total_nodes) *
                         100
 
                       return `${colors[i]} ${start}% ${end}%`
@@ -103,7 +104,7 @@ export default function Overview({
                 )`,
               }}
             >
-              <div>
+              <div className="donut-center">
                 <strong>
                   {meta.total_nodes.toLocaleString()}
                 </strong>
@@ -111,21 +112,26 @@ export default function Overview({
               </div>
             </div>
 
-            <div className="legend donut-legend">
+            <div className="donut-legend">
               {nodeCounts.map(([name, value], i) => (
-                <span key={name}>
+                <div
+                  className="donut-legend-item"
+                  key={name}
+                >
                   <i
                     style={{
                       background: colors[i],
                     }}
                   />
 
-                  {name}
+                  <span className="donut-legend-name">
+                    {name}
+                  </span>
 
                   <strong>
                     {Number(value).toLocaleString()}
                   </strong>
-                </span>
+                </div>
               ))}
             </div>
           </div>
@@ -183,7 +189,7 @@ export default function Overview({
           title="Dataset quality & coverage"
           sub="Metadata from the processed MC1 graph"
         >
-          <div className="grid-cards">
+          <div className="quality-grid">
             <p>
               Missing release dates:{' '}
               <strong>{meta.missing_release_date}</strong>

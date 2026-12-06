@@ -1,82 +1,104 @@
-import {
-  Card,
-  Bars,
-  LineChart,
-  Icon,
-} from '../components/DashboardPrimitives'
 
-export default function RecordLabels({
-  data,
-  meta,
-  labels,
-  rising,
-  year,
-  setSearch,
-}) {
+import { Card, Bars, LineChart } from '../components/DashboardPrimitives'
+
+export default function RecordLabels({ data, search }) {
+  const labels = data.record_labels || {}
+  const risingData = data.q3_rising_stars?.top_of_artists || []
+  const searchText = (search || '').trim().toLowerCase()
+
+  const matchesSearch = item =>
+    !searchText ||
+    (item.name || '').toLowerCase().includes(searchText) ||
+    (item.top_genre || '').toLowerCase().includes(searchText)
+
+  const overall = (labels.top_overall || []).filter(matchesSearch)
+  const topLabels = overall.slice(0, 10)
+
+  const topLabel = topLabels[0]
+  const totalLabels = Number(labels.total_active_labels || 0)
+  const oceanusWorks = Number(
+    data.overview?.genres?.find(
+      item => item.genre === 'Oceanus Folk'
+    )?.total_works || 0
+  )
+
+  const yearlyData =
+    labels.top_overall_yearly_trend?.[0]?.yearly || []
+
+  const risingArtists = risingData
+    .filter(artist =>
+      artist.connected_to_sailor &&
+      (!searchText ||
+        (artist.name || '').toLowerCase().includes(searchText))
+    )
+    .slice()
+    .sort(
+      (a, b) =>
+        Number(b.rising_score || 0) -
+        Number(a.rising_score || 0)
+    )
+    .slice(0, 10)
+
+  const labelActivity = topLabels.map(label => [
+    String(label.name),
+    Number(label.recorded_count || 0) +
+      Number(label.distributed_count || 0),
+  ])
+
+  const explorerLabels = overall
+
   return (
     <>
-      {/* Statistics */}
-        <div className="metrics">
+      <div className="metrics">
         {[
-            [
+          [
             'Active labels',
-            data.record_labels.total_active_labels.toLocaleString(),
+            totalLabels.toLocaleString(),
             'Record labels in graph',
-            6,
-            ],
-            [
+          ],
+          [
             'Top label',
-            String(labels[0]?.name || '—'),
+            topLabel?.name || 'No matching label',
             'Highest total works',
-            1,
-            ],
-            [
+          ],
+          [
             'Top label works',
-            Number(labels[0]?.total_works || 0).toLocaleString(),
+            Number(topLabel?.total_works || 0).toLocaleString(),
             'Works connected',
-            5,
-            ],
-            [
+          ],
+          [
             'Oceanus Folk works',
-            data.q2_oceanus_folk.total_works,
+            oceanusWorks.toLocaleString(),
             'Genre-specific analysis',
-            7,
-            ],
-        ].map(([name, value, caption, icon], i) => (
-            <div className="panel metric" key={String(name)}>
+          ],
+        ].map(([name, value, caption]) => (
+          <div className="panel metric" key={name}>
             <div className="metric-top">
-                <span>{name}</span>
-
-                <span className={`metric-icon tone-${i}`}>
-                <Icon i={Number(icon)} />
-                </span>
+              <span>{name}</span>
             </div>
-
-            <strong
-                style={{
-                fontSize: String(value).length > 16 ? 17 : 27,
-                }}
-            >
-                {value}
-            </strong>
-
+            <strong>{value}</strong>
             <p>{caption}</p>
-            </div>
+          </div>
         ))}
-        </div>
+      </div>
 
-      {/* Charts */}
+      <div className="section-label">
+        <h2>Record Labels & Evolution</h2>
+        <span>
+          Label activity, notable works, and genre associations
+        </span>
+      </div>
+
       <div className="grid-cards">
         <Card
           title="Top Record Labels"
           sub="Ranked by total connected works"
         >
           <Bars
-            items={labels.slice(0, 10).map((label) => [
+            items={topLabels.map(label => [
               String(label.name),
-              Number(label.total_works),
+              Number(label.total_works || 0),
             ])}
-            onPick={(name) => setSearch(name)}
           />
         </Card>
 
@@ -84,32 +106,15 @@ export default function RecordLabels({
           title="Record Label Activity"
           sub="Recorded and distributed relationships"
         >
-          <Bars
-            items={labels.slice(0, 10).map((label) => [
-              String(label.name),
-              Number(label.recorded_count) +
-                Number(label.distributed_count),
-            ])}
-          />
+          <Bars items={labelActivity} />
         </Card>
 
         <Card
           title="Record Label Yearly Trend"
-          sub={
-            data.record_labels.top_overall_yearly_trend[0]?.name ||
-            'Top label'
-          }
+          sub="Echo Chamber Records"
         >
           <LineChart
-            items={(
-              data.record_labels.top_overall_yearly_trend[0]
-                ?.yearly || []
-            ).filter(
-              (item) =>
-                year === 'All years' ||
-                Math.floor(Number(item.year) / 10) * 10 ===
-                  Number(year.slice(0, 4))
-            )}
+            items={yearlyData}
             valueKey="works"
             labelKey="year"
           />
@@ -120,64 +125,140 @@ export default function RecordLabels({
           sub="Ranked by prepared rising score"
         >
           <Bars
-            items={rising.slice(0, 10).map((artist) => [
+            items={risingArtists.map(artist => [
               String(artist.name),
-              Number(artist.rising_score),
+              Number(artist.rising_score || 0),
             ])}
-            onPick={(name) => setSearch(name)}
           />
         </Card>
       </div>
 
-      {/* Record Label Explorer */}
-      <div className="mt-4">
-        <Card
-          title="Record label explorer"
-          sub={`${labels.length} labels in the current search`}
-        >
-          <div className="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th>Label</th>
-                  <th>Total works</th>
-                  <th>Notable works</th>
-                  <th>Notable rate</th>
-                  <th>Recorded</th>
-                  <th>Distributed</th>
-                  <th>Period</th>
-                  <th>Top genre</th>
-                </tr>
-              </thead>
+      <section
+        className="panel"
+        style={{
+          marginTop: '24px',
+          padding: '24px',
+          overflow: 'hidden',
+        }}
+      >
+        <h2 style={{ margin: '0 0 6px', fontSize: '18px' }}>
+          Record label explorer
+        </h2>
 
-              <tbody>
-                {labels.map((label) => (
-                  <tr key={label.id}>
-                    <td>{label.name}</td>
-                    <td>
-                      {Number(label.total_works).toLocaleString()}
-                    </td>
-                    <td>
-                      {Number(label.notable_works).toLocaleString()}
-                    </td>
-                    <td>{label.notable_rate}%</td>
-                    <td>
-                      {Number(label.recorded_count).toLocaleString()}
-                    </td>
-                    <td>
-                      {Number(label.distributed_count).toLocaleString()}
-                    </td>
-                    <td>
-                      {label.first_year}–{label.latest_year}
-                    </td>
-                    <td>{label.top_genre}</td>
-                  </tr>
+        <p className="sub" style={{ marginBottom: '18px' }}>
+          {explorerLabels.length} labels in the current search
+        </p>
+
+        <div style={{ overflowX: 'auto' }}>
+          <table
+            style={{
+              width: '100%',
+              minWidth: '900px',
+              borderCollapse: 'collapse',
+              fontSize: '14px',
+            }}
+          >
+            <thead>
+              <tr>
+                {[
+                  'Label',
+                  'Total works',
+                  'Notable works',
+                  'Notable rate',
+                  'Recorded',
+                  'Distributed',
+                  'Period',
+                  'Top genre',
+                ].map((heading, index) => (
+                  <th
+                    key={heading}
+                    style={{
+                      padding: '13px 10px',
+                      textAlign: index === 0 ? 'left' : 'right',
+                      background: '#18243a',
+                      color: '#f1f5f9',
+                      fontWeight: 600,
+                      whiteSpace: 'nowrap',
+                      borderBottom: '1px solid #2b3548',
+                    }}
+                  >
+                    {heading}
+                  </th>
                 ))}
-              </tbody>
-            </table>
-          </div>
-        </Card>
-      </div>
+              </tr>
+            </thead>
+
+            <tbody>
+              {explorerLabels.map(label => (
+                <tr key={label.id}>
+                  <td style={firstCellStyle}>
+                    {label.name}
+                  </td>
+
+                  <td style={cellStyle}>
+                    {Number(label.total_works || 0).toLocaleString()}
+                  </td>
+
+                  <td style={cellStyle}>
+                    {Number(label.notable_works || 0).toLocaleString()}
+                  </td>
+
+                  <td style={cellStyle}>
+                    {Number(label.notable_rate || 0).toLocaleString(
+                      undefined,
+                      { maximumFractionDigits: 1 }
+                    )}%
+                  </td>
+
+                  <td style={cellStyle}>
+                    {Number(label.recorded_count || 0).toLocaleString()}
+                  </td>
+
+                  <td style={cellStyle}>
+                    {Number(label.distributed_count || 0).toLocaleString()}
+                  </td>
+
+                  <td style={cellStyle}>
+                    {label.first_year}–{label.latest_year}
+                  </td>
+
+                  <td style={cellStyle}>
+                    {label.top_genre || 'Unknown'}
+                  </td>
+                </tr>
+              ))}
+
+              {explorerLabels.length === 0 && (
+                <tr>
+                  <td
+                    colSpan={8}
+                    style={{
+                      padding: '24px',
+                      textAlign: 'center',
+                      color: '#94a3b8',
+                    }}
+                  >
+                    No record labels match the current search.
+                  </td>
+                </tr>
+              )}
+            </tbody>
+          </table>
+        </div>
+      </section>
     </>
   )
+}
+
+const cellStyle = {
+  padding: '12px 10px',
+  textAlign: 'right',
+  color: '#e2e8f0',
+  borderBottom: '1px solid #293344',
+  whiteSpace: 'nowrap',
+}
+
+const firstCellStyle = {
+  ...cellStyle,
+  textAlign: 'left',
 }

@@ -1,0 +1,7325 @@
+{
+  "meta": {
+    "total_nodes": 17412,
+    "total_edges": 37857,
+    "year_range": [
+      1975,
+      2040
+    ],
+    "total_genres": 26,
+    "node_types": {
+      "Song": 3615,
+      "Person": 11361,
+      "RecordLabel": 1217,
+      "Album": 996,
+      "MusicalGroup": 223
+    },
+    "edge_types": {
+      "InterpolatesFrom": 1574,
+      "RecordedBy": 3798,
+      "PerformerOf": 13587,
+      "ComposerOf": 3290,
+      "ProducerOf": 3209,
+      "InStyleOf": 2289,
+      "LyricalReferenceTo": 1496,
+      "CoverOf": 1429,
+      "DistributedBy": 3013,
+      "MemberOf": 568,
+      "LyricistOf": 2985,
+      "DirectlySamples": 619
+    },
+    "duplicate_person_names": 1584,
+    "missing_release_date": 0,
+    "missing_genre": 0,
+    "works_with_notoriety_date": 649,
+    "notable_with_notoriety_date": 649,
+    "single_songs": 2838,
+    "influence_source_types": {
+      "Song": 5824,
+      "Album": 1516,
+      "MusicalGroup": 38,
+      "Person": 29
+    },
+    "influence_target_types": {
+      "Song": 5964,
+      "Album": 1376,
+      "MusicalGroup": 60,
+      "Person": 7
+    }
+  },
+  "overview": {
+    "genres": [
+      {
+        "genre": "Dream Pop",
+        "songs": 590,
+        "albums": 152,
+        "total_works": 742,
+        "notable_works": 709,
+        "notable_rate": 95.6
+      },
+      {
+        "genre": "Indie Folk",
+        "songs": 342,
+        "albums": 108,
+        "total_works": 450,
+        "notable_works": 432,
+        "notable_rate": 96.0
+      },
+      {
+        "genre": "Synthwave",
+        "songs": 308,
+        "albums": 74,
+        "total_works": 382,
+        "notable_works": 364,
+        "notable_rate": 95.3
+      },
+      {
+        "genre": "Doom Metal",
+        "songs": 268,
+        "albums": 80,
+        "total_works": 348,
+        "notable_works": 335,
+        "notable_rate": 96.3
+      },
+      {
+        "genre": "Oceanus Folk",
+        "songs": 235,
+        "albums": 70,
+        "total_works": 305,
+        "notable_works": 244,
+        "notable_rate": 80.0
+      },
+      {
+        "genre": "Alternative Rock",
+        "songs": 205,
+        "albums": 53,
+        "total_works": 258,
+        "notable_works": 251,
+        "notable_rate": 97.3
+      },
+      {
+        "genre": "Southern Gothic Rock",
+        "songs": 185,
+        "albums": 57,
+        "total_works": 242,
+        "notable_works": 231,
+        "notable_rate": 95.5
+      },
+      {
+        "genre": "Indie Rock",
+        "songs": 156,
+        "albums": 52,
+        "total_works": 208,
+        "notable_works": 196,
+        "notable_rate": 94.2
+      },
+      {
+        "genre": "Americana",
+        "songs": 145,
+        "albums": 39,
+        "total_works": 184,
+        "notable_works": 173,
+        "notable_rate": 94.0
+      },
+      {
+        "genre": "Psychedelic Rock",
+        "songs": 140,
+        "albums": 32,
+        "total_works": 172,
+        "notable_works": 168,
+        "notable_rate": 97.7
+      },
+      {
+        "genre": "Lo-Fi Electronica",
+        "songs": 115,
+        "albums": 21,
+        "total_works": 136,
+        "notable_works": 127,
+        "notable_rate": 93.4
+      },
+      {
+        "genre": "Indie Pop",
+        "songs": 104,
+        "albums": 30,
+        "total_works": 134,
+        "notable_works": 122,
+        "notable_rate": 91.0
+      },
+      {
+        "genre": "Jazz Surf Rock",
+        "songs": 98,
+        "albums": 29,
+        "total_works": 127,
+        "notable_works": 123,
+        "notable_rate": 96.9
+      },
+      {
+        "genre": "Desert Rock",
+        "songs": 101,
+        "albums": 24,
+        "total_works": 125,
+        "notable_works": 120,
+        "notable_rate": 96.0
+      },
+      {
+        "genre": "Space Rock",
+        "songs": 88,
+        "albums": 33,
+        "total_works": 121,
+        "notable_works": 113,
+        "notable_rate": 93.4
+      },
+      {
+        "genre": "Blues Rock",
+        "songs": 87,
+        "albums": 22,
+        "total_works": 109,
+        "notable_works": 103,
+        "notable_rate": 94.5
+      },
+      {
+        "genre": "Darkwave",
+        "songs": 85,
+        "albums": 19,
+        "total_works": 104,
+        "notable_works": 97,
+        "notable_rate": 93.3
+      },
+      {
+        "genre": "Speed Metal",
+        "songs": 61,
+        "albums": 23,
+        "total_works": 84,
+        "notable_works": 76,
+        "notable_rate": 90.5
+      },
+      {
+        "genre": "Emo/Pop Punk",
+        "songs": 60,
+        "albums": 17,
+        "total_works": 77,
+        "notable_works": 72,
+        "notable_rate": 93.5
+      },
+      {
+        "genre": "Post-Apocalyptic Folk",
+        "songs": 57,
+        "albums": 15,
+        "total_works": 72,
+        "notable_works": 66,
+        "notable_rate": 91.7
+      },
+      {
+        "genre": "Avant-Garde Folk",
+        "songs": 55,
+        "albums": 15,
+        "total_works": 70,
+        "notable_works": 64,
+        "notable_rate": 91.4
+      },
+      {
+        "genre": "Symphonic Metal",
+        "songs": 51,
+        "albums": 13,
+        "total_works": 64,
+        "notable_works": 56,
+        "notable_rate": 87.5
+      },
+      {
+        "genre": "Synthpop",
+        "songs": 39,
+        "albums": 7,
+        "total_works": 46,
+        "notable_works": 41,
+        "notable_rate": 89.1
+      },
+      {
+        "genre": "Sea Shanties",
+        "songs": 17,
+        "albums": 4,
+        "total_works": 21,
+        "notable_works": 4,
+        "notable_rate": 19.0
+      },
+      {
+        "genre": "Acoustic Folk",
+        "songs": 14,
+        "albums": 4,
+        "total_works": 18,
+        "notable_works": 7,
+        "notable_rate": 38.9
+      },
+      {
+        "genre": "Celtic Folk",
+        "songs": 9,
+        "albums": 3,
+        "total_works": 12,
+        "notable_works": 3,
+        "notable_rate": 25.0
+      }
+    ],
+    "yearly_production": [
+      {
+        "year": 1975,
+        "songs": 5,
+        "albums": 1,
+        "total": 6,
+        "notable": 2
+      },
+      {
+        "year": 1977,
+        "songs": 4,
+        "albums": 1,
+        "total": 5,
+        "notable": 1
+      },
+      {
+        "year": 1979,
+        "songs": 5,
+        "albums": 1,
+        "total": 6,
+        "notable": 1
+      },
+      {
+        "year": 1980,
+        "songs": 3,
+        "albums": 1,
+        "total": 4,
+        "notable": 1
+      },
+      {
+        "year": 1981,
+        "songs": 9,
+        "albums": 3,
+        "total": 12,
+        "notable": 5
+      },
+      {
+        "year": 1982,
+        "songs": 3,
+        "albums": 1,
+        "total": 4,
+        "notable": 1
+      },
+      {
+        "year": 1983,
+        "songs": 3,
+        "albums": 0,
+        "total": 3,
+        "notable": 3
+      },
+      {
+        "year": 1984,
+        "songs": 20,
+        "albums": 4,
+        "total": 24,
+        "notable": 18
+      },
+      {
+        "year": 1985,
+        "songs": 13,
+        "albums": 1,
+        "total": 14,
+        "notable": 13
+      },
+      {
+        "year": 1986,
+        "songs": 8,
+        "albums": 1,
+        "total": 9,
+        "notable": 8
+      },
+      {
+        "year": 1987,
+        "songs": 26,
+        "albums": 3,
+        "total": 29,
+        "notable": 26
+      },
+      {
+        "year": 1988,
+        "songs": 2,
+        "albums": 1,
+        "total": 3,
+        "notable": 3
+      },
+      {
+        "year": 1989,
+        "songs": 12,
+        "albums": 3,
+        "total": 15,
+        "notable": 14
+      },
+      {
+        "year": 1990,
+        "songs": 6,
+        "albums": 6,
+        "total": 12,
+        "notable": 11
+      },
+      {
+        "year": 1991,
+        "songs": 33,
+        "albums": 12,
+        "total": 45,
+        "notable": 40
+      },
+      {
+        "year": 1992,
+        "songs": 14,
+        "albums": 4,
+        "total": 18,
+        "notable": 18
+      },
+      {
+        "year": 1993,
+        "songs": 12,
+        "albums": 4,
+        "total": 16,
+        "notable": 14
+      },
+      {
+        "year": 1994,
+        "songs": 33,
+        "albums": 9,
+        "total": 42,
+        "notable": 41
+      },
+      {
+        "year": 1995,
+        "songs": 13,
+        "albums": 5,
+        "total": 18,
+        "notable": 14
+      },
+      {
+        "year": 1996,
+        "songs": 15,
+        "albums": 5,
+        "total": 20,
+        "notable": 20
+      },
+      {
+        "year": 1997,
+        "songs": 60,
+        "albums": 24,
+        "total": 84,
+        "notable": 81
+      },
+      {
+        "year": 1998,
+        "songs": 11,
+        "albums": 5,
+        "total": 16,
+        "notable": 16
+      },
+      {
+        "year": 1999,
+        "songs": 15,
+        "albums": 6,
+        "total": 21,
+        "notable": 19
+      },
+      {
+        "year": 2000,
+        "songs": 56,
+        "albums": 17,
+        "total": 73,
+        "notable": 69
+      },
+      {
+        "year": 2001,
+        "songs": 12,
+        "albums": 6,
+        "total": 18,
+        "notable": 16
+      },
+      {
+        "year": 2002,
+        "songs": 16,
+        "albums": 5,
+        "total": 21,
+        "notable": 20
+      },
+      {
+        "year": 2003,
+        "songs": 31,
+        "albums": 3,
+        "total": 34,
+        "notable": 34
+      },
+      {
+        "year": 2004,
+        "songs": 99,
+        "albums": 27,
+        "total": 126,
+        "notable": 121
+      },
+      {
+        "year": 2005,
+        "songs": 22,
+        "albums": 2,
+        "total": 24,
+        "notable": 22
+      },
+      {
+        "year": 2006,
+        "songs": 19,
+        "albums": 8,
+        "total": 27,
+        "notable": 24
+      },
+      {
+        "year": 2007,
+        "songs": 114,
+        "albums": 31,
+        "total": 145,
+        "notable": 142
+      },
+      {
+        "year": 2008,
+        "songs": 24,
+        "albums": 4,
+        "total": 28,
+        "notable": 27
+      },
+      {
+        "year": 2009,
+        "songs": 33,
+        "albums": 12,
+        "total": 45,
+        "notable": 44
+      },
+      {
+        "year": 2010,
+        "songs": 152,
+        "albums": 60,
+        "total": 212,
+        "notable": 201
+      },
+      {
+        "year": 2011,
+        "songs": 29,
+        "albums": 5,
+        "total": 34,
+        "notable": 32
+      },
+      {
+        "year": 2012,
+        "songs": 38,
+        "albums": 13,
+        "total": 51,
+        "notable": 50
+      },
+      {
+        "year": 2013,
+        "songs": 227,
+        "albums": 55,
+        "total": 282,
+        "notable": 273
+      },
+      {
+        "year": 2014,
+        "songs": 43,
+        "albums": 6,
+        "total": 49,
+        "notable": 46
+      },
+      {
+        "year": 2015,
+        "songs": 41,
+        "albums": 11,
+        "total": 52,
+        "notable": 52
+      },
+      {
+        "year": 2016,
+        "songs": 43,
+        "albums": 10,
+        "total": 53,
+        "notable": 49
+      },
+      {
+        "year": 2017,
+        "songs": 243,
+        "albums": 74,
+        "total": 317,
+        "notable": 301
+      },
+      {
+        "year": 2018,
+        "songs": 60,
+        "albums": 18,
+        "total": 78,
+        "notable": 75
+      },
+      {
+        "year": 2019,
+        "songs": 60,
+        "albums": 15,
+        "total": 75,
+        "notable": 73
+      },
+      {
+        "year": 2020,
+        "songs": 265,
+        "albums": 66,
+        "total": 331,
+        "notable": 317
+      },
+      {
+        "year": 2021,
+        "songs": 53,
+        "albums": 10,
+        "total": 63,
+        "notable": 60
+      },
+      {
+        "year": 2022,
+        "songs": 83,
+        "albums": 31,
+        "total": 114,
+        "notable": 111
+      },
+      {
+        "year": 2023,
+        "songs": 332,
+        "albums": 73,
+        "total": 405,
+        "notable": 397
+      },
+      {
+        "year": 2024,
+        "songs": 141,
+        "albums": 29,
+        "total": 170,
+        "notable": 164
+      },
+      {
+        "year": 2025,
+        "songs": 122,
+        "albums": 33,
+        "total": 155,
+        "notable": 150
+      },
+      {
+        "year": 2026,
+        "songs": 258,
+        "albums": 59,
+        "total": 317,
+        "notable": 305
+      },
+      {
+        "year": 2027,
+        "songs": 152,
+        "albums": 34,
+        "total": 186,
+        "notable": 175
+      },
+      {
+        "year": 2028,
+        "songs": 131,
+        "albums": 42,
+        "total": 173,
+        "notable": 161
+      },
+      {
+        "year": 2029,
+        "songs": 205,
+        "albums": 50,
+        "total": 255,
+        "notable": 242
+      },
+      {
+        "year": 2030,
+        "songs": 53,
+        "albums": 17,
+        "total": 70,
+        "notable": 56
+      },
+      {
+        "year": 2031,
+        "songs": 28,
+        "albums": 11,
+        "total": 39,
+        "notable": 29
+      },
+      {
+        "year": 2032,
+        "songs": 13,
+        "albums": 9,
+        "total": 22,
+        "notable": 15
+      },
+      {
+        "year": 2033,
+        "songs": 19,
+        "albums": 13,
+        "total": 32,
+        "notable": 15
+      },
+      {
+        "year": 2034,
+        "songs": 20,
+        "albums": 9,
+        "total": 29,
+        "notable": 17
+      },
+      {
+        "year": 2035,
+        "songs": 21,
+        "albums": 12,
+        "total": 33,
+        "notable": 18
+      },
+      {
+        "year": 2036,
+        "songs": 14,
+        "albums": 6,
+        "total": 20,
+        "notable": 12
+      },
+      {
+        "year": 2037,
+        "songs": 6,
+        "albums": 2,
+        "total": 8,
+        "notable": 2
+      },
+      {
+        "year": 2038,
+        "songs": 6,
+        "albums": 4,
+        "total": 10,
+        "notable": 7
+      },
+      {
+        "year": 2039,
+        "songs": 4,
+        "albums": 2,
+        "total": 6,
+        "notable": 2
+      },
+      {
+        "year": 2040,
+        "songs": 2,
+        "albums": 1,
+        "total": 3,
+        "notable": 1
+      }
+    ]
+  },
+  "industry_artists": {
+    "total_active_artists": 11581,
+    "top_influential": [
+      {
+        "id": 2850,
+        "name": "Min Fu",
+        "type": "Person",
+        "primary_genre": "Lo-Fi Electronica",
+        "total_works": 10,
+        "notable_works": 10,
+        "notable_rate": 100.0,
+        "collaborator_count": 42,
+        "influenced_others": 162,
+        "debut_year": 1997,
+        "latest_year": 2029
+      },
+      {
+        "id": 1843,
+        "name": "Chao Tan",
+        "type": "Person",
+        "primary_genre": "Oceanus Folk",
+        "total_works": 5,
+        "notable_works": 5,
+        "notable_rate": 100.0,
+        "collaborator_count": 27,
+        "influenced_others": 153,
+        "debut_year": 2010,
+        "latest_year": 2023
+      },
+      {
+        "id": 909,
+        "name": "Min Tao",
+        "type": "Person",
+        "primary_genre": "Dream Pop",
+        "total_works": 4,
+        "notable_works": 4,
+        "notable_rate": 100.0,
+        "collaborator_count": 13,
+        "influenced_others": 143,
+        "debut_year": 2010,
+        "latest_year": 2029
+      },
+      {
+        "id": 1842,
+        "name": "Guiying Lu",
+        "type": "Person",
+        "primary_genre": "Indie Folk",
+        "total_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "collaborator_count": 3,
+        "influenced_others": 142,
+        "debut_year": 2010,
+        "latest_year": 2010
+      },
+      {
+        "id": 1844,
+        "name": "Juan Gao",
+        "type": "Person",
+        "primary_genre": "Indie Folk",
+        "total_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "collaborator_count": 3,
+        "influenced_others": 142,
+        "debut_year": 2010,
+        "latest_year": 2010
+      },
+      {
+        "id": 9231,
+        "name": "Brett Brown",
+        "type": "Person",
+        "primary_genre": "Symphonic Metal",
+        "total_works": 4,
+        "notable_works": 4,
+        "notable_rate": 100.0,
+        "collaborator_count": 17,
+        "influenced_others": 141,
+        "debut_year": 1997,
+        "latest_year": 2024
+      },
+      {
+        "id": 15623,
+        "name": "Lisa Evans",
+        "type": "Person",
+        "primary_genre": "Doom Metal",
+        "total_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "collaborator_count": 8,
+        "influenced_others": 141,
+        "debut_year": 1997,
+        "latest_year": 1997
+      },
+      {
+        "id": 15624,
+        "name": "Brittany Meyers",
+        "type": "Person",
+        "primary_genre": "Doom Metal",
+        "total_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "collaborator_count": 8,
+        "influenced_others": 141,
+        "debut_year": 1997,
+        "latest_year": 1997
+      },
+      {
+        "id": 15625,
+        "name": "Kristina Willis",
+        "type": "Person",
+        "primary_genre": "Doom Metal",
+        "total_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "collaborator_count": 8,
+        "influenced_others": 141,
+        "debut_year": 1997,
+        "latest_year": 1997
+      },
+      {
+        "id": 15626,
+        "name": "Corey Moody",
+        "type": "Person",
+        "primary_genre": "Doom Metal",
+        "total_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "collaborator_count": 8,
+        "influenced_others": 141,
+        "debut_year": 1997,
+        "latest_year": 1997
+      },
+      {
+        "id": 15627,
+        "name": "Peter Huff",
+        "type": "Person",
+        "primary_genre": "Doom Metal",
+        "total_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "collaborator_count": 8,
+        "influenced_others": 141,
+        "debut_year": 1997,
+        "latest_year": 1997
+      },
+      {
+        "id": 15628,
+        "name": "Thomas Kelly",
+        "type": "Person",
+        "primary_genre": "Doom Metal",
+        "total_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "collaborator_count": 8,
+        "influenced_others": 141,
+        "debut_year": 1997,
+        "latest_year": 1997
+      },
+      {
+        "id": 15629,
+        "name": "Susan Richardson",
+        "type": "Person",
+        "primary_genre": "Doom Metal",
+        "total_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "collaborator_count": 8,
+        "influenced_others": 141,
+        "debut_year": 1997,
+        "latest_year": 1997
+      },
+      {
+        "id": 1079,
+        "name": "Qiang Yuan",
+        "type": "Person",
+        "primary_genre": "Doom Metal",
+        "total_works": 5,
+        "notable_works": 5,
+        "notable_rate": 100.0,
+        "collaborator_count": 16,
+        "influenced_others": 116,
+        "debut_year": 2004,
+        "latest_year": 2025
+      },
+      {
+        "id": 5186,
+        "name": "Ante Reinhardt-Hande",
+        "type": "Person",
+        "primary_genre": "Doom Metal",
+        "total_works": 4,
+        "notable_works": 4,
+        "notable_rate": 100.0,
+        "collaborator_count": 14,
+        "influenced_others": 115,
+        "debut_year": 2004,
+        "latest_year": 2020
+      },
+      {
+        "id": 5187,
+        "name": "Guiying Cai",
+        "type": "Person",
+        "primary_genre": "Doom Metal",
+        "total_works": 3,
+        "notable_works": 3,
+        "notable_rate": 100.0,
+        "collaborator_count": 10,
+        "influenced_others": 115,
+        "debut_year": 2004,
+        "latest_year": 2018
+      },
+      {
+        "id": 16926,
+        "name": "Brüderklang",
+        "type": "MusicalGroup",
+        "primary_genre": "Doom Metal",
+        "total_works": 3,
+        "notable_works": 3,
+        "notable_rate": 100.0,
+        "collaborator_count": 10,
+        "influenced_others": 115,
+        "debut_year": 2004,
+        "latest_year": 2018
+      },
+      {
+        "id": 361,
+        "name": "Gang Chen",
+        "type": "Person",
+        "primary_genre": "Doom Metal",
+        "total_works": 3,
+        "notable_works": 3,
+        "notable_rate": 100.0,
+        "collaborator_count": 8,
+        "influenced_others": 76,
+        "debut_year": 2004,
+        "latest_year": 2027
+      },
+      {
+        "id": 6007,
+        "name": "Xiuying Han",
+        "type": "Person",
+        "primary_genre": "Doom Metal",
+        "total_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "collaborator_count": 5,
+        "influenced_others": 73,
+        "debut_year": 2004,
+        "latest_year": 2004
+      },
+      {
+        "id": 115,
+        "name": "Ping Meng",
+        "type": "Person",
+        "primary_genre": "Lo-Fi Electronica",
+        "total_works": 15,
+        "notable_works": 15,
+        "notable_rate": 100.0,
+        "collaborator_count": 20,
+        "influenced_others": 72,
+        "debut_year": 1997,
+        "latest_year": 2027
+      }
+    ],
+    "top_collaborative": [
+      {
+        "id": 2023,
+        "name": "Qiang Tang",
+        "type": "Person",
+        "primary_genre": "Doom Metal",
+        "total_works": 19,
+        "notable_works": 18,
+        "notable_rate": 94.7,
+        "collaborator_count": 85,
+        "influenced_others": 13,
+        "debut_year": 2010,
+        "latest_year": 2030
+      },
+      {
+        "id": 1716,
+        "name": "Kimberly Snyder",
+        "type": "Person",
+        "primary_genre": "Dream Pop",
+        "total_works": 29,
+        "notable_works": 27,
+        "notable_rate": 93.1,
+        "collaborator_count": 75,
+        "influenced_others": 23,
+        "debut_year": 2016,
+        "latest_year": 2029
+      },
+      {
+        "id": 1074,
+        "name": "Jing Cui",
+        "type": "Person",
+        "primary_genre": "Americana",
+        "total_works": 19,
+        "notable_works": 19,
+        "notable_rate": 100.0,
+        "collaborator_count": 75,
+        "influenced_others": 23,
+        "debut_year": 2007,
+        "latest_year": 2029
+      },
+      {
+        "id": 1952,
+        "name": "Yang Wan",
+        "type": "Person",
+        "primary_genre": "Synthwave",
+        "total_works": 23,
+        "notable_works": 23,
+        "notable_rate": 100.0,
+        "collaborator_count": 73,
+        "influenced_others": 52,
+        "debut_year": 1994,
+        "latest_year": 2029
+      },
+      {
+        "id": 1719,
+        "name": "Gerald Mullins",
+        "type": "Person",
+        "primary_genre": "Dream Pop",
+        "total_works": 16,
+        "notable_works": 14,
+        "notable_rate": 87.5,
+        "collaborator_count": 56,
+        "influenced_others": 20,
+        "debut_year": 2017,
+        "latest_year": 2029
+      },
+      {
+        "id": 16745,
+        "name": "Sonic Renegade",
+        "type": "MusicalGroup",
+        "primary_genre": "Dream Pop",
+        "total_works": 16,
+        "notable_works": 14,
+        "notable_rate": 87.5,
+        "collaborator_count": 56,
+        "influenced_others": 20,
+        "debut_year": 2017,
+        "latest_year": 2029
+      },
+      {
+        "id": 1579,
+        "name": "Liliana Heidrich",
+        "type": "Person",
+        "primary_genre": "Indie Rock",
+        "total_works": 4,
+        "notable_works": 4,
+        "notable_rate": 100.0,
+        "collaborator_count": 54,
+        "influenced_others": 9,
+        "debut_year": 2017,
+        "latest_year": 2026
+      },
+      {
+        "id": 617,
+        "name": "Tao Yang",
+        "type": "Person",
+        "primary_genre": "Dream Pop",
+        "total_works": 13,
+        "notable_works": 12,
+        "notable_rate": 92.3,
+        "collaborator_count": 52,
+        "influenced_others": 28,
+        "debut_year": 1994,
+        "latest_year": 2029
+      },
+      {
+        "id": 163,
+        "name": "Regina Hesse",
+        "type": "Person",
+        "primary_genre": "Indie Folk",
+        "total_works": 13,
+        "notable_works": 13,
+        "notable_rate": 100.0,
+        "collaborator_count": 51,
+        "influenced_others": 18,
+        "debut_year": 2004,
+        "latest_year": 2029
+      },
+      {
+        "id": 17255,
+        "name": "Sailor Shift",
+        "type": "Person",
+        "primary_genre": "Oceanus Folk",
+        "total_works": 38,
+        "notable_works": 25,
+        "notable_rate": 65.8,
+        "collaborator_count": 48,
+        "influenced_others": 7,
+        "debut_year": 2024,
+        "latest_year": 2040
+      },
+      {
+        "id": 1718,
+        "name": "Joshua Herring",
+        "type": "Person",
+        "primary_genre": "Dream Pop",
+        "total_works": 14,
+        "notable_works": 12,
+        "notable_rate": 85.7,
+        "collaborator_count": 48,
+        "influenced_others": 18,
+        "debut_year": 2018,
+        "latest_year": 2029
+      },
+      {
+        "id": 1276,
+        "name": "Yong Dong",
+        "type": "Person",
+        "primary_genre": "Oceanus Folk",
+        "total_works": 13,
+        "notable_works": 13,
+        "notable_rate": 100.0,
+        "collaborator_count": 43,
+        "influenced_others": 10,
+        "debut_year": 2010,
+        "latest_year": 2029
+      },
+      {
+        "id": 1465,
+        "name": "Lei Duan",
+        "type": "Person",
+        "primary_genre": "Space Rock",
+        "total_works": 10,
+        "notable_works": 10,
+        "notable_rate": 100.0,
+        "collaborator_count": 43,
+        "influenced_others": 4,
+        "debut_year": 1991,
+        "latest_year": 2028
+      },
+      {
+        "id": 8271,
+        "name": "Kathryn Golden",
+        "type": "Person",
+        "primary_genre": "Psychedelic Rock",
+        "total_works": 7,
+        "notable_works": 6,
+        "notable_rate": 85.7,
+        "collaborator_count": 43,
+        "influenced_others": 7,
+        "debut_year": 2016,
+        "latest_year": 2024
+      },
+      {
+        "id": 2850,
+        "name": "Min Fu",
+        "type": "Person",
+        "primary_genre": "Lo-Fi Electronica",
+        "total_works": 10,
+        "notable_works": 10,
+        "notable_rate": 100.0,
+        "collaborator_count": 42,
+        "influenced_others": 162,
+        "debut_year": 1997,
+        "latest_year": 2029
+      },
+      {
+        "id": 8248,
+        "name": "Rachel Jackson",
+        "type": "Person",
+        "primary_genre": "Dream Pop",
+        "total_works": 8,
+        "notable_works": 8,
+        "notable_rate": 100.0,
+        "collaborator_count": 42,
+        "influenced_others": 22,
+        "debut_year": 2017,
+        "latest_year": 2028
+      },
+      {
+        "id": 1575,
+        "name": "Joseph Dixon",
+        "type": "Person",
+        "primary_genre": "Indie Rock",
+        "total_works": 3,
+        "notable_works": 3,
+        "notable_rate": 100.0,
+        "collaborator_count": 42,
+        "influenced_others": 10,
+        "debut_year": 2017,
+        "latest_year": 2026
+      },
+      {
+        "id": 16936,
+        "name": "Radiation Pulse",
+        "type": "MusicalGroup",
+        "primary_genre": "Indie Rock",
+        "total_works": 3,
+        "notable_works": 3,
+        "notable_rate": 100.0,
+        "collaborator_count": 42,
+        "influenced_others": 10,
+        "debut_year": 2017,
+        "latest_year": 2026
+      },
+      {
+        "id": 8518,
+        "name": "Angelica Sullivan",
+        "type": "Person",
+        "primary_genre": "Dream Pop",
+        "total_works": 2,
+        "notable_works": 2,
+        "notable_rate": 100.0,
+        "collaborator_count": 42,
+        "influenced_others": 9,
+        "debut_year": 2017,
+        "latest_year": 2024
+      },
+      {
+        "id": 8521,
+        "name": "Kay van Dooren-Bastiaense",
+        "type": "Person",
+        "primary_genre": "Dream Pop",
+        "total_works": 2,
+        "notable_works": 2,
+        "notable_rate": 100.0,
+        "collaborator_count": 42,
+        "influenced_others": 9,
+        "debut_year": 2017,
+        "latest_year": 2024
+      }
+    ],
+    "top_popular": [
+      {
+        "id": 2070,
+        "name": "Jay Walters",
+        "type": "Person",
+        "primary_genre": "Southern Gothic Rock",
+        "total_works": 37,
+        "notable_works": 35,
+        "notable_rate": 94.6,
+        "collaborator_count": 16,
+        "influenced_others": 23,
+        "debut_year": 1984,
+        "latest_year": 2030
+      },
+      {
+        "id": 1716,
+        "name": "Kimberly Snyder",
+        "type": "Person",
+        "primary_genre": "Dream Pop",
+        "total_works": 29,
+        "notable_works": 27,
+        "notable_rate": 93.1,
+        "collaborator_count": 75,
+        "influenced_others": 23,
+        "debut_year": 2016,
+        "latest_year": 2029
+      },
+      {
+        "id": 2538,
+        "name": "Angelika Osojca",
+        "type": "Person",
+        "primary_genre": "Lo-Fi Electronica",
+        "total_works": 28,
+        "notable_works": 26,
+        "notable_rate": 92.9,
+        "collaborator_count": 24,
+        "influenced_others": 42,
+        "debut_year": 1997,
+        "latest_year": 2030
+      },
+      {
+        "id": 551,
+        "name": "Szymon Pyć",
+        "type": "Person",
+        "primary_genre": "Southern Gothic Rock",
+        "total_works": 26,
+        "notable_works": 26,
+        "notable_rate": 100.0,
+        "collaborator_count": 19,
+        "influenced_others": 13,
+        "debut_year": 1987,
+        "latest_year": 2027
+      },
+      {
+        "id": 17255,
+        "name": "Sailor Shift",
+        "type": "Person",
+        "primary_genre": "Oceanus Folk",
+        "total_works": 38,
+        "notable_works": 25,
+        "notable_rate": 65.8,
+        "collaborator_count": 48,
+        "influenced_others": 7,
+        "debut_year": 2024,
+        "latest_year": 2040
+      },
+      {
+        "id": 2668,
+        "name": "Ping Tian",
+        "type": "Person",
+        "primary_genre": "Lo-Fi Electronica",
+        "total_works": 25,
+        "notable_works": 24,
+        "notable_rate": 96.0,
+        "collaborator_count": 20,
+        "influenced_others": 23,
+        "debut_year": 1997,
+        "latest_year": 2030
+      },
+      {
+        "id": 1952,
+        "name": "Yang Wan",
+        "type": "Person",
+        "primary_genre": "Synthwave",
+        "total_works": 23,
+        "notable_works": 23,
+        "notable_rate": 100.0,
+        "collaborator_count": 73,
+        "influenced_others": 52,
+        "debut_year": 1994,
+        "latest_year": 2029
+      },
+      {
+        "id": 2069,
+        "name": "Andrew Williams",
+        "type": "Person",
+        "primary_genre": "Southern Gothic Rock",
+        "total_works": 23,
+        "notable_works": 23,
+        "notable_rate": 100.0,
+        "collaborator_count": 7,
+        "influenced_others": 19,
+        "debut_year": 1984,
+        "latest_year": 2030
+      },
+      {
+        "id": 16744,
+        "name": "Quattro Voci",
+        "type": "MusicalGroup",
+        "primary_genre": "Southern Gothic Rock",
+        "total_works": 23,
+        "notable_works": 23,
+        "notable_rate": 100.0,
+        "collaborator_count": 7,
+        "influenced_others": 19,
+        "debut_year": 1984,
+        "latest_year": 2030
+      },
+      {
+        "id": 2110,
+        "name": "Catherine Clay",
+        "type": "Person",
+        "primary_genre": "Dream Pop",
+        "total_works": 22,
+        "notable_works": 21,
+        "notable_rate": 95.5,
+        "collaborator_count": 20,
+        "influenced_others": 17,
+        "debut_year": 1984,
+        "latest_year": 2026
+      },
+      {
+        "id": 30,
+        "name": "Megan Bennett",
+        "type": "Person",
+        "primary_genre": "Speed Metal",
+        "total_works": 21,
+        "notable_works": 21,
+        "notable_rate": 100.0,
+        "collaborator_count": 19,
+        "influenced_others": 37,
+        "debut_year": 1985,
+        "latest_year": 2030
+      },
+      {
+        "id": 2659,
+        "name": "Matthew Hancock",
+        "type": "Person",
+        "primary_genre": "Dream Pop",
+        "total_works": 21,
+        "notable_works": 21,
+        "notable_rate": 100.0,
+        "collaborator_count": 16,
+        "influenced_others": 17,
+        "debut_year": 1994,
+        "latest_year": 2026
+      },
+      {
+        "id": 3126,
+        "name": "Maik Mude",
+        "type": "Person",
+        "primary_genre": "Indie Pop",
+        "total_works": 19,
+        "notable_works": 19,
+        "notable_rate": 100.0,
+        "collaborator_count": 15,
+        "influenced_others": 41,
+        "debut_year": 1984,
+        "latest_year": 2020
+      },
+      {
+        "id": 1074,
+        "name": "Jing Cui",
+        "type": "Person",
+        "primary_genre": "Americana",
+        "total_works": 19,
+        "notable_works": 19,
+        "notable_rate": 100.0,
+        "collaborator_count": 75,
+        "influenced_others": 23,
+        "debut_year": 2007,
+        "latest_year": 2029
+      },
+      {
+        "id": 697,
+        "name": "Yong Zheng",
+        "type": "Person",
+        "primary_genre": "Avant-Garde Folk",
+        "total_works": 20,
+        "notable_works": 18,
+        "notable_rate": 90.0,
+        "collaborator_count": 18,
+        "influenced_others": 10,
+        "debut_year": 2000,
+        "latest_year": 2029
+      },
+      {
+        "id": 2023,
+        "name": "Qiang Tang",
+        "type": "Person",
+        "primary_genre": "Doom Metal",
+        "total_works": 19,
+        "notable_works": 18,
+        "notable_rate": 94.7,
+        "collaborator_count": 85,
+        "influenced_others": 13,
+        "debut_year": 2010,
+        "latest_year": 2030
+      },
+      {
+        "id": 1294,
+        "name": "Urszula Stochmal",
+        "type": "Person",
+        "primary_genre": "Southern Gothic Rock",
+        "total_works": 18,
+        "notable_works": 18,
+        "notable_rate": 100.0,
+        "collaborator_count": 18,
+        "influenced_others": 17,
+        "debut_year": 1987,
+        "latest_year": 2017
+      },
+      {
+        "id": 878,
+        "name": "Jing Kang",
+        "type": "Person",
+        "primary_genre": "Indie Rock",
+        "total_works": 18,
+        "notable_works": 17,
+        "notable_rate": 94.4,
+        "collaborator_count": 9,
+        "influenced_others": 41,
+        "debut_year": 2006,
+        "latest_year": 2029
+      },
+      {
+        "id": 405,
+        "name": "Leyla Graf-Gotthard",
+        "type": "Person",
+        "primary_genre": "Doom Metal",
+        "total_works": 17,
+        "notable_works": 16,
+        "notable_rate": 94.1,
+        "collaborator_count": 34,
+        "influenced_others": 12,
+        "debut_year": 2007,
+        "latest_year": 2029
+      },
+      {
+        "id": 115,
+        "name": "Ping Meng",
+        "type": "Person",
+        "primary_genre": "Lo-Fi Electronica",
+        "total_works": 15,
+        "notable_works": 15,
+        "notable_rate": 100.0,
+        "collaborator_count": 20,
+        "influenced_others": 72,
+        "debut_year": 1997,
+        "latest_year": 2027
+      }
+    ],
+    "popularity_summary": [
+      {
+        "category": "0 Karya Notable",
+        "artist_count": 334,
+        "avg_works": 1.06,
+        "avg_collaborators": 4.63,
+        "avg_influenced_others": 1.07
+      },
+      {
+        "category": "1-2 Karya Notable",
+        "artist_count": 9981,
+        "avg_works": 1.19,
+        "avg_collaborators": 4.75,
+        "avg_influenced_others": 1.64
+      },
+      {
+        "category": "3+ Karya Notable",
+        "artist_count": 1266,
+        "avg_works": 4.75,
+        "avg_collaborators": 11.42,
+        "avg_influenced_others": 6.92
+      }
+    ]
+  },
+  "q1_sailor": {
+    "profile": {
+      "id": 17255,
+      "name": "Sailor Shift",
+      "bands": [
+        {
+          "id": 17260,
+          "name": "Ivy Echos",
+          "type": "MusicalGroup"
+        }
+      ],
+      "total_works": 46,
+      "direct_works": 38,
+      "band_works": 11,
+      "notable_works": 26,
+      "debut_year": 2024,
+      "latest_year": 2040,
+      "genres": {
+        "Oceanus Folk": 44,
+        "Synthwave": 1,
+        "Americana": 1
+      },
+      "direct_influenced_nodes": 17,
+      "indirect_influenced_nodes": 0,
+      "direct_influence_edge_types": {
+        "InStyleOf": 8,
+        "LyricalReferenceTo": 6,
+        "InterpolatesFrom": 4,
+        "DirectlySamples": 2
+      }
+    },
+    "timeline": [
+      {
+        "year": 2024,
+        "total": 4,
+        "notable": 1
+      },
+      {
+        "year": 2025,
+        "total": 3,
+        "notable": 1
+      },
+      {
+        "year": 2026,
+        "total": 4,
+        "notable": 2
+      },
+      {
+        "year": 2028,
+        "total": 5,
+        "notable": 2
+      },
+      {
+        "year": 2029,
+        "total": 1,
+        "notable": 1
+      },
+      {
+        "year": 2030,
+        "total": 5,
+        "notable": 2
+      },
+      {
+        "year": 2031,
+        "total": 4,
+        "notable": 3
+      },
+      {
+        "year": 2032,
+        "total": 2,
+        "notable": 1
+      },
+      {
+        "year": 2033,
+        "total": 2,
+        "notable": 2
+      },
+      {
+        "year": 2034,
+        "total": 5,
+        "notable": 3
+      },
+      {
+        "year": 2035,
+        "total": 1,
+        "notable": 1
+      },
+      {
+        "year": 2036,
+        "total": 3,
+        "notable": 2
+      },
+      {
+        "year": 2037,
+        "total": 1,
+        "notable": 1
+      },
+      {
+        "year": 2038,
+        "total": 3,
+        "notable": 3
+      },
+      {
+        "year": 2040,
+        "total": 3,
+        "notable": 1
+      }
+    ],
+    "influenced_by": [
+      {
+        "id": 17299,
+        "name": "The Saltwater Weavers",
+        "type": "MusicalGroup",
+        "count": 2,
+        "types": {
+          "InStyleOf": 1,
+          "LyricalReferenceTo": 1
+        }
+      },
+      {
+        "id": 17192,
+        "name": "The Fiddle & The Fjord",
+        "type": "MusicalGroup",
+        "count": 2,
+        "types": {
+          "InStyleOf": 1,
+          "InterpolatesFrom": 1
+        }
+      },
+      {
+        "id": 14934,
+        "name": "Miss Jennifer Williams",
+        "type": "Person",
+        "count": 1,
+        "types": {
+          "CoverOf": 1
+        }
+      },
+      {
+        "id": 14935,
+        "name": "William Robinson",
+        "type": "Person",
+        "count": 1,
+        "types": {
+          "CoverOf": 1
+        }
+      },
+      {
+        "id": 14936,
+        "name": "Judy Yang",
+        "type": "Person",
+        "count": 1,
+        "types": {
+          "CoverOf": 1
+        }
+      },
+      {
+        "id": 14937,
+        "name": "Joanna Avery",
+        "type": "Person",
+        "count": 1,
+        "types": {
+          "CoverOf": 1
+        }
+      },
+      {
+        "id": 14938,
+        "name": "Molly Gonzalez",
+        "type": "Person",
+        "count": 1,
+        "types": {
+          "CoverOf": 1
+        }
+      },
+      {
+        "id": 2705,
+        "name": "Jeremiah Love",
+        "type": "Person",
+        "count": 1,
+        "types": {
+          "InStyleOf": 1
+        }
+      },
+      {
+        "id": 2706,
+        "name": "Zachary Francis",
+        "type": "Person",
+        "count": 1,
+        "types": {
+          "InStyleOf": 1
+        }
+      },
+      {
+        "id": 2707,
+        "name": "Robert Woods",
+        "type": "Person",
+        "count": 1,
+        "types": {
+          "InStyleOf": 1
+        }
+      },
+      {
+        "id": 8208,
+        "name": "Igor Dyś",
+        "type": "Person",
+        "count": 1,
+        "types": {
+          "InStyleOf": 1
+        }
+      },
+      {
+        "id": 10904,
+        "name": "Ping Jin",
+        "type": "Person",
+        "count": 1,
+        "types": {
+          "InStyleOf": 1
+        }
+      },
+      {
+        "id": 10905,
+        "name": "Tao Wen",
+        "type": "Person",
+        "count": 1,
+        "types": {
+          "InStyleOf": 1
+        }
+      },
+      {
+        "id": 10906,
+        "name": "Guiying Ren",
+        "type": "Person",
+        "count": 1,
+        "types": {
+          "InStyleOf": 1
+        }
+      },
+      {
+        "id": 10907,
+        "name": "Lei Shi",
+        "type": "Person",
+        "count": 1,
+        "types": {
+          "InStyleOf": 1
+        }
+      }
+    ],
+    "influenced_by_over_time": [
+      {
+        "period": "2024",
+        "total_links": 8,
+        "top_influencers": [
+          {
+            "id": 2200,
+            "name": "Naoko Sato",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 2198,
+            "name": "Yoko Hashimoto",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 2199,
+            "name": "Kaori Ito",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 9224,
+            "name": "Joseph Ponce",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 9225,
+            "name": "Herbert Mcfarland",
+            "type": "Person",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "period": "2026",
+        "total_links": 3,
+        "top_influencers": [
+          {
+            "id": 11860,
+            "name": "Paul Dunn",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 829,
+            "name": "Xiulan Ren",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 7552,
+            "name": "Elizabeth Willis",
+            "type": "Person",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "period": "2028",
+        "total_links": 9,
+        "top_influencers": [
+          {
+            "id": 14934,
+            "name": "Miss Jennifer Williams",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 14935,
+            "name": "William Robinson",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 14936,
+            "name": "Judy Yang",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 14937,
+            "name": "Joanna Avery",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 14938,
+            "name": "Molly Gonzalez",
+            "type": "Person",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "period": "2029",
+        "total_links": 11,
+        "top_influencers": [
+          {
+            "id": 14353,
+            "name": "Debra Graham",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 14354,
+            "name": "Edward Evans",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 14355,
+            "name": "Dylan Schwartz",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 14356,
+            "name": "James Henderson",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 14357,
+            "name": "Amy Powell",
+            "type": "Person",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "period": "2030",
+        "total_links": 11,
+        "top_influencers": [
+          {
+            "id": 8208,
+            "name": "Igor Dyś",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 934,
+            "name": "Jun Zhou",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 3882,
+            "name": "Juan Zhou",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 3883,
+            "name": "Yang Zhao",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 3760,
+            "name": "Min Long",
+            "type": "Person",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "period": "2031",
+        "total_links": 6,
+        "top_influencers": [
+          {
+            "id": 10017,
+            "name": "Ping Liao",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 10018,
+            "name": "Trevor Bass",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 10019,
+            "name": "Xiuying Du",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 10020,
+            "name": "Xia Yuan",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 10021,
+            "name": "Sandra Burke",
+            "type": "Person",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "period": "2032",
+        "total_links": 5,
+        "top_influencers": [
+          {
+            "id": 10904,
+            "name": "Ping Jin",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 10905,
+            "name": "Tao Wen",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 10906,
+            "name": "Guiying Ren",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 10907,
+            "name": "Lei Shi",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 10908,
+            "name": "Wei Liang",
+            "type": "Person",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "period": "2033",
+        "total_links": 5,
+        "top_influencers": [
+          {
+            "id": 1336,
+            "name": "Yong Lu",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 1335,
+            "name": "Ming Long",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 14894,
+            "name": "Kimberly Estrada",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 16910,
+            "name": "Phantom Roots",
+            "type": "MusicalGroup",
+            "count": 1
+          },
+          {
+            "id": 14895,
+            "name": "Fang Ding",
+            "type": "Person",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "period": "2034",
+        "total_links": 11,
+        "top_influencers": [
+          {
+            "id": 8880,
+            "name": "Tao Gao",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 13590,
+            "name": "Wei Zhao",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 11255,
+            "name": "Joshua Taylor",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 5575,
+            "name": "Shannon Harvey",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 304,
+            "name": "Belinda Knappe",
+            "type": "Person",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "period": "2036",
+        "total_links": 8,
+        "top_influencers": [
+          {
+            "id": 12688,
+            "name": "Linda Burns",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 12686,
+            "name": "James Medina",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 12687,
+            "name": "Matthew Best",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 12240,
+            "name": "Daniel Mccormick",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 12241,
+            "name": "Lei Jin",
+            "type": "Person",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "period": "2038",
+        "total_links": 20,
+        "top_influencers": [
+          {
+            "id": 13015,
+            "name": "David Reese",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 13016,
+            "name": "Ryan Dunlap",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 13017,
+            "name": "Elmo Calbo",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 13018,
+            "name": "Amico Luciani",
+            "type": "Person",
+            "count": 1
+          },
+          {
+            "id": 8026,
+            "name": "Cipriano Peranda",
+            "type": "Person",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "period": "Relasi Langsung ke Artis",
+        "total_links": 7,
+        "top_influencers": [
+          {
+            "id": 17299,
+            "name": "The Saltwater Weavers",
+            "type": "MusicalGroup",
+            "count": 2
+          },
+          {
+            "id": 17192,
+            "name": "The Fiddle & The Fjord",
+            "type": "MusicalGroup",
+            "count": 2
+          },
+          {
+            "id": 17327,
+            "name": "Drowned Harbor",
+            "type": "MusicalGroup",
+            "count": 1
+          },
+          {
+            "id": 17167,
+            "name": "The Salty Wakes",
+            "type": "MusicalGroup",
+            "count": 1
+          },
+          {
+            "id": 17314,
+            "name": "The Tide Singer's Knot",
+            "type": "MusicalGroup",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "collaborators": [
+      {
+        "id": 17256,
+        "name": "Maya Jensen",
+        "type": "Person",
+        "count": 4,
+        "is_bandmate": true
+      },
+      {
+        "id": 17041,
+        "name": "Arlo Sterling",
+        "type": "Person",
+        "count": 3,
+        "is_bandmate": false
+      },
+      {
+        "id": 17042,
+        "name": "Lyra Blaze",
+        "type": "Person",
+        "count": 3,
+        "is_bandmate": false
+      },
+      {
+        "id": 17043,
+        "name": "Orion Cruz",
+        "type": "Person",
+        "count": 3,
+        "is_bandmate": false
+      },
+      {
+        "id": 17044,
+        "name": "Elara May",
+        "type": "Person",
+        "count": 3,
+        "is_bandmate": false
+      },
+      {
+        "id": 17045,
+        "name": "Cassian Rae",
+        "type": "Person",
+        "count": 3,
+        "is_bandmate": false
+      },
+      {
+        "id": 17046,
+        "name": "The Brine Choir",
+        "type": "MusicalGroup",
+        "count": 3,
+        "is_bandmate": false
+      },
+      {
+        "id": 17257,
+        "name": "Lila \"Lilly\" Hartman",
+        "type": "Person",
+        "count": 3,
+        "is_bandmate": true
+      },
+      {
+        "id": 17258,
+        "name": "Jade Thompson",
+        "type": "Person",
+        "count": 3,
+        "is_bandmate": true
+      },
+      {
+        "id": 17259,
+        "name": "Sophie Ramirez",
+        "type": "Person",
+        "count": 3,
+        "is_bandmate": true
+      },
+      {
+        "id": 17226,
+        "name": "Kai Reynolds",
+        "type": "Person",
+        "count": 2,
+        "is_bandmate": false
+      },
+      {
+        "id": 17164,
+        "name": "Rusty Riggins",
+        "type": "Person",
+        "count": 2,
+        "is_bandmate": false
+      },
+      {
+        "id": 17189,
+        "name": "Ewan MacCrae",
+        "type": "Person",
+        "count": 2,
+        "is_bandmate": false
+      },
+      {
+        "id": 17191,
+        "name": "Freya Lindholm",
+        "type": "Person",
+        "count": 2,
+        "is_bandmate": false
+      },
+      {
+        "id": 16960,
+        "name": "Violet Engines",
+        "type": "MusicalGroup",
+        "count": 1,
+        "is_bandmate": false
+      }
+    ],
+    "collaborator_impact": [
+      {
+        "id": 17256,
+        "name": "Maya Jensen",
+        "type": "Person",
+        "is_bandmate": true,
+        "collab_count": 4,
+        "first_collab_year": 2024,
+        "works_before": 0,
+        "notable_before": 0,
+        "works_after": 5,
+        "works_after_non_sailor": 1,
+        "notable_after": 5,
+        "notable_after_non_sailor": 1,
+        "of_works_after": 5
+      },
+      {
+        "id": 17041,
+        "name": "Arlo Sterling",
+        "type": "Person",
+        "is_bandmate": false,
+        "collab_count": 3,
+        "first_collab_year": 2034,
+        "works_before": 0,
+        "notable_before": 0,
+        "works_after": 3,
+        "works_after_non_sailor": 0,
+        "notable_after": 3,
+        "notable_after_non_sailor": 0,
+        "of_works_after": 3
+      },
+      {
+        "id": 17042,
+        "name": "Lyra Blaze",
+        "type": "Person",
+        "is_bandmate": false,
+        "collab_count": 3,
+        "first_collab_year": 2034,
+        "works_before": 0,
+        "notable_before": 0,
+        "works_after": 3,
+        "works_after_non_sailor": 0,
+        "notable_after": 3,
+        "notable_after_non_sailor": 0,
+        "of_works_after": 3
+      },
+      {
+        "id": 17043,
+        "name": "Orion Cruz",
+        "type": "Person",
+        "is_bandmate": false,
+        "collab_count": 3,
+        "first_collab_year": 2034,
+        "works_before": 0,
+        "notable_before": 0,
+        "works_after": 3,
+        "works_after_non_sailor": 0,
+        "notable_after": 3,
+        "notable_after_non_sailor": 0,
+        "of_works_after": 3
+      },
+      {
+        "id": 17044,
+        "name": "Elara May",
+        "type": "Person",
+        "is_bandmate": false,
+        "collab_count": 3,
+        "first_collab_year": 2034,
+        "works_before": 0,
+        "notable_before": 0,
+        "works_after": 3,
+        "works_after_non_sailor": 0,
+        "notable_after": 3,
+        "notable_after_non_sailor": 0,
+        "of_works_after": 3
+      },
+      {
+        "id": 17045,
+        "name": "Cassian Rae",
+        "type": "Person",
+        "is_bandmate": false,
+        "collab_count": 3,
+        "first_collab_year": 2034,
+        "works_before": 0,
+        "notable_before": 0,
+        "works_after": 3,
+        "works_after_non_sailor": 0,
+        "notable_after": 3,
+        "notable_after_non_sailor": 0,
+        "of_works_after": 3
+      },
+      {
+        "id": 17046,
+        "name": "The Brine Choir",
+        "type": "MusicalGroup",
+        "is_bandmate": false,
+        "collab_count": 3,
+        "first_collab_year": 2034,
+        "works_before": 0,
+        "notable_before": 0,
+        "works_after": 7,
+        "works_after_non_sailor": 4,
+        "notable_after": 4,
+        "notable_after_non_sailor": 1,
+        "of_works_after": 7
+      },
+      {
+        "id": 17257,
+        "name": "Lila \"Lilly\" Hartman",
+        "type": "Person",
+        "is_bandmate": true,
+        "collab_count": 3,
+        "first_collab_year": 2024,
+        "works_before": 0,
+        "notable_before": 0,
+        "works_after": 3,
+        "works_after_non_sailor": 0,
+        "notable_after": 3,
+        "notable_after_non_sailor": 0,
+        "of_works_after": 3
+      },
+      {
+        "id": 17258,
+        "name": "Jade Thompson",
+        "type": "Person",
+        "is_bandmate": true,
+        "collab_count": 3,
+        "first_collab_year": 2024,
+        "works_before": 0,
+        "notable_before": 0,
+        "works_after": 3,
+        "works_after_non_sailor": 0,
+        "notable_after": 3,
+        "notable_after_non_sailor": 0,
+        "of_works_after": 3
+      },
+      {
+        "id": 17259,
+        "name": "Sophie Ramirez",
+        "type": "Person",
+        "is_bandmate": true,
+        "collab_count": 3,
+        "first_collab_year": 2024,
+        "works_before": 0,
+        "notable_before": 0,
+        "works_after": 5,
+        "works_after_non_sailor": 2,
+        "notable_after": 5,
+        "notable_after_non_sailor": 2,
+        "of_works_after": 5
+      },
+      {
+        "id": 17226,
+        "name": "Kai Reynolds",
+        "type": "Person",
+        "is_bandmate": false,
+        "collab_count": 2,
+        "first_collab_year": 2029,
+        "works_before": 0,
+        "notable_before": 0,
+        "works_after": 3,
+        "works_after_non_sailor": 1,
+        "notable_after": 3,
+        "notable_after_non_sailor": 1,
+        "of_works_after": 3
+      },
+      {
+        "id": 17164,
+        "name": "Rusty Riggins",
+        "type": "Person",
+        "is_bandmate": false,
+        "collab_count": 2,
+        "first_collab_year": 2024,
+        "works_before": 4,
+        "notable_before": 4,
+        "works_after": 2,
+        "works_after_non_sailor": 0,
+        "notable_after": 2,
+        "notable_after_non_sailor": 0,
+        "of_works_after": 2
+      },
+      {
+        "id": 17189,
+        "name": "Ewan MacCrae",
+        "type": "Person",
+        "is_bandmate": false,
+        "collab_count": 2,
+        "first_collab_year": 2034,
+        "works_before": 3,
+        "notable_before": 3,
+        "works_after": 2,
+        "works_after_non_sailor": 0,
+        "notable_after": 2,
+        "notable_after_non_sailor": 0,
+        "of_works_after": 2
+      },
+      {
+        "id": 17191,
+        "name": "Freya Lindholm",
+        "type": "Person",
+        "is_bandmate": false,
+        "collab_count": 2,
+        "first_collab_year": 2034,
+        "works_before": 3,
+        "notable_before": 3,
+        "works_after": 2,
+        "works_after_non_sailor": 0,
+        "notable_after": 2,
+        "notable_after_non_sailor": 0,
+        "of_works_after": 2
+      },
+      {
+        "id": 16960,
+        "name": "Violet Engines",
+        "type": "MusicalGroup",
+        "is_bandmate": false,
+        "collab_count": 1,
+        "first_collab_year": 2031,
+        "works_before": 0,
+        "notable_before": 0,
+        "works_after": 5,
+        "works_after_non_sailor": 4,
+        "notable_after": 2,
+        "notable_after_non_sailor": 2,
+        "of_works_after": 0
+      },
+      {
+        "id": 16958,
+        "name": "Zane Cruz",
+        "type": "Person",
+        "is_bandmate": false,
+        "collab_count": 1,
+        "first_collab_year": 2031,
+        "works_before": 0,
+        "notable_before": 0,
+        "works_after": 2,
+        "works_after_non_sailor": 1,
+        "notable_after": 1,
+        "notable_after_non_sailor": 1,
+        "of_works_after": 0
+      },
+      {
+        "id": 16959,
+        "name": "Iris Moon",
+        "type": "Person",
+        "is_bandmate": false,
+        "collab_count": 1,
+        "first_collab_year": 2031,
+        "works_before": 0,
+        "notable_before": 0,
+        "works_after": 2,
+        "works_after_non_sailor": 1,
+        "notable_after": 1,
+        "notable_after_non_sailor": 1,
+        "of_works_after": 0
+      },
+      {
+        "id": 17349,
+        "name": "Beatrice Albright",
+        "type": "Person",
+        "is_bandmate": false,
+        "collab_count": 1,
+        "first_collab_year": 2031,
+        "works_before": 0,
+        "notable_before": 0,
+        "works_after": 7,
+        "works_after_non_sailor": 6,
+        "notable_after": 7,
+        "notable_after_non_sailor": 6,
+        "of_works_after": 7
+      },
+      {
+        "id": 17355,
+        "name": "Daniel O'Connell",
+        "type": "Person",
+        "is_bandmate": false,
+        "collab_count": 1,
+        "first_collab_year": 2031,
+        "works_before": 0,
+        "notable_before": 0,
+        "works_after": 7,
+        "works_after_non_sailor": 6,
+        "notable_after": 7,
+        "notable_after_non_sailor": 6,
+        "of_works_after": 7
+      },
+      {
+        "id": 17227,
+        "name": "Aiden Harper",
+        "type": "Person",
+        "is_bandmate": false,
+        "collab_count": 1,
+        "first_collab_year": 2029,
+        "works_before": 0,
+        "notable_before": 0,
+        "works_after": 2,
+        "works_after_non_sailor": 1,
+        "notable_after": 2,
+        "notable_after_non_sailor": 1,
+        "of_works_after": 2
+      }
+    ],
+    "influenced_direct": [
+      {
+        "id": 17110,
+        "name": "The Hollow Monarchs",
+        "type": "MusicalGroup",
+        "count": 3
+      },
+      {
+        "id": 17022,
+        "name": "Cassette Future",
+        "type": "MusicalGroup",
+        "count": 2
+      },
+      {
+        "id": 17361,
+        "name": "Copper Canyon Ghosts",
+        "type": "MusicalGroup",
+        "count": 2
+      },
+      {
+        "id": 17032,
+        "name": "Silver Veil",
+        "type": "MusicalGroup",
+        "count": 1
+      },
+      {
+        "id": 17063,
+        "name": "The Phantom Operators",
+        "type": "MusicalGroup",
+        "count": 1
+      },
+      {
+        "id": 17126,
+        "name": "Cassian Storm",
+        "type": "Person",
+        "count": 1
+      },
+      {
+        "id": 17155,
+        "name": "Claire Holmes",
+        "type": "Person",
+        "count": 1
+      },
+      {
+        "id": 16960,
+        "name": "Violet Engines",
+        "type": "MusicalGroup",
+        "count": 1
+      },
+      {
+        "id": 16971,
+        "name": "Jasper Quinn",
+        "type": "Person",
+        "count": 1
+      },
+      {
+        "id": 16996,
+        "name": "Crimson Carriage",
+        "type": "MusicalGroup",
+        "count": 1
+      },
+      {
+        "id": 17100,
+        "name": "Rainfall Fiction",
+        "type": "MusicalGroup",
+        "count": 1
+      },
+      {
+        "id": 17120,
+        "name": "Selkie's Hollow",
+        "type": "MusicalGroup",
+        "count": 1
+      },
+      {
+        "id": 17146,
+        "name": "Julia Carter",
+        "type": "Person",
+        "count": 1
+      },
+      {
+        "id": 17235,
+        "name": "Genevieve Bell",
+        "type": "Person",
+        "count": 1
+      },
+      {
+        "id": 17243,
+        "name": "Mariner's Refrain",
+        "type": "MusicalGroup",
+        "count": 1
+      }
+    ],
+    "influenced_indirect": [],
+    "ego_graph": {
+      "nodes": [
+        {
+          "id": 17255,
+          "name": "Sailor Shift",
+          "type": "Person",
+          "role": "focus"
+        },
+        {
+          "id": 17260,
+          "name": "Ivy Echos",
+          "type": "MusicalGroup",
+          "role": "band"
+        },
+        {
+          "id": 17256,
+          "name": "Maya Jensen",
+          "type": "Person",
+          "role": "collaborator"
+        },
+        {
+          "id": 17041,
+          "name": "Arlo Sterling",
+          "type": "Person",
+          "role": "collaborator"
+        },
+        {
+          "id": 17042,
+          "name": "Lyra Blaze",
+          "type": "Person",
+          "role": "collaborator"
+        },
+        {
+          "id": 17043,
+          "name": "Orion Cruz",
+          "type": "Person",
+          "role": "collaborator"
+        },
+        {
+          "id": 17044,
+          "name": "Elara May",
+          "type": "Person",
+          "role": "collaborator"
+        },
+        {
+          "id": 17045,
+          "name": "Cassian Rae",
+          "type": "Person",
+          "role": "collaborator"
+        },
+        {
+          "id": 17046,
+          "name": "The Brine Choir",
+          "type": "MusicalGroup",
+          "role": "collaborator"
+        },
+        {
+          "id": 17257,
+          "name": "Lila \"Lilly\" Hartman",
+          "type": "Person",
+          "role": "collaborator"
+        },
+        {
+          "id": 17258,
+          "name": "Jade Thompson",
+          "type": "Person",
+          "role": "collaborator"
+        },
+        {
+          "id": 17259,
+          "name": "Sophie Ramirez",
+          "type": "Person",
+          "role": "collaborator"
+        },
+        {
+          "id": 17226,
+          "name": "Kai Reynolds",
+          "type": "Person",
+          "role": "collaborator"
+        },
+        {
+          "id": 17164,
+          "name": "Rusty Riggins",
+          "type": "Person",
+          "role": "collaborator"
+        },
+        {
+          "id": 17299,
+          "name": "The Saltwater Weavers",
+          "type": "MusicalGroup",
+          "role": "influencer"
+        },
+        {
+          "id": 17192,
+          "name": "The Fiddle & The Fjord",
+          "type": "MusicalGroup",
+          "role": "influencer"
+        },
+        {
+          "id": 14934,
+          "name": "Miss Jennifer Williams",
+          "type": "Person",
+          "role": "influencer"
+        },
+        {
+          "id": 14935,
+          "name": "William Robinson",
+          "type": "Person",
+          "role": "influencer"
+        },
+        {
+          "id": 14936,
+          "name": "Judy Yang",
+          "type": "Person",
+          "role": "influencer"
+        },
+        {
+          "id": 14937,
+          "name": "Joanna Avery",
+          "type": "Person",
+          "role": "influencer"
+        },
+        {
+          "id": 14938,
+          "name": "Molly Gonzalez",
+          "type": "Person",
+          "role": "influencer"
+        },
+        {
+          "id": 2705,
+          "name": "Jeremiah Love",
+          "type": "Person",
+          "role": "influencer"
+        },
+        {
+          "id": 2706,
+          "name": "Zachary Francis",
+          "type": "Person",
+          "role": "influencer"
+        },
+        {
+          "id": 2707,
+          "name": "Robert Woods",
+          "type": "Person",
+          "role": "influencer"
+        },
+        {
+          "id": 17110,
+          "name": "The Hollow Monarchs",
+          "type": "MusicalGroup",
+          "role": "influenced_direct"
+        },
+        {
+          "id": 17022,
+          "name": "Cassette Future",
+          "type": "MusicalGroup",
+          "role": "influenced_direct"
+        },
+        {
+          "id": 17361,
+          "name": "Copper Canyon Ghosts",
+          "type": "MusicalGroup",
+          "role": "influenced_direct"
+        },
+        {
+          "id": 17032,
+          "name": "Silver Veil",
+          "type": "MusicalGroup",
+          "role": "influenced_direct"
+        },
+        {
+          "id": 17063,
+          "name": "The Phantom Operators",
+          "type": "MusicalGroup",
+          "role": "influenced_direct"
+        },
+        {
+          "id": 17126,
+          "name": "Cassian Storm",
+          "type": "Person",
+          "role": "influenced_direct"
+        },
+        {
+          "id": 17155,
+          "name": "Claire Holmes",
+          "type": "Person",
+          "role": "influenced_direct"
+        },
+        {
+          "id": 16960,
+          "name": "Violet Engines",
+          "type": "MusicalGroup",
+          "role": "influenced_direct"
+        },
+        {
+          "id": 16971,
+          "name": "Jasper Quinn",
+          "type": "Person",
+          "role": "influenced_direct"
+        },
+        {
+          "id": 16996,
+          "name": "Crimson Carriage",
+          "type": "MusicalGroup",
+          "role": "influenced_direct"
+        },
+        {
+          "id": 17100,
+          "name": "Rainfall Fiction",
+          "type": "MusicalGroup",
+          "role": "influenced_direct"
+        },
+        {
+          "id": 17120,
+          "name": "Selkie's Hollow",
+          "type": "MusicalGroup",
+          "role": "influenced_direct"
+        }
+      ],
+      "links": [
+        {
+          "source": 17255,
+          "target": 17260,
+          "relation": "MemberOf",
+          "weight": 11
+        },
+        {
+          "source": 17255,
+          "target": 17256,
+          "relation": "Collaborator",
+          "weight": 4
+        },
+        {
+          "source": 17255,
+          "target": 17041,
+          "relation": "Collaborator",
+          "weight": 3
+        },
+        {
+          "source": 17255,
+          "target": 17042,
+          "relation": "Collaborator",
+          "weight": 3
+        },
+        {
+          "source": 17255,
+          "target": 17043,
+          "relation": "Collaborator",
+          "weight": 3
+        },
+        {
+          "source": 17255,
+          "target": 17044,
+          "relation": "Collaborator",
+          "weight": 3
+        },
+        {
+          "source": 17255,
+          "target": 17045,
+          "relation": "Collaborator",
+          "weight": 3
+        },
+        {
+          "source": 17255,
+          "target": 17046,
+          "relation": "Collaborator",
+          "weight": 3
+        },
+        {
+          "source": 17255,
+          "target": 17257,
+          "relation": "Collaborator",
+          "weight": 3
+        },
+        {
+          "source": 17255,
+          "target": 17258,
+          "relation": "Collaborator",
+          "weight": 3
+        },
+        {
+          "source": 17255,
+          "target": 17259,
+          "relation": "Collaborator",
+          "weight": 3
+        },
+        {
+          "source": 17255,
+          "target": 17226,
+          "relation": "Collaborator",
+          "weight": 2
+        },
+        {
+          "source": 17255,
+          "target": 17164,
+          "relation": "Collaborator",
+          "weight": 2
+        },
+        {
+          "source": 17255,
+          "target": 17299,
+          "relation": "InfluencedBy",
+          "weight": 2
+        },
+        {
+          "source": 17255,
+          "target": 17192,
+          "relation": "InfluencedBy",
+          "weight": 2
+        },
+        {
+          "source": 17255,
+          "target": 14934,
+          "relation": "InfluencedBy",
+          "weight": 1
+        },
+        {
+          "source": 17255,
+          "target": 14935,
+          "relation": "InfluencedBy",
+          "weight": 1
+        },
+        {
+          "source": 17255,
+          "target": 14936,
+          "relation": "InfluencedBy",
+          "weight": 1
+        },
+        {
+          "source": 17255,
+          "target": 14937,
+          "relation": "InfluencedBy",
+          "weight": 1
+        },
+        {
+          "source": 17255,
+          "target": 14938,
+          "relation": "InfluencedBy",
+          "weight": 1
+        },
+        {
+          "source": 17255,
+          "target": 2705,
+          "relation": "InfluencedBy",
+          "weight": 1
+        },
+        {
+          "source": 17255,
+          "target": 2706,
+          "relation": "InfluencedBy",
+          "weight": 1
+        },
+        {
+          "source": 17255,
+          "target": 2707,
+          "relation": "InfluencedBy",
+          "weight": 1
+        },
+        {
+          "source": 17110,
+          "target": 17255,
+          "relation": "InfluencedBySailor",
+          "weight": 3
+        },
+        {
+          "source": 17022,
+          "target": 17255,
+          "relation": "InfluencedBySailor",
+          "weight": 2
+        },
+        {
+          "source": 17361,
+          "target": 17255,
+          "relation": "InfluencedBySailor",
+          "weight": 2
+        },
+        {
+          "source": 17032,
+          "target": 17255,
+          "relation": "InfluencedBySailor",
+          "weight": 1
+        },
+        {
+          "source": 17063,
+          "target": 17255,
+          "relation": "InfluencedBySailor",
+          "weight": 1
+        },
+        {
+          "source": 17126,
+          "target": 17255,
+          "relation": "InfluencedBySailor",
+          "weight": 1
+        },
+        {
+          "source": 17155,
+          "target": 17255,
+          "relation": "InfluencedBySailor",
+          "weight": 1
+        },
+        {
+          "source": 16960,
+          "target": 17255,
+          "relation": "InfluencedBySailor",
+          "weight": 1
+        },
+        {
+          "source": 16971,
+          "target": 17255,
+          "relation": "InfluencedBySailor",
+          "weight": 1
+        },
+        {
+          "source": 16996,
+          "target": 17255,
+          "relation": "InfluencedBySailor",
+          "weight": 1
+        },
+        {
+          "source": 17100,
+          "target": 17255,
+          "relation": "InfluencedBySailor",
+          "weight": 1
+        },
+        {
+          "source": 17120,
+          "target": 17255,
+          "relation": "InfluencedBySailor",
+          "weight": 1
+        }
+      ]
+    }
+  },
+  "q2_oceanus_folk": {
+    "total_works": 305,
+    "total_artists": 764,
+    "yearly_trend": [
+      {
+        "year": 1992,
+        "of_releases": 1,
+        "of_notable": 1,
+        "influenced_works": 0
+      },
+      {
+        "year": 1993,
+        "of_releases": 3,
+        "of_notable": 2,
+        "influenced_works": 0
+      },
+      {
+        "year": 1994,
+        "of_releases": 3,
+        "of_notable": 2,
+        "influenced_works": 0
+      },
+      {
+        "year": 1995,
+        "of_releases": 5,
+        "of_notable": 2,
+        "influenced_works": 0
+      },
+      {
+        "year": 1997,
+        "of_releases": 2,
+        "of_notable": 1,
+        "influenced_works": 0
+      },
+      {
+        "year": 1999,
+        "of_releases": 2,
+        "of_notable": 1,
+        "influenced_works": 0
+      },
+      {
+        "year": 2000,
+        "of_releases": 1,
+        "of_notable": 1,
+        "influenced_works": 0
+      },
+      {
+        "year": 2001,
+        "of_releases": 3,
+        "of_notable": 1,
+        "influenced_works": 0
+      },
+      {
+        "year": 2004,
+        "of_releases": 7,
+        "of_notable": 7,
+        "influenced_works": 1
+      },
+      {
+        "year": 2005,
+        "of_releases": 3,
+        "of_notable": 1,
+        "influenced_works": 0
+      },
+      {
+        "year": 2007,
+        "of_releases": 3,
+        "of_notable": 2,
+        "influenced_works": 3
+      },
+      {
+        "year": 2008,
+        "of_releases": 2,
+        "of_notable": 1,
+        "influenced_works": 0
+      },
+      {
+        "year": 2009,
+        "of_releases": 2,
+        "of_notable": 1,
+        "influenced_works": 1
+      },
+      {
+        "year": 2010,
+        "of_releases": 12,
+        "of_notable": 11,
+        "influenced_works": 5
+      },
+      {
+        "year": 2011,
+        "of_releases": 1,
+        "of_notable": 1,
+        "influenced_works": 0
+      },
+      {
+        "year": 2012,
+        "of_releases": 0,
+        "of_notable": 0,
+        "influenced_works": 1
+      },
+      {
+        "year": 2013,
+        "of_releases": 19,
+        "of_notable": 15,
+        "influenced_works": 7
+      },
+      {
+        "year": 2014,
+        "of_releases": 2,
+        "of_notable": 2,
+        "influenced_works": 0
+      },
+      {
+        "year": 2016,
+        "of_releases": 2,
+        "of_notable": 2,
+        "influenced_works": 1
+      },
+      {
+        "year": 2017,
+        "of_releases": 21,
+        "of_notable": 18,
+        "influenced_works": 17
+      },
+      {
+        "year": 2018,
+        "of_releases": 0,
+        "of_notable": 0,
+        "influenced_works": 3
+      },
+      {
+        "year": 2019,
+        "of_releases": 1,
+        "of_notable": 1,
+        "influenced_works": 2
+      },
+      {
+        "year": 2020,
+        "of_releases": 19,
+        "of_notable": 19,
+        "influenced_works": 11
+      },
+      {
+        "year": 2021,
+        "of_releases": 3,
+        "of_notable": 3,
+        "influenced_works": 4
+      },
+      {
+        "year": 2022,
+        "of_releases": 5,
+        "of_notable": 5,
+        "influenced_works": 9
+      },
+      {
+        "year": 2023,
+        "of_releases": 34,
+        "of_notable": 34,
+        "influenced_works": 44
+      },
+      {
+        "year": 2024,
+        "of_releases": 13,
+        "of_notable": 10,
+        "influenced_works": 12
+      },
+      {
+        "year": 2025,
+        "of_releases": 11,
+        "of_notable": 9,
+        "influenced_works": 10
+      },
+      {
+        "year": 2026,
+        "of_releases": 25,
+        "of_notable": 22,
+        "influenced_works": 27
+      },
+      {
+        "year": 2027,
+        "of_releases": 6,
+        "of_notable": 5,
+        "influenced_works": 28
+      },
+      {
+        "year": 2028,
+        "of_releases": 11,
+        "of_notable": 5,
+        "influenced_works": 14
+      },
+      {
+        "year": 2029,
+        "of_releases": 19,
+        "of_notable": 17,
+        "influenced_works": 30
+      },
+      {
+        "year": 2030,
+        "of_releases": 9,
+        "of_notable": 5,
+        "influenced_works": 7
+      },
+      {
+        "year": 2031,
+        "of_releases": 14,
+        "of_notable": 12,
+        "influenced_works": 4
+      },
+      {
+        "year": 2032,
+        "of_releases": 4,
+        "of_notable": 2,
+        "influenced_works": 0
+      },
+      {
+        "year": 2033,
+        "of_releases": 3,
+        "of_notable": 2,
+        "influenced_works": 1
+      },
+      {
+        "year": 2034,
+        "of_releases": 11,
+        "of_notable": 8,
+        "influenced_works": 2
+      },
+      {
+        "year": 2035,
+        "of_releases": 8,
+        "of_notable": 5,
+        "influenced_works": 1
+      },
+      {
+        "year": 2036,
+        "of_releases": 3,
+        "of_notable": 2,
+        "influenced_works": 0
+      },
+      {
+        "year": 2037,
+        "of_releases": 5,
+        "of_notable": 2,
+        "influenced_works": 1
+      },
+      {
+        "year": 2038,
+        "of_releases": 4,
+        "of_notable": 3,
+        "influenced_works": 1
+      },
+      {
+        "year": 2040,
+        "of_releases": 3,
+        "of_notable": 1,
+        "influenced_works": 0
+      }
+    ],
+    "influenced_genres": [
+      {
+        "genre": "Oceanus Folk",
+        "count": 98
+      },
+      {
+        "genre": "Dream Pop",
+        "count": 29
+      },
+      {
+        "genre": "Indie Folk",
+        "count": 28
+      },
+      {
+        "genre": "Desert Rock",
+        "count": 24
+      },
+      {
+        "genre": "Space Rock",
+        "count": 17
+      },
+      {
+        "genre": "Synthwave",
+        "count": 11
+      },
+      {
+        "genre": "Americana",
+        "count": 10
+      },
+      {
+        "genre": "Doom Metal",
+        "count": 7
+      },
+      {
+        "genre": "Jazz Surf Rock",
+        "count": 5
+      },
+      {
+        "genre": "Synthpop",
+        "count": 4
+      },
+      {
+        "genre": "Indie Rock",
+        "count": 3
+      },
+      {
+        "genre": "Post-Apocalyptic Folk",
+        "count": 3
+      },
+      {
+        "genre": "Symphonic Metal",
+        "count": 2
+      },
+      {
+        "genre": "Darkwave",
+        "count": 2
+      },
+      {
+        "genre": "Alternative Rock",
+        "count": 2
+      }
+    ],
+    "influenced_artists": [
+      {
+        "id": 3504,
+        "name": "Zacharie Martins",
+        "type": "Person",
+        "count": 4,
+        "primary_genre": "Oceanus Folk"
+      },
+      {
+        "id": 2006,
+        "name": "Filippo Pelli",
+        "type": "Person",
+        "count": 4,
+        "primary_genre": "Oceanus Folk"
+      },
+      {
+        "id": 16802,
+        "name": "Cosmic Drift",
+        "type": "MusicalGroup",
+        "count": 4,
+        "primary_genre": "Indie Folk"
+      },
+      {
+        "id": 4394,
+        "name": "Xiuying Li",
+        "type": "Person",
+        "count": 4,
+        "primary_genre": "Indie Folk"
+      },
+      {
+        "id": 4395,
+        "name": "Xia Cui",
+        "type": "Person",
+        "count": 4,
+        "primary_genre": "Indie Folk"
+      },
+      {
+        "id": 4397,
+        "name": "Lei Shen",
+        "type": "Person",
+        "count": 4,
+        "primary_genre": "Indie Folk"
+      },
+      {
+        "id": 1490,
+        "name": "Yong Shen",
+        "type": "Person",
+        "count": 4,
+        "primary_genre": "Oceanus Folk"
+      },
+      {
+        "id": 1491,
+        "name": "Yong Lai",
+        "type": "Person",
+        "count": 4,
+        "primary_genre": "Oceanus Folk"
+      },
+      {
+        "id": 1492,
+        "name": "Juan Yu",
+        "type": "Person",
+        "count": 4,
+        "primary_genre": "Oceanus Folk"
+      },
+      {
+        "id": 1493,
+        "name": "Lei Jin",
+        "type": "Person",
+        "count": 4,
+        "primary_genre": "Oceanus Folk"
+      },
+      {
+        "id": 16797,
+        "name": "Loro",
+        "type": "MusicalGroup",
+        "count": 4,
+        "primary_genre": "Oceanus Folk"
+      },
+      {
+        "id": 1180,
+        "name": "Guiying Liao",
+        "type": "Person",
+        "count": 4,
+        "primary_genre": "Desert Rock"
+      },
+      {
+        "id": 16753,
+        "name": "Crimson Theorem",
+        "type": "MusicalGroup",
+        "count": 4,
+        "primary_genre": "Desert Rock"
+      },
+      {
+        "id": 1182,
+        "name": "Yan Zou",
+        "type": "Person",
+        "count": 4,
+        "primary_genre": "Desert Rock"
+      },
+      {
+        "id": 16892,
+        "name": "Embers of Wrath",
+        "type": "MusicalGroup",
+        "count": 3,
+        "primary_genre": "Oceanus Folk"
+      }
+    ],
+    "influenced_cross_genre_artists": [
+      {
+        "id": 3363,
+        "name": "Xiuying Xie",
+        "type": "Person",
+        "count": 3,
+        "primary_genre": "Synthwave"
+      },
+      {
+        "id": 3366,
+        "name": "Xiuying Yao",
+        "type": "Person",
+        "count": 3,
+        "primary_genre": "Darkwave"
+      },
+      {
+        "id": 16848,
+        "name": "Blazing Collective",
+        "type": "MusicalGroup",
+        "count": 3,
+        "primary_genre": "Space Rock"
+      },
+      {
+        "id": 3544,
+        "name": "Ming Zhao",
+        "type": "Person",
+        "count": 3,
+        "primary_genre": "Space Rock"
+      },
+      {
+        "id": 3545,
+        "name": "Jonathan Diaz",
+        "type": "Person",
+        "count": 3,
+        "primary_genre": "Space Rock"
+      },
+      {
+        "id": 2850,
+        "name": "Min Fu",
+        "type": "Person",
+        "count": 2,
+        "primary_genre": "Lo-Fi Electronica"
+      },
+      {
+        "id": 5781,
+        "name": "Fang Xiong",
+        "type": "Person",
+        "count": 2,
+        "primary_genre": "Indie Folk"
+      },
+      {
+        "id": 3364,
+        "name": "Jun Lin",
+        "type": "Person",
+        "count": 2,
+        "primary_genre": "Synthwave"
+      },
+      {
+        "id": 593,
+        "name": "Li Lei",
+        "type": "Person",
+        "count": 2,
+        "primary_genre": "Dream Pop"
+      },
+      {
+        "id": 16802,
+        "name": "Cosmic Drift",
+        "type": "MusicalGroup",
+        "count": 2,
+        "primary_genre": "Indie Folk"
+      },
+      {
+        "id": 4394,
+        "name": "Xiuying Li",
+        "type": "Person",
+        "count": 2,
+        "primary_genre": "Indie Folk"
+      },
+      {
+        "id": 4395,
+        "name": "Xia Cui",
+        "type": "Person",
+        "count": 2,
+        "primary_genre": "Indie Folk"
+      },
+      {
+        "id": 4397,
+        "name": "Lei Shen",
+        "type": "Person",
+        "count": 2,
+        "primary_genre": "Indie Folk"
+      },
+      {
+        "id": 7493,
+        "name": "Tao Bai",
+        "type": "Person",
+        "count": 2,
+        "primary_genre": "Desert Rock"
+      },
+      {
+        "id": 2325,
+        "name": "Chao Zeng",
+        "type": "Person",
+        "count": 2,
+        "primary_genre": "Americana"
+      }
+    ],
+    "inspired_by_before_sailor": [
+      {
+        "genre": "Oceanus Folk",
+        "count": 70
+      },
+      {
+        "genre": "Indie Folk",
+        "count": 60
+      },
+      {
+        "genre": "Synthwave",
+        "count": 10
+      },
+      {
+        "genre": "Synthpop",
+        "count": 7
+      },
+      {
+        "genre": "Doom Metal",
+        "count": 6
+      },
+      {
+        "genre": "Psychedelic Rock",
+        "count": 2
+      },
+      {
+        "genre": "Dream Pop",
+        "count": 2
+      },
+      {
+        "genre": "Alternative Rock",
+        "count": 2
+      },
+      {
+        "genre": "Americana",
+        "count": 1
+      },
+      {
+        "genre": "Southern Gothic Rock",
+        "count": 1
+      }
+    ],
+    "inspired_by_since_sailor": [
+      {
+        "genre": "Oceanus Folk",
+        "count": 77
+      },
+      {
+        "genre": "Indie Folk",
+        "count": 40
+      },
+      {
+        "genre": "Dream Pop",
+        "count": 13
+      },
+      {
+        "genre": "Psychedelic Rock",
+        "count": 10
+      },
+      {
+        "genre": "Synthwave",
+        "count": 9
+      },
+      {
+        "genre": "Doom Metal",
+        "count": 8
+      },
+      {
+        "genre": "Desert Rock",
+        "count": 8
+      },
+      {
+        "genre": "Indie Rock",
+        "count": 7
+      },
+      {
+        "genre": "Alternative Rock",
+        "count": 6
+      },
+      {
+        "genre": "Blues Rock",
+        "count": 4
+      }
+    ]
+  },
+  "q3_rising_stars": {
+    "top_of_artists": [
+      {
+        "id": 17327,
+        "name": "Drowned Harbor",
+        "type": "MusicalGroup",
+        "bands": [],
+        "members": [
+          {
+            "id": 17323,
+            "name": "Orin Caldwell",
+            "type": "Person"
+          },
+          {
+            "id": 17324,
+            "name": "Selena Marrow",
+            "type": "Person"
+          },
+          {
+            "id": 17325,
+            "name": "Thorne Rivenhall",
+            "type": "Person"
+          },
+          {
+            "id": 17326,
+            "name": "Jonas Fenwick",
+            "type": "Person"
+          }
+        ],
+        "total_works": 12,
+        "of_works": 12,
+        "notable_works": 5,
+        "notable_rate": 41.7,
+        "influenced_others": 13,
+        "connected_to_sailor": false,
+        "debut_year": 2005,
+        "latest_year": 2013,
+        "rising_score": 71.5,
+        "trajectory": [
+          {
+            "year": 2005,
+            "works": 3,
+            "cum_works": 3,
+            "cum_notable": 1
+          },
+          {
+            "year": 2008,
+            "works": 2,
+            "cum_works": 5,
+            "cum_notable": 2
+          },
+          {
+            "year": 2010,
+            "works": 3,
+            "cum_works": 8,
+            "cum_notable": 4
+          },
+          {
+            "year": 2013,
+            "works": 4,
+            "cum_works": 12,
+            "cum_notable": 5
+          }
+        ]
+      },
+      {
+        "id": 17260,
+        "name": "Ivy Echos",
+        "type": "MusicalGroup",
+        "bands": [],
+        "members": [
+          {
+            "id": 17255,
+            "name": "Sailor Shift",
+            "type": "Person"
+          },
+          {
+            "id": 17256,
+            "name": "Maya Jensen",
+            "type": "Person"
+          },
+          {
+            "id": 17257,
+            "name": "Lila \"Lilly\" Hartman",
+            "type": "Person"
+          },
+          {
+            "id": 17258,
+            "name": "Jade Thompson",
+            "type": "Person"
+          },
+          {
+            "id": 17259,
+            "name": "Sophie Ramirez",
+            "type": "Person"
+          }
+        ],
+        "total_works": 11,
+        "of_works": 11,
+        "notable_works": 4,
+        "notable_rate": 36.4,
+        "influenced_others": 14,
+        "connected_to_sailor": false,
+        "debut_year": 2024,
+        "latest_year": 2026,
+        "rising_score": 69.0,
+        "trajectory": [
+          {
+            "year": 2024,
+            "works": 4,
+            "cum_works": 4,
+            "cum_notable": 1
+          },
+          {
+            "year": 2025,
+            "works": 3,
+            "cum_works": 7,
+            "cum_notable": 2
+          },
+          {
+            "year": 2026,
+            "works": 4,
+            "cum_works": 11,
+            "cum_notable": 4
+          }
+        ]
+      },
+      {
+        "id": 17299,
+        "name": "The Saltwater Weavers",
+        "type": "MusicalGroup",
+        "bands": [],
+        "members": [
+          {
+            "id": 17295,
+            "name": "Silas Finch",
+            "type": "Person"
+          },
+          {
+            "id": 17296,
+            "name": "Coralia Bellweather",
+            "type": "Person"
+          },
+          {
+            "id": 17297,
+            "name": "Barnaby Quill",
+            "type": "Person"
+          },
+          {
+            "id": 17298,
+            "name": "Marina Grey",
+            "type": "Person"
+          }
+        ],
+        "total_works": 9,
+        "of_works": 9,
+        "notable_works": 4,
+        "notable_rate": 44.4,
+        "influenced_others": 15,
+        "connected_to_sailor": false,
+        "debut_year": 1995,
+        "latest_year": 2001,
+        "rising_score": 67.5,
+        "trajectory": [
+          {
+            "year": 1995,
+            "works": 2,
+            "cum_works": 2,
+            "cum_notable": 1
+          },
+          {
+            "year": 1997,
+            "works": 2,
+            "cum_works": 4,
+            "cum_notable": 2
+          },
+          {
+            "year": 1999,
+            "works": 2,
+            "cum_works": 6,
+            "cum_notable": 3
+          },
+          {
+            "year": 2001,
+            "works": 3,
+            "cum_works": 9,
+            "cum_notable": 4
+          }
+        ]
+      },
+      {
+        "id": 17340,
+        "name": "Orla Seabloom",
+        "type": "Person",
+        "bands": [],
+        "members": [],
+        "total_works": 8,
+        "of_works": 8,
+        "notable_works": 8,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": false,
+        "debut_year": 2029,
+        "latest_year": 2029,
+        "rising_score": 40.0,
+        "trajectory": [
+          {
+            "year": 2029,
+            "works": 8,
+            "cum_works": 8,
+            "cum_notable": 8
+          }
+        ]
+      },
+      {
+        "id": 17314,
+        "name": "The Tide Singer's Knot",
+        "type": "MusicalGroup",
+        "bands": [],
+        "members": [
+          {
+            "id": 17309,
+            "name": "Levi Holloway",
+            "type": "Person"
+          },
+          {
+            "id": 17310,
+            "name": "Marin Thorne",
+            "type": "Person"
+          },
+          {
+            "id": 17311,
+            "name": "Jonah Calloway",
+            "type": "Person"
+          },
+          {
+            "id": 17312,
+            "name": "Eleanor Wren",
+            "type": "Person"
+          },
+          {
+            "id": 17313,
+            "name": "Caleb Foster",
+            "type": "Person"
+          }
+        ],
+        "total_works": 8,
+        "of_works": 8,
+        "notable_works": 4,
+        "notable_rate": 50.0,
+        "influenced_others": 13,
+        "connected_to_sailor": false,
+        "debut_year": 1993,
+        "latest_year": 1995,
+        "rising_score": 60.5,
+        "trajectory": [
+          {
+            "year": 1993,
+            "works": 3,
+            "cum_works": 3,
+            "cum_notable": 2
+          },
+          {
+            "year": 1994,
+            "works": 2,
+            "cum_works": 5,
+            "cum_notable": 3
+          },
+          {
+            "year": 1995,
+            "works": 3,
+            "cum_works": 8,
+            "cum_notable": 4
+          }
+        ]
+      },
+      {
+        "id": 17349,
+        "name": "Beatrice Albright",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17361,
+            "name": "Copper Canyon Ghosts",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 7,
+        "of_works": 7,
+        "notable_works": 7,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2031,
+        "latest_year": 2035,
+        "rising_score": 47.0,
+        "trajectory": [
+          {
+            "year": 2031,
+            "works": 5,
+            "cum_works": 5,
+            "cum_notable": 5
+          },
+          {
+            "year": 2034,
+            "works": 1,
+            "cum_works": 6,
+            "cum_notable": 6
+          },
+          {
+            "year": 2035,
+            "works": 1,
+            "cum_works": 7,
+            "cum_notable": 7
+          }
+        ]
+      },
+      {
+        "id": 17355,
+        "name": "Daniel O'Connell",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17361,
+            "name": "Copper Canyon Ghosts",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 7,
+        "of_works": 7,
+        "notable_works": 7,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2031,
+        "latest_year": 2035,
+        "rising_score": 47.0,
+        "trajectory": [
+          {
+            "year": 2031,
+            "works": 5,
+            "cum_works": 5,
+            "cum_notable": 5
+          },
+          {
+            "year": 2034,
+            "works": 1,
+            "cum_works": 6,
+            "cum_notable": 6
+          },
+          {
+            "year": 2035,
+            "works": 1,
+            "cum_works": 7,
+            "cum_notable": 7
+          }
+        ]
+      },
+      {
+        "id": 17361,
+        "name": "Copper Canyon Ghosts",
+        "type": "MusicalGroup",
+        "bands": [],
+        "members": [
+          {
+            "id": 17349,
+            "name": "Beatrice Albright",
+            "type": "Person"
+          },
+          {
+            "id": 17355,
+            "name": "Daniel O'Connell",
+            "type": "Person"
+          }
+        ],
+        "total_works": 7,
+        "of_works": 7,
+        "notable_works": 7,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2034,
+        "latest_year": 2035,
+        "rising_score": 47.0,
+        "trajectory": [
+          {
+            "year": 2034,
+            "works": 4,
+            "cum_works": 4,
+            "cum_notable": 4
+          },
+          {
+            "year": 2035,
+            "works": 3,
+            "cum_works": 7,
+            "cum_notable": 7
+          }
+        ]
+      },
+      {
+        "id": 17046,
+        "name": "The Brine Choir",
+        "type": "MusicalGroup",
+        "bands": [],
+        "members": [
+          {
+            "id": 17041,
+            "name": "Arlo Sterling",
+            "type": "Person"
+          },
+          {
+            "id": 17042,
+            "name": "Lyra Blaze",
+            "type": "Person"
+          },
+          {
+            "id": 17043,
+            "name": "Orion Cruz",
+            "type": "Person"
+          },
+          {
+            "id": 17044,
+            "name": "Elara May",
+            "type": "Person"
+          },
+          {
+            "id": 17045,
+            "name": "Cassian Rae",
+            "type": "Person"
+          }
+        ],
+        "total_works": 7,
+        "of_works": 7,
+        "notable_works": 4,
+        "notable_rate": 57.1,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2034,
+        "latest_year": 2038,
+        "rising_score": 42.5,
+        "trajectory": [
+          {
+            "year": 2034,
+            "works": 3,
+            "cum_works": 3,
+            "cum_notable": 2
+          },
+          {
+            "year": 2035,
+            "works": 2,
+            "cum_works": 5,
+            "cum_notable": 3
+          },
+          {
+            "year": 2038,
+            "works": 2,
+            "cum_works": 7,
+            "cum_notable": 4
+          }
+        ]
+      },
+      {
+        "id": 2006,
+        "name": "Filippo Pelli",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 16755,
+            "name": "Interval Shift",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 11,
+        "of_works": 5,
+        "notable_works": 10,
+        "notable_rate": 90.9,
+        "influenced_others": 13,
+        "connected_to_sailor": false,
+        "debut_year": 2004,
+        "latest_year": 2024,
+        "rising_score": 72.5,
+        "trajectory": [
+          {
+            "year": 2004,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 2007,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 1
+          },
+          {
+            "year": 2010,
+            "works": 3,
+            "cum_works": 5,
+            "cum_notable": 4
+          },
+          {
+            "year": 2013,
+            "works": 2,
+            "cum_works": 7,
+            "cum_notable": 6
+          },
+          {
+            "year": 2014,
+            "works": 1,
+            "cum_works": 8,
+            "cum_notable": 7
+          },
+          {
+            "year": 2017,
+            "works": 2,
+            "cum_works": 10,
+            "cum_notable": 9
+          },
+          {
+            "year": 2024,
+            "works": 1,
+            "cum_works": 11,
+            "cum_notable": 10
+          }
+        ]
+      },
+      {
+        "id": 17256,
+        "name": "Maya Jensen",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17260,
+            "name": "Ivy Echos",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 5,
+        "of_works": 5,
+        "notable_works": 5,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2024,
+        "latest_year": 2037,
+        "rising_score": 40.0,
+        "trajectory": [
+          {
+            "year": 2024,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 2025,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          },
+          {
+            "year": 2026,
+            "works": 1,
+            "cum_works": 3,
+            "cum_notable": 3
+          },
+          {
+            "year": 2033,
+            "works": 1,
+            "cum_works": 4,
+            "cum_notable": 4
+          },
+          {
+            "year": 2037,
+            "works": 1,
+            "cum_works": 5,
+            "cum_notable": 5
+          }
+        ]
+      },
+      {
+        "id": 17259,
+        "name": "Sophie Ramirez",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17260,
+            "name": "Ivy Echos",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 5,
+        "of_works": 5,
+        "notable_works": 5,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2024,
+        "latest_year": 2035,
+        "rising_score": 37.0,
+        "trajectory": [
+          {
+            "year": 2024,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 2025,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          },
+          {
+            "year": 2026,
+            "works": 1,
+            "cum_works": 3,
+            "cum_notable": 3
+          },
+          {
+            "year": 2030,
+            "works": 1,
+            "cum_works": 4,
+            "cum_notable": 4
+          },
+          {
+            "year": 2035,
+            "works": 1,
+            "cum_works": 5,
+            "cum_notable": 5
+          }
+        ]
+      },
+      {
+        "id": 17296,
+        "name": "Coralia Bellweather",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17299,
+            "name": "The Saltwater Weavers",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 5,
+        "of_works": 5,
+        "notable_works": 5,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 1995,
+        "latest_year": 2036,
+        "rising_score": 38.5,
+        "trajectory": [
+          {
+            "year": 1995,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 1997,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          },
+          {
+            "year": 1999,
+            "works": 1,
+            "cum_works": 3,
+            "cum_notable": 3
+          },
+          {
+            "year": 2001,
+            "works": 1,
+            "cum_works": 4,
+            "cum_notable": 4
+          },
+          {
+            "year": 2036,
+            "works": 1,
+            "cum_works": 5,
+            "cum_notable": 5
+          }
+        ]
+      },
+      {
+        "id": 16987,
+        "name": "Tidal Reverie",
+        "type": "MusicalGroup",
+        "bands": [],
+        "members": [
+          {
+            "id": 16983,
+            "name": "Sophie Bennett",
+            "type": "Person"
+          },
+          {
+            "id": 16984,
+            "name": "Michael Harris",
+            "type": "Person"
+          },
+          {
+            "id": 16985,
+            "name": "Kara Lee",
+            "type": "Person"
+          },
+          {
+            "id": 16986,
+            "name": "Ethan Clarke",
+            "type": "Person"
+          }
+        ],
+        "total_works": 5,
+        "of_works": 5,
+        "notable_works": 2,
+        "notable_rate": 40.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2033,
+        "latest_year": 2035,
+        "rising_score": 28.0,
+        "trajectory": [
+          {
+            "year": 2033,
+            "works": 2,
+            "cum_works": 2,
+            "cum_notable": 1
+          },
+          {
+            "year": 2035,
+            "works": 3,
+            "cum_works": 5,
+            "cum_notable": 2
+          }
+        ]
+      },
+      {
+        "id": 17120,
+        "name": "Selkie's Hollow",
+        "type": "MusicalGroup",
+        "bands": [],
+        "members": [
+          {
+            "id": 17118,
+            "name": "Zachary Cole",
+            "type": "Person"
+          },
+          {
+            "id": 17119,
+            "name": "Lia Grant",
+            "type": "Person"
+          }
+        ],
+        "total_works": 5,
+        "of_works": 5,
+        "notable_works": 2,
+        "notable_rate": 40.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2037,
+        "latest_year": 2037,
+        "rising_score": 31.0,
+        "trajectory": [
+          {
+            "year": 2037,
+            "works": 5,
+            "cum_works": 5,
+            "cum_notable": 2
+          }
+        ]
+      },
+      {
+        "id": 1276,
+        "name": "Yong Dong",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 16760,
+            "name": "Fiesta Nocturna",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 13,
+        "of_works": 4,
+        "notable_works": 13,
+        "notable_rate": 100.0,
+        "influenced_others": 10,
+        "connected_to_sailor": false,
+        "debut_year": 2010,
+        "latest_year": 2029,
+        "rising_score": 72.0,
+        "trajectory": [
+          {
+            "year": 2010,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 2013,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          },
+          {
+            "year": 2015,
+            "works": 1,
+            "cum_works": 3,
+            "cum_notable": 3
+          },
+          {
+            "year": 2017,
+            "works": 2,
+            "cum_works": 5,
+            "cum_notable": 5
+          },
+          {
+            "year": 2020,
+            "works": 3,
+            "cum_works": 8,
+            "cum_notable": 8
+          },
+          {
+            "year": 2023,
+            "works": 1,
+            "cum_works": 9,
+            "cum_notable": 9
+          },
+          {
+            "year": 2024,
+            "works": 1,
+            "cum_works": 10,
+            "cum_notable": 10
+          },
+          {
+            "year": 2025,
+            "works": 1,
+            "cum_works": 11,
+            "cum_notable": 11
+          },
+          {
+            "year": 2029,
+            "works": 2,
+            "cum_works": 13,
+            "cum_notable": 13
+          }
+        ]
+      },
+      {
+        "id": 3504,
+        "name": "Zacharie Martins",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 16892,
+            "name": "Embers of Wrath",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 8,
+        "of_works": 4,
+        "notable_works": 8,
+        "notable_rate": 100.0,
+        "influenced_others": 30,
+        "connected_to_sailor": false,
+        "debut_year": 2007,
+        "latest_year": 2027,
+        "rising_score": 107.0,
+        "trajectory": [
+          {
+            "year": 2007,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 2010,
+            "works": 2,
+            "cum_works": 3,
+            "cum_notable": 3
+          },
+          {
+            "year": 2013,
+            "works": 2,
+            "cum_works": 5,
+            "cum_notable": 5
+          },
+          {
+            "year": 2023,
+            "works": 2,
+            "cum_works": 7,
+            "cum_notable": 7
+          },
+          {
+            "year": 2027,
+            "works": 1,
+            "cum_works": 8,
+            "cum_notable": 8
+          }
+        ]
+      },
+      {
+        "id": 16760,
+        "name": "Fiesta Nocturna",
+        "type": "MusicalGroup",
+        "bands": [],
+        "members": [
+          {
+            "id": 1276,
+            "name": "Yong Dong",
+            "type": "Person"
+          },
+          {
+            "id": 5459,
+            "name": "Tao Jin",
+            "type": "Person"
+          }
+        ],
+        "total_works": 6,
+        "of_works": 4,
+        "notable_works": 6,
+        "notable_rate": 100.0,
+        "influenced_others": 5,
+        "connected_to_sailor": false,
+        "debut_year": 2010,
+        "latest_year": 2025,
+        "rising_score": 38.5,
+        "trajectory": [
+          {
+            "year": 2010,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 2013,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          },
+          {
+            "year": 2017,
+            "works": 2,
+            "cum_works": 4,
+            "cum_notable": 4
+          },
+          {
+            "year": 2020,
+            "works": 1,
+            "cum_works": 5,
+            "cum_notable": 5
+          },
+          {
+            "year": 2025,
+            "works": 1,
+            "cum_works": 6,
+            "cum_notable": 6
+          }
+        ]
+      },
+      {
+        "id": 5459,
+        "name": "Tao Jin",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 16760,
+            "name": "Fiesta Nocturna",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 6,
+        "of_works": 4,
+        "notable_works": 6,
+        "notable_rate": 100.0,
+        "influenced_others": 5,
+        "connected_to_sailor": false,
+        "debut_year": 2010,
+        "latest_year": 2025,
+        "rising_score": 38.5,
+        "trajectory": [
+          {
+            "year": 2010,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 2013,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          },
+          {
+            "year": 2017,
+            "works": 2,
+            "cum_works": 4,
+            "cum_notable": 4
+          },
+          {
+            "year": 2020,
+            "works": 1,
+            "cum_works": 5,
+            "cum_notable": 5
+          },
+          {
+            "year": 2025,
+            "works": 1,
+            "cum_works": 6,
+            "cum_notable": 6
+          }
+        ]
+      },
+      {
+        "id": 1843,
+        "name": "Chao Tan",
+        "type": "Person",
+        "bands": [],
+        "members": [],
+        "total_works": 5,
+        "of_works": 4,
+        "notable_works": 5,
+        "notable_rate": 100.0,
+        "influenced_others": 153,
+        "connected_to_sailor": false,
+        "debut_year": 2010,
+        "latest_year": 2023,
+        "rising_score": 405.5,
+        "trajectory": [
+          {
+            "year": 2010,
+            "works": 2,
+            "cum_works": 2,
+            "cum_notable": 2
+          },
+          {
+            "year": 2017,
+            "works": 1,
+            "cum_works": 3,
+            "cum_notable": 3
+          },
+          {
+            "year": 2023,
+            "works": 2,
+            "cum_works": 5,
+            "cum_notable": 5
+          }
+        ]
+      },
+      {
+        "id": 17295,
+        "name": "Silas Finch",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17299,
+            "name": "The Saltwater Weavers",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 4,
+        "of_works": 4,
+        "notable_works": 4,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": false,
+        "debut_year": 1995,
+        "latest_year": 2001,
+        "rising_score": 20.0,
+        "trajectory": [
+          {
+            "year": 1995,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 1997,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          },
+          {
+            "year": 1999,
+            "works": 1,
+            "cum_works": 3,
+            "cum_notable": 3
+          },
+          {
+            "year": 2001,
+            "works": 1,
+            "cum_works": 4,
+            "cum_notable": 4
+          }
+        ]
+      },
+      {
+        "id": 17297,
+        "name": "Barnaby Quill",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17299,
+            "name": "The Saltwater Weavers",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 4,
+        "of_works": 4,
+        "notable_works": 4,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": false,
+        "debut_year": 1995,
+        "latest_year": 2001,
+        "rising_score": 20.0,
+        "trajectory": [
+          {
+            "year": 1995,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 1997,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          },
+          {
+            "year": 1999,
+            "works": 1,
+            "cum_works": 3,
+            "cum_notable": 3
+          },
+          {
+            "year": 2001,
+            "works": 1,
+            "cum_works": 4,
+            "cum_notable": 4
+          }
+        ]
+      },
+      {
+        "id": 17298,
+        "name": "Marina Grey",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17299,
+            "name": "The Saltwater Weavers",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 4,
+        "of_works": 4,
+        "notable_works": 4,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": false,
+        "debut_year": 1995,
+        "latest_year": 2001,
+        "rising_score": 20.0,
+        "trajectory": [
+          {
+            "year": 1995,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 1997,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          },
+          {
+            "year": 1999,
+            "works": 1,
+            "cum_works": 3,
+            "cum_notable": 3
+          },
+          {
+            "year": 2001,
+            "works": 1,
+            "cum_works": 4,
+            "cum_notable": 4
+          }
+        ]
+      },
+      {
+        "id": 17309,
+        "name": "Levi Holloway",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17314,
+            "name": "The Tide Singer's Knot",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 4,
+        "of_works": 4,
+        "notable_works": 4,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 1993,
+        "latest_year": 2036,
+        "rising_score": 33.5,
+        "trajectory": [
+          {
+            "year": 1993,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 1994,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          },
+          {
+            "year": 1995,
+            "works": 1,
+            "cum_works": 3,
+            "cum_notable": 3
+          },
+          {
+            "year": 2036,
+            "works": 1,
+            "cum_works": 4,
+            "cum_notable": 4
+          }
+        ]
+      },
+      {
+        "id": 17310,
+        "name": "Marin Thorne",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17314,
+            "name": "The Tide Singer's Knot",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 4,
+        "of_works": 4,
+        "notable_works": 4,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 1993,
+        "latest_year": 2040,
+        "rising_score": 39.5,
+        "trajectory": [
+          {
+            "year": 1993,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 1994,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          },
+          {
+            "year": 1995,
+            "works": 1,
+            "cum_works": 3,
+            "cum_notable": 3
+          },
+          {
+            "year": 2040,
+            "works": 1,
+            "cum_works": 4,
+            "cum_notable": 4
+          }
+        ]
+      }
+    ],
+    "rising_candidates": [
+      {
+        "id": 17349,
+        "name": "Beatrice Albright",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17361,
+            "name": "Copper Canyon Ghosts",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 7,
+        "of_works": 7,
+        "notable_works": 7,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2031,
+        "latest_year": 2035,
+        "rising_score": 47.0,
+        "trajectory": [
+          {
+            "year": 2031,
+            "works": 5,
+            "cum_works": 5,
+            "cum_notable": 5
+          },
+          {
+            "year": 2034,
+            "works": 1,
+            "cum_works": 6,
+            "cum_notable": 6
+          },
+          {
+            "year": 2035,
+            "works": 1,
+            "cum_works": 7,
+            "cum_notable": 7
+          }
+        ]
+      },
+      {
+        "id": 17355,
+        "name": "Daniel O'Connell",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17361,
+            "name": "Copper Canyon Ghosts",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 7,
+        "of_works": 7,
+        "notable_works": 7,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2031,
+        "latest_year": 2035,
+        "rising_score": 47.0,
+        "trajectory": [
+          {
+            "year": 2031,
+            "works": 5,
+            "cum_works": 5,
+            "cum_notable": 5
+          },
+          {
+            "year": 2034,
+            "works": 1,
+            "cum_works": 6,
+            "cum_notable": 6
+          },
+          {
+            "year": 2035,
+            "works": 1,
+            "cum_works": 7,
+            "cum_notable": 7
+          }
+        ]
+      },
+      {
+        "id": 17361,
+        "name": "Copper Canyon Ghosts",
+        "type": "MusicalGroup",
+        "bands": [],
+        "members": [
+          {
+            "id": 17349,
+            "name": "Beatrice Albright",
+            "type": "Person"
+          },
+          {
+            "id": 17355,
+            "name": "Daniel O'Connell",
+            "type": "Person"
+          }
+        ],
+        "total_works": 7,
+        "of_works": 7,
+        "notable_works": 7,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2034,
+        "latest_year": 2035,
+        "rising_score": 47.0,
+        "trajectory": [
+          {
+            "year": 2034,
+            "works": 4,
+            "cum_works": 4,
+            "cum_notable": 4
+          },
+          {
+            "year": 2035,
+            "works": 3,
+            "cum_works": 7,
+            "cum_notable": 7
+          }
+        ]
+      },
+      {
+        "id": 17046,
+        "name": "The Brine Choir",
+        "type": "MusicalGroup",
+        "bands": [],
+        "members": [
+          {
+            "id": 17041,
+            "name": "Arlo Sterling",
+            "type": "Person"
+          },
+          {
+            "id": 17042,
+            "name": "Lyra Blaze",
+            "type": "Person"
+          },
+          {
+            "id": 17043,
+            "name": "Orion Cruz",
+            "type": "Person"
+          },
+          {
+            "id": 17044,
+            "name": "Elara May",
+            "type": "Person"
+          },
+          {
+            "id": 17045,
+            "name": "Cassian Rae",
+            "type": "Person"
+          }
+        ],
+        "total_works": 7,
+        "of_works": 7,
+        "notable_works": 4,
+        "notable_rate": 57.1,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2034,
+        "latest_year": 2038,
+        "rising_score": 42.5,
+        "trajectory": [
+          {
+            "year": 2034,
+            "works": 3,
+            "cum_works": 3,
+            "cum_notable": 2
+          },
+          {
+            "year": 2035,
+            "works": 2,
+            "cum_works": 5,
+            "cum_notable": 3
+          },
+          {
+            "year": 2038,
+            "works": 2,
+            "cum_works": 7,
+            "cum_notable": 4
+          }
+        ]
+      },
+      {
+        "id": 17041,
+        "name": "Arlo Sterling",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17046,
+            "name": "The Brine Choir",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 3,
+        "of_works": 3,
+        "notable_works": 3,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2034,
+        "latest_year": 2038,
+        "rising_score": 31.5,
+        "trajectory": [
+          {
+            "year": 2034,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 2035,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          },
+          {
+            "year": 2038,
+            "works": 1,
+            "cum_works": 3,
+            "cum_notable": 3
+          }
+        ]
+      },
+      {
+        "id": 17042,
+        "name": "Lyra Blaze",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17046,
+            "name": "The Brine Choir",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 3,
+        "of_works": 3,
+        "notable_works": 3,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2034,
+        "latest_year": 2038,
+        "rising_score": 31.5,
+        "trajectory": [
+          {
+            "year": 2034,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 2035,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          },
+          {
+            "year": 2038,
+            "works": 1,
+            "cum_works": 3,
+            "cum_notable": 3
+          }
+        ]
+      },
+      {
+        "id": 17043,
+        "name": "Orion Cruz",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17046,
+            "name": "The Brine Choir",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 3,
+        "of_works": 3,
+        "notable_works": 3,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2034,
+        "latest_year": 2038,
+        "rising_score": 31.5,
+        "trajectory": [
+          {
+            "year": 2034,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 2035,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          },
+          {
+            "year": 2038,
+            "works": 1,
+            "cum_works": 3,
+            "cum_notable": 3
+          }
+        ]
+      },
+      {
+        "id": 17044,
+        "name": "Elara May",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17046,
+            "name": "The Brine Choir",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 3,
+        "of_works": 3,
+        "notable_works": 3,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2034,
+        "latest_year": 2038,
+        "rising_score": 31.5,
+        "trajectory": [
+          {
+            "year": 2034,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 2035,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          },
+          {
+            "year": 2038,
+            "works": 1,
+            "cum_works": 3,
+            "cum_notable": 3
+          }
+        ]
+      },
+      {
+        "id": 17045,
+        "name": "Cassian Rae",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17046,
+            "name": "The Brine Choir",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 3,
+        "of_works": 3,
+        "notable_works": 3,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2034,
+        "latest_year": 2038,
+        "rising_score": 31.5,
+        "trajectory": [
+          {
+            "year": 2034,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 2035,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          },
+          {
+            "year": 2038,
+            "works": 1,
+            "cum_works": 3,
+            "cum_notable": 3
+          }
+        ]
+      },
+      {
+        "id": 17120,
+        "name": "Selkie's Hollow",
+        "type": "MusicalGroup",
+        "bands": [],
+        "members": [
+          {
+            "id": 17118,
+            "name": "Zachary Cole",
+            "type": "Person"
+          },
+          {
+            "id": 17119,
+            "name": "Lia Grant",
+            "type": "Person"
+          }
+        ],
+        "total_works": 5,
+        "of_works": 5,
+        "notable_works": 2,
+        "notable_rate": 40.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2037,
+        "latest_year": 2037,
+        "rising_score": 31.0,
+        "trajectory": [
+          {
+            "year": 2037,
+            "works": 5,
+            "cum_works": 5,
+            "cum_notable": 2
+          }
+        ]
+      },
+      {
+        "id": 16987,
+        "name": "Tidal Reverie",
+        "type": "MusicalGroup",
+        "bands": [],
+        "members": [
+          {
+            "id": 16983,
+            "name": "Sophie Bennett",
+            "type": "Person"
+          },
+          {
+            "id": 16984,
+            "name": "Michael Harris",
+            "type": "Person"
+          },
+          {
+            "id": 16985,
+            "name": "Kara Lee",
+            "type": "Person"
+          },
+          {
+            "id": 16986,
+            "name": "Ethan Clarke",
+            "type": "Person"
+          }
+        ],
+        "total_works": 5,
+        "of_works": 5,
+        "notable_works": 2,
+        "notable_rate": 40.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2033,
+        "latest_year": 2035,
+        "rising_score": 28.0,
+        "trajectory": [
+          {
+            "year": 2033,
+            "works": 2,
+            "cum_works": 2,
+            "cum_notable": 1
+          },
+          {
+            "year": 2035,
+            "works": 3,
+            "cum_works": 5,
+            "cum_notable": 2
+          }
+        ]
+      },
+      {
+        "id": 16983,
+        "name": "Sophie Bennett",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 16987,
+            "name": "Tidal Reverie",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 2,
+        "of_works": 2,
+        "notable_works": 2,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2033,
+        "latest_year": 2035,
+        "rising_score": 22.0,
+        "trajectory": [
+          {
+            "year": 2033,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 2035,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          }
+        ]
+      },
+      {
+        "id": 16984,
+        "name": "Michael Harris",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 16987,
+            "name": "Tidal Reverie",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 2,
+        "of_works": 2,
+        "notable_works": 2,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2033,
+        "latest_year": 2035,
+        "rising_score": 22.0,
+        "trajectory": [
+          {
+            "year": 2033,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 2035,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          }
+        ]
+      },
+      {
+        "id": 16985,
+        "name": "Kara Lee",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 16987,
+            "name": "Tidal Reverie",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 2,
+        "of_works": 2,
+        "notable_works": 2,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2033,
+        "latest_year": 2035,
+        "rising_score": 22.0,
+        "trajectory": [
+          {
+            "year": 2033,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 2035,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          }
+        ]
+      },
+      {
+        "id": 16986,
+        "name": "Ethan Clarke",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 16987,
+            "name": "Tidal Reverie",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 2,
+        "of_works": 2,
+        "notable_works": 2,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2033,
+        "latest_year": 2035,
+        "rising_score": 22.0,
+        "trajectory": [
+          {
+            "year": 2033,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          },
+          {
+            "year": 2035,
+            "works": 1,
+            "cum_works": 2,
+            "cum_notable": 2
+          }
+        ]
+      },
+      {
+        "id": 17118,
+        "name": "Zachary Cole",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17120,
+            "name": "Selkie's Hollow",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 1,
+        "of_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2037,
+        "latest_year": 2037,
+        "rising_score": 20.0,
+        "trajectory": [
+          {
+            "year": 2037,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          }
+        ]
+      },
+      {
+        "id": 17119,
+        "name": "Lia Grant",
+        "type": "Person",
+        "bands": [
+          {
+            "id": 17120,
+            "name": "Selkie's Hollow",
+            "type": "MusicalGroup"
+          }
+        ],
+        "members": [],
+        "total_works": 1,
+        "of_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2037,
+        "latest_year": 2037,
+        "rising_score": 20.0,
+        "trajectory": [
+          {
+            "year": 2037,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          }
+        ]
+      },
+      {
+        "id": 17409,
+        "name": "Isla Quinn",
+        "type": "Person",
+        "bands": [],
+        "members": [],
+        "total_works": 1,
+        "of_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": false,
+        "debut_year": 2033,
+        "latest_year": 2033,
+        "rising_score": 11.0,
+        "trajectory": [
+          {
+            "year": 2033,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          }
+        ]
+      },
+      {
+        "id": 12139,
+        "name": "Amber Smith",
+        "type": "Person",
+        "bands": [],
+        "members": [],
+        "total_works": 1,
+        "of_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "influenced_others": 1,
+        "connected_to_sailor": false,
+        "debut_year": 2030,
+        "latest_year": 2030,
+        "rising_score": 9.0,
+        "trajectory": [
+          {
+            "year": 2030,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          }
+        ]
+      },
+      {
+        "id": 12140,
+        "name": "Gang Zhu",
+        "type": "Person",
+        "bands": [],
+        "members": [],
+        "total_works": 1,
+        "of_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "influenced_others": 1,
+        "connected_to_sailor": false,
+        "debut_year": 2030,
+        "latest_year": 2030,
+        "rising_score": 9.0,
+        "trajectory": [
+          {
+            "year": 2030,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          }
+        ]
+      }
+    ],
+    "rising_candidates_independent": [
+      {
+        "id": 17361,
+        "name": "Copper Canyon Ghosts",
+        "type": "MusicalGroup",
+        "bands": [],
+        "members": [
+          {
+            "id": 17349,
+            "name": "Beatrice Albright",
+            "type": "Person"
+          },
+          {
+            "id": 17355,
+            "name": "Daniel O'Connell",
+            "type": "Person"
+          }
+        ],
+        "total_works": 7,
+        "of_works": 7,
+        "notable_works": 7,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2034,
+        "latest_year": 2035,
+        "rising_score": 47.0,
+        "trajectory": [
+          {
+            "year": 2034,
+            "works": 4,
+            "cum_works": 4,
+            "cum_notable": 4
+          },
+          {
+            "year": 2035,
+            "works": 3,
+            "cum_works": 7,
+            "cum_notable": 7
+          }
+        ]
+      },
+      {
+        "id": 17046,
+        "name": "The Brine Choir",
+        "type": "MusicalGroup",
+        "bands": [],
+        "members": [
+          {
+            "id": 17041,
+            "name": "Arlo Sterling",
+            "type": "Person"
+          },
+          {
+            "id": 17042,
+            "name": "Lyra Blaze",
+            "type": "Person"
+          },
+          {
+            "id": 17043,
+            "name": "Orion Cruz",
+            "type": "Person"
+          },
+          {
+            "id": 17044,
+            "name": "Elara May",
+            "type": "Person"
+          },
+          {
+            "id": 17045,
+            "name": "Cassian Rae",
+            "type": "Person"
+          }
+        ],
+        "total_works": 7,
+        "of_works": 7,
+        "notable_works": 4,
+        "notable_rate": 57.1,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2034,
+        "latest_year": 2038,
+        "rising_score": 42.5,
+        "trajectory": [
+          {
+            "year": 2034,
+            "works": 3,
+            "cum_works": 3,
+            "cum_notable": 2
+          },
+          {
+            "year": 2035,
+            "works": 2,
+            "cum_works": 5,
+            "cum_notable": 3
+          },
+          {
+            "year": 2038,
+            "works": 2,
+            "cum_works": 7,
+            "cum_notable": 4
+          }
+        ]
+      },
+      {
+        "id": 17120,
+        "name": "Selkie's Hollow",
+        "type": "MusicalGroup",
+        "bands": [],
+        "members": [
+          {
+            "id": 17118,
+            "name": "Zachary Cole",
+            "type": "Person"
+          },
+          {
+            "id": 17119,
+            "name": "Lia Grant",
+            "type": "Person"
+          }
+        ],
+        "total_works": 5,
+        "of_works": 5,
+        "notable_works": 2,
+        "notable_rate": 40.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2037,
+        "latest_year": 2037,
+        "rising_score": 31.0,
+        "trajectory": [
+          {
+            "year": 2037,
+            "works": 5,
+            "cum_works": 5,
+            "cum_notable": 2
+          }
+        ]
+      },
+      {
+        "id": 16987,
+        "name": "Tidal Reverie",
+        "type": "MusicalGroup",
+        "bands": [],
+        "members": [
+          {
+            "id": 16983,
+            "name": "Sophie Bennett",
+            "type": "Person"
+          },
+          {
+            "id": 16984,
+            "name": "Michael Harris",
+            "type": "Person"
+          },
+          {
+            "id": 16985,
+            "name": "Kara Lee",
+            "type": "Person"
+          },
+          {
+            "id": 16986,
+            "name": "Ethan Clarke",
+            "type": "Person"
+          }
+        ],
+        "total_works": 5,
+        "of_works": 5,
+        "notable_works": 2,
+        "notable_rate": 40.0,
+        "influenced_others": 0,
+        "connected_to_sailor": true,
+        "debut_year": 2033,
+        "latest_year": 2035,
+        "rising_score": 28.0,
+        "trajectory": [
+          {
+            "year": 2033,
+            "works": 2,
+            "cum_works": 2,
+            "cum_notable": 1
+          },
+          {
+            "year": 2035,
+            "works": 3,
+            "cum_works": 5,
+            "cum_notable": 2
+          }
+        ]
+      },
+      {
+        "id": 17409,
+        "name": "Isla Quinn",
+        "type": "Person",
+        "bands": [],
+        "members": [],
+        "total_works": 1,
+        "of_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": false,
+        "debut_year": 2033,
+        "latest_year": 2033,
+        "rising_score": 11.0,
+        "trajectory": [
+          {
+            "year": 2033,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          }
+        ]
+      },
+      {
+        "id": 12139,
+        "name": "Amber Smith",
+        "type": "Person",
+        "bands": [],
+        "members": [],
+        "total_works": 1,
+        "of_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "influenced_others": 1,
+        "connected_to_sailor": false,
+        "debut_year": 2030,
+        "latest_year": 2030,
+        "rising_score": 9.0,
+        "trajectory": [
+          {
+            "year": 2030,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          }
+        ]
+      },
+      {
+        "id": 12140,
+        "name": "Gang Zhu",
+        "type": "Person",
+        "bands": [],
+        "members": [],
+        "total_works": 1,
+        "of_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "influenced_others": 1,
+        "connected_to_sailor": false,
+        "debut_year": 2030,
+        "latest_year": 2030,
+        "rising_score": 9.0,
+        "trajectory": [
+          {
+            "year": 2030,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          }
+        ]
+      },
+      {
+        "id": 12141,
+        "name": "Min Tian",
+        "type": "Person",
+        "bands": [],
+        "members": [],
+        "total_works": 1,
+        "of_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "influenced_others": 1,
+        "connected_to_sailor": false,
+        "debut_year": 2030,
+        "latest_year": 2030,
+        "rising_score": 9.0,
+        "trajectory": [
+          {
+            "year": 2030,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          }
+        ]
+      },
+      {
+        "id": 12525,
+        "name": "Jie Li",
+        "type": "Person",
+        "bands": [],
+        "members": [],
+        "total_works": 1,
+        "of_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": false,
+        "debut_year": 2030,
+        "latest_year": 2030,
+        "rising_score": 6.5,
+        "trajectory": [
+          {
+            "year": 2030,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          }
+        ]
+      },
+      {
+        "id": 12528,
+        "name": "Mary King",
+        "type": "Person",
+        "bands": [],
+        "members": [],
+        "total_works": 1,
+        "of_works": 1,
+        "notable_works": 1,
+        "notable_rate": 100.0,
+        "influenced_others": 0,
+        "connected_to_sailor": false,
+        "debut_year": 2030,
+        "latest_year": 2030,
+        "rising_score": 6.5,
+        "trajectory": [
+          {
+            "year": 2030,
+            "works": 1,
+            "cum_works": 1,
+            "cum_notable": 1
+          }
+        ]
+      }
+    ]
+  },
+  "record_labels": {
+    "total_active_labels": 1217,
+    "top_overall": [
+      {
+        "id": 174,
+        "name": "Echo Chamber Records",
+        "total_works": 130,
+        "notable_works": 125,
+        "notable_rate": 96.2,
+        "of_works": 9,
+        "of_notable_works": 8,
+        "recorded_count": 118,
+        "distributed_count": 106,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1986,
+        "latest_year": 2030,
+        "top_genre": "Dream Pop"
+      },
+      {
+        "id": 218,
+        "name": "Kamiogawa Rhythms",
+        "total_works": 89,
+        "notable_works": 84,
+        "notable_rate": 94.4,
+        "of_works": 1,
+        "of_notable_works": 1,
+        "recorded_count": 81,
+        "distributed_count": 76,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1984,
+        "latest_year": 2030,
+        "top_genre": "Indie Folk"
+      },
+      {
+        "id": 79,
+        "name": "Mucambo Groove",
+        "total_works": 69,
+        "notable_works": 64,
+        "notable_rate": 92.8,
+        "of_works": 1,
+        "of_notable_works": 1,
+        "recorded_count": 51,
+        "distributed_count": 45,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1991,
+        "latest_year": 2029,
+        "top_genre": "Dream Pop"
+      },
+      {
+        "id": 620,
+        "name": "99Ascent",
+        "total_works": 59,
+        "notable_works": 56,
+        "notable_rate": 94.9,
+        "of_works": 1,
+        "of_notable_works": 1,
+        "recorded_count": 49,
+        "distributed_count": 49,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1987,
+        "latest_year": 2030,
+        "top_genre": "Dream Pop"
+      },
+      {
+        "id": 9,
+        "name": "Colline-Cascade Studios",
+        "total_works": 57,
+        "notable_works": 54,
+        "notable_rate": 94.7,
+        "of_works": 1,
+        "of_notable_works": 1,
+        "recorded_count": 42,
+        "distributed_count": 29,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1997,
+        "latest_year": 2031,
+        "top_genre": "Lo-Fi Electronica"
+      },
+      {
+        "id": 444,
+        "name": "Adra Amplify",
+        "total_works": 55,
+        "notable_works": 55,
+        "notable_rate": 100.0,
+        "of_works": 1,
+        "of_notable_works": 1,
+        "recorded_count": 40,
+        "distributed_count": 29,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1994,
+        "latest_year": 2032,
+        "top_genre": "Indie Folk"
+      },
+      {
+        "id": 32,
+        "name": "Collective Harmony",
+        "total_works": 54,
+        "notable_works": 52,
+        "notable_rate": 96.3,
+        "of_works": 0,
+        "of_notable_works": 0,
+        "recorded_count": 42,
+        "distributed_count": 32,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1985,
+        "latest_year": 2028,
+        "top_genre": "Southern Gothic Rock"
+      },
+      {
+        "id": 575,
+        "name": "Alta Cascata",
+        "total_works": 44,
+        "notable_works": 42,
+        "notable_rate": 95.5,
+        "of_works": 3,
+        "of_notable_works": 3,
+        "recorded_count": 31,
+        "distributed_count": 24,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1997,
+        "latest_year": 2030,
+        "top_genre": "Indie Folk"
+      },
+      {
+        "id": 138,
+        "name": "Adriatic Resonance",
+        "total_works": 42,
+        "notable_works": 41,
+        "notable_rate": 97.6,
+        "of_works": 1,
+        "of_notable_works": 1,
+        "recorded_count": 34,
+        "distributed_count": 26,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1997,
+        "latest_year": 2030,
+        "top_genre": "Dream Pop"
+      },
+      {
+        "id": 2086,
+        "name": "Akademia Sound",
+        "total_works": 38,
+        "notable_works": 38,
+        "notable_rate": 100.0,
+        "of_works": 0,
+        "of_notable_works": 0,
+        "recorded_count": 25,
+        "distributed_count": 23,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1997,
+        "latest_year": 2031,
+        "top_genre": "Indie Folk"
+      },
+      {
+        "id": 745,
+        "name": "Empoli Echo",
+        "total_works": 38,
+        "notable_works": 36,
+        "notable_rate": 94.7,
+        "of_works": 1,
+        "of_notable_works": 1,
+        "recorded_count": 21,
+        "distributed_count": 23,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1990,
+        "latest_year": 2029,
+        "top_genre": "Synthwave"
+      },
+      {
+        "id": 879,
+        "name": "Verdant Horizon",
+        "total_works": 38,
+        "notable_works": 36,
+        "notable_rate": 94.7,
+        "of_works": 2,
+        "of_notable_works": 2,
+        "recorded_count": 29,
+        "distributed_count": 19,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 2001,
+        "latest_year": 2030,
+        "top_genre": "Indie Rock"
+      },
+      {
+        "id": 342,
+        "name": "Archival Resonance Records",
+        "total_works": 37,
+        "notable_works": 37,
+        "notable_rate": 100.0,
+        "of_works": 0,
+        "of_notable_works": 0,
+        "recorded_count": 23,
+        "distributed_count": 28,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1987,
+        "latest_year": 2027,
+        "top_genre": "Southern Gothic Rock"
+      },
+      {
+        "id": 744,
+        "name": "Svadhyaya Sangeet Prakashan",
+        "total_works": 36,
+        "notable_works": 36,
+        "notable_rate": 100.0,
+        "of_works": 1,
+        "of_notable_works": 1,
+        "recorded_count": 22,
+        "distributed_count": 20,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1990,
+        "latest_year": 2029,
+        "top_genre": "Dream Pop"
+      },
+      {
+        "id": 46,
+        "name": "Echo Vault Records",
+        "total_works": 36,
+        "notable_works": 35,
+        "notable_rate": 97.2,
+        "of_works": 2,
+        "of_notable_works": 2,
+        "recorded_count": 31,
+        "distributed_count": 27,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1987,
+        "latest_year": 2029,
+        "top_genre": "Dream Pop"
+      },
+      {
+        "id": 568,
+        "name": "Harmonic Capital Recordings",
+        "total_works": 35,
+        "notable_works": 34,
+        "notable_rate": 97.1,
+        "of_works": 0,
+        "of_notable_works": 0,
+        "recorded_count": 28,
+        "distributed_count": 14,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1996,
+        "latest_year": 2030,
+        "top_genre": "Dream Pop"
+      },
+      {
+        "id": 208,
+        "name": "Twilight Passage",
+        "total_works": 35,
+        "notable_works": 33,
+        "notable_rate": 94.3,
+        "of_works": 5,
+        "of_notable_works": 5,
+        "recorded_count": 23,
+        "distributed_count": 19,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1987,
+        "latest_year": 2029,
+        "top_genre": "Oceanus Folk"
+      },
+      {
+        "id": 979,
+        "name": "Center Sound",
+        "total_works": 33,
+        "notable_works": 31,
+        "notable_rate": 93.9,
+        "of_works": 0,
+        "of_notable_works": 0,
+        "recorded_count": 24,
+        "distributed_count": 18,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 2010,
+        "latest_year": 2030,
+        "top_genre": "Lo-Fi Electronica"
+      },
+      {
+        "id": 2072,
+        "name": "Thyrnau Sound",
+        "total_works": 33,
+        "notable_works": 31,
+        "notable_rate": 93.9,
+        "of_works": 0,
+        "of_notable_works": 0,
+        "recorded_count": 24,
+        "distributed_count": 21,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1984,
+        "latest_year": 2030,
+        "top_genre": "Southern Gothic Rock"
+      },
+      {
+        "id": 1481,
+        "name": "Altopiano Records",
+        "total_works": 32,
+        "notable_works": 32,
+        "notable_rate": 100.0,
+        "of_works": 0,
+        "of_notable_works": 0,
+        "recorded_count": 27,
+        "distributed_count": 27,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1994,
+        "latest_year": 2029,
+        "top_genre": "Indie Folk"
+      }
+    ],
+    "top_oceanus_folk": [
+      {
+        "id": 174,
+        "name": "Echo Chamber Records",
+        "total_works": 130,
+        "notable_works": 125,
+        "notable_rate": 96.2,
+        "of_works": 9,
+        "of_notable_works": 8,
+        "recorded_count": 118,
+        "distributed_count": 106,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1986,
+        "latest_year": 2030,
+        "top_genre": "Dream Pop"
+      },
+      {
+        "id": 208,
+        "name": "Twilight Passage",
+        "total_works": 35,
+        "notable_works": 33,
+        "notable_rate": 94.3,
+        "of_works": 5,
+        "of_notable_works": 5,
+        "recorded_count": 23,
+        "distributed_count": 19,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1987,
+        "latest_year": 2029,
+        "top_genre": "Oceanus Folk"
+      },
+      {
+        "id": 244,
+        "name": "Inflected",
+        "total_works": 13,
+        "notable_works": 12,
+        "notable_rate": 92.3,
+        "of_works": 5,
+        "of_notable_works": 5,
+        "recorded_count": 9,
+        "distributed_count": 9,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1995,
+        "latest_year": 2027,
+        "top_genre": "Oceanus Folk"
+      },
+      {
+        "id": 1331,
+        "name": "Valenciano Tracks",
+        "total_works": 22,
+        "notable_works": 22,
+        "notable_rate": 100.0,
+        "of_works": 5,
+        "of_notable_works": 5,
+        "recorded_count": 15,
+        "distributed_count": 13,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 2000,
+        "latest_year": 2029,
+        "top_genre": "Oceanus Folk"
+      },
+      {
+        "id": 3361,
+        "name": "Spiegel Harmony",
+        "total_works": 10,
+        "notable_works": 9,
+        "notable_rate": 90.0,
+        "of_works": 5,
+        "of_notable_works": 4,
+        "recorded_count": 6,
+        "distributed_count": 7,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 2007,
+        "latest_year": 2024,
+        "top_genre": "Oceanus Folk"
+      },
+      {
+        "id": 652,
+        "name": "Rockville Records",
+        "total_works": 31,
+        "notable_works": 29,
+        "notable_rate": 93.5,
+        "of_works": 4,
+        "of_notable_works": 4,
+        "recorded_count": 24,
+        "distributed_count": 16,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1994,
+        "latest_year": 2029,
+        "top_genre": "Dream Pop"
+      },
+      {
+        "id": 670,
+        "name": "Velvet Grove",
+        "total_works": 6,
+        "notable_works": 6,
+        "notable_rate": 100.0,
+        "of_works": 4,
+        "of_notable_works": 4,
+        "recorded_count": 3,
+        "distributed_count": 4,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 2021,
+        "latest_year": 2028,
+        "top_genre": "Oceanus Folk"
+      },
+      {
+        "id": 14,
+        "name": "Ipecac Echo",
+        "total_works": 12,
+        "notable_works": 12,
+        "notable_rate": 100.0,
+        "of_works": 3,
+        "of_notable_works": 3,
+        "recorded_count": 10,
+        "distributed_count": 5,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 2013,
+        "latest_year": 2028,
+        "top_genre": "Oceanus Folk"
+      },
+      {
+        "id": 4570,
+        "name": "Vallès Vinyl",
+        "total_works": 6,
+        "notable_works": 6,
+        "notable_rate": 100.0,
+        "of_works": 3,
+        "of_notable_works": 3,
+        "recorded_count": 3,
+        "distributed_count": 3,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 2004,
+        "latest_year": 2012,
+        "top_genre": "Oceanus Folk"
+      },
+      {
+        "id": 575,
+        "name": "Alta Cascata",
+        "total_works": 44,
+        "notable_works": 42,
+        "notable_rate": 95.5,
+        "of_works": 3,
+        "of_notable_works": 3,
+        "recorded_count": 31,
+        "distributed_count": 24,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 1997,
+        "latest_year": 2030,
+        "top_genre": "Indie Folk"
+      },
+      {
+        "id": 884,
+        "name": "Haute-Corse Records",
+        "total_works": 20,
+        "notable_works": 19,
+        "notable_rate": 95.0,
+        "of_works": 3,
+        "of_notable_works": 3,
+        "recorded_count": 17,
+        "distributed_count": 13,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 2003,
+        "latest_year": 2030,
+        "top_genre": "Synthwave"
+      },
+      {
+        "id": 1852,
+        "name": "Orge Resonance",
+        "total_works": 19,
+        "notable_works": 19,
+        "notable_rate": 100.0,
+        "of_works": 3,
+        "of_notable_works": 3,
+        "recorded_count": 14,
+        "distributed_count": 8,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 2010,
+        "latest_year": 2029,
+        "top_genre": "Dream Pop"
+      },
+      {
+        "id": 1879,
+        "name": "Fassa Sounds",
+        "total_works": 15,
+        "notable_works": 15,
+        "notable_rate": 100.0,
+        "of_works": 3,
+        "of_notable_works": 3,
+        "recorded_count": 13,
+        "distributed_count": 8,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 2004,
+        "latest_year": 2029,
+        "top_genre": "Doom Metal"
+      },
+      {
+        "id": 2040,
+        "name": "Jaguaribe Sonics",
+        "total_works": 3,
+        "notable_works": 3,
+        "notable_rate": 100.0,
+        "of_works": 3,
+        "of_notable_works": 3,
+        "recorded_count": 3,
+        "distributed_count": 0,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 2004,
+        "latest_year": 2010,
+        "top_genre": "Oceanus Folk"
+      },
+      {
+        "id": 91,
+        "name": "Verdant Groove",
+        "total_works": 25,
+        "notable_works": 24,
+        "notable_rate": 96.0,
+        "of_works": 3,
+        "of_notable_works": 2,
+        "recorded_count": 17,
+        "distributed_count": 11,
+        "produced_works_count": 0,
+        "produced_artists_count": 0,
+        "first_year": 2010,
+        "latest_year": 2032,
+        "top_genre": "Dream Pop"
+      }
+    ],
+    "top_overall_yearly_trend": [
+      {
+        "id": 174,
+        "name": "Echo Chamber Records",
+        "yearly": [
+          {
+            "year": 1986,
+            "works": 1
+          },
+          {
+            "year": 1991,
+            "works": 1
+          },
+          {
+            "year": 1994,
+            "works": 1
+          },
+          {
+            "year": 2000,
+            "works": 1
+          },
+          {
+            "year": 2002,
+            "works": 2
+          },
+          {
+            "year": 2003,
+            "works": 1
+          },
+          {
+            "year": 2004,
+            "works": 6
+          },
+          {
+            "year": 2005,
+            "works": 1
+          },
+          {
+            "year": 2006,
+            "works": 1
+          },
+          {
+            "year": 2007,
+            "works": 2
+          },
+          {
+            "year": 2008,
+            "works": 2
+          },
+          {
+            "year": 2009,
+            "works": 1
+          },
+          {
+            "year": 2010,
+            "works": 7
+          },
+          {
+            "year": 2012,
+            "works": 1
+          },
+          {
+            "year": 2013,
+            "works": 16
+          },
+          {
+            "year": 2014,
+            "works": 1
+          },
+          {
+            "year": 2015,
+            "works": 3
+          },
+          {
+            "year": 2017,
+            "works": 11
+          },
+          {
+            "year": 2019,
+            "works": 4
+          },
+          {
+            "year": 2020,
+            "works": 9
+          },
+          {
+            "year": 2021,
+            "works": 2
+          },
+          {
+            "year": 2022,
+            "works": 6
+          },
+          {
+            "year": 2023,
+            "works": 5
+          },
+          {
+            "year": 2024,
+            "works": 5
+          },
+          {
+            "year": 2025,
+            "works": 7
+          },
+          {
+            "year": 2026,
+            "works": 13
+          },
+          {
+            "year": 2027,
+            "works": 4
+          },
+          {
+            "year": 2028,
+            "works": 4
+          },
+          {
+            "year": 2029,
+            "works": 10
+          },
+          {
+            "year": 2030,
+            "works": 2
+          }
+        ]
+      },
+      {
+        "id": 218,
+        "name": "Kamiogawa Rhythms",
+        "yearly": [
+          {
+            "year": 1984,
+            "works": 1
+          },
+          {
+            "year": 1987,
+            "works": 2
+          },
+          {
+            "year": 1991,
+            "works": 2
+          },
+          {
+            "year": 1993,
+            "works": 1
+          },
+          {
+            "year": 1994,
+            "works": 1
+          },
+          {
+            "year": 1995,
+            "works": 3
+          },
+          {
+            "year": 1997,
+            "works": 7
+          },
+          {
+            "year": 1998,
+            "works": 1
+          },
+          {
+            "year": 1999,
+            "works": 1
+          },
+          {
+            "year": 2000,
+            "works": 4
+          },
+          {
+            "year": 2004,
+            "works": 6
+          },
+          {
+            "year": 2007,
+            "works": 2
+          },
+          {
+            "year": 2010,
+            "works": 5
+          },
+          {
+            "year": 2012,
+            "works": 1
+          },
+          {
+            "year": 2013,
+            "works": 9
+          },
+          {
+            "year": 2014,
+            "works": 1
+          },
+          {
+            "year": 2016,
+            "works": 1
+          },
+          {
+            "year": 2017,
+            "works": 7
+          },
+          {
+            "year": 2019,
+            "works": 1
+          },
+          {
+            "year": 2020,
+            "works": 6
+          },
+          {
+            "year": 2021,
+            "works": 1
+          },
+          {
+            "year": 2022,
+            "works": 1
+          },
+          {
+            "year": 2023,
+            "works": 7
+          },
+          {
+            "year": 2024,
+            "works": 3
+          },
+          {
+            "year": 2025,
+            "works": 1
+          },
+          {
+            "year": 2026,
+            "works": 2
+          },
+          {
+            "year": 2027,
+            "works": 7
+          },
+          {
+            "year": 2028,
+            "works": 1
+          },
+          {
+            "year": 2029,
+            "works": 3
+          },
+          {
+            "year": 2030,
+            "works": 1
+          }
+        ]
+      },
+      {
+        "id": 79,
+        "name": "Mucambo Groove",
+        "yearly": [
+          {
+            "year": 1991,
+            "works": 1
+          },
+          {
+            "year": 1994,
+            "works": 1
+          },
+          {
+            "year": 1999,
+            "works": 1
+          },
+          {
+            "year": 2000,
+            "works": 1
+          },
+          {
+            "year": 2003,
+            "works": 1
+          },
+          {
+            "year": 2004,
+            "works": 3
+          },
+          {
+            "year": 2005,
+            "works": 1
+          },
+          {
+            "year": 2006,
+            "works": 1
+          },
+          {
+            "year": 2007,
+            "works": 4
+          },
+          {
+            "year": 2009,
+            "works": 1
+          },
+          {
+            "year": 2010,
+            "works": 5
+          },
+          {
+            "year": 2011,
+            "works": 1
+          },
+          {
+            "year": 2013,
+            "works": 5
+          },
+          {
+            "year": 2014,
+            "works": 1
+          },
+          {
+            "year": 2015,
+            "works": 2
+          },
+          {
+            "year": 2016,
+            "works": 3
+          },
+          {
+            "year": 2017,
+            "works": 5
+          },
+          {
+            "year": 2018,
+            "works": 3
+          },
+          {
+            "year": 2019,
+            "works": 1
+          },
+          {
+            "year": 2020,
+            "works": 8
+          },
+          {
+            "year": 2021,
+            "works": 1
+          },
+          {
+            "year": 2022,
+            "works": 2
+          },
+          {
+            "year": 2023,
+            "works": 6
+          },
+          {
+            "year": 2024,
+            "works": 2
+          },
+          {
+            "year": 2025,
+            "works": 1
+          },
+          {
+            "year": 2026,
+            "works": 4
+          },
+          {
+            "year": 2027,
+            "works": 1
+          },
+          {
+            "year": 2028,
+            "works": 1
+          },
+          {
+            "year": 2029,
+            "works": 2
+          }
+        ]
+      },
+      {
+        "id": 620,
+        "name": "99Ascent",
+        "yearly": [
+          {
+            "year": 1987,
+            "works": 1
+          },
+          {
+            "year": 1989,
+            "works": 1
+          },
+          {
+            "year": 1992,
+            "works": 1
+          },
+          {
+            "year": 1994,
+            "works": 3
+          },
+          {
+            "year": 1995,
+            "works": 1
+          },
+          {
+            "year": 1996,
+            "works": 1
+          },
+          {
+            "year": 1998,
+            "works": 1
+          },
+          {
+            "year": 2001,
+            "works": 1
+          },
+          {
+            "year": 2002,
+            "works": 2
+          },
+          {
+            "year": 2003,
+            "works": 1
+          },
+          {
+            "year": 2004,
+            "works": 3
+          },
+          {
+            "year": 2008,
+            "works": 1
+          },
+          {
+            "year": 2010,
+            "works": 2
+          },
+          {
+            "year": 2011,
+            "works": 1
+          },
+          {
+            "year": 2012,
+            "works": 2
+          },
+          {
+            "year": 2013,
+            "works": 4
+          },
+          {
+            "year": 2015,
+            "works": 1
+          },
+          {
+            "year": 2016,
+            "works": 1
+          },
+          {
+            "year": 2017,
+            "works": 6
+          },
+          {
+            "year": 2018,
+            "works": 1
+          },
+          {
+            "year": 2019,
+            "works": 1
+          },
+          {
+            "year": 2020,
+            "works": 5
+          },
+          {
+            "year": 2021,
+            "works": 1
+          },
+          {
+            "year": 2023,
+            "works": 2
+          },
+          {
+            "year": 2024,
+            "works": 3
+          },
+          {
+            "year": 2025,
+            "works": 2
+          },
+          {
+            "year": 2026,
+            "works": 2
+          },
+          {
+            "year": 2027,
+            "works": 5
+          },
+          {
+            "year": 2028,
+            "works": 1
+          },
+          {
+            "year": 2029,
+            "works": 1
+          },
+          {
+            "year": 2030,
+            "works": 1
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "name": "Colline-Cascade Studios",
+        "yearly": [
+          {
+            "year": 1997,
+            "works": 2
+          },
+          {
+            "year": 2002,
+            "works": 2
+          },
+          {
+            "year": 2006,
+            "works": 1
+          },
+          {
+            "year": 2007,
+            "works": 2
+          },
+          {
+            "year": 2008,
+            "works": 1
+          },
+          {
+            "year": 2009,
+            "works": 5
+          },
+          {
+            "year": 2010,
+            "works": 5
+          },
+          {
+            "year": 2011,
+            "works": 1
+          },
+          {
+            "year": 2012,
+            "works": 3
+          },
+          {
+            "year": 2013,
+            "works": 1
+          },
+          {
+            "year": 2014,
+            "works": 1
+          },
+          {
+            "year": 2015,
+            "works": 2
+          },
+          {
+            "year": 2016,
+            "works": 1
+          },
+          {
+            "year": 2017,
+            "works": 4
+          },
+          {
+            "year": 2018,
+            "works": 1
+          },
+          {
+            "year": 2019,
+            "works": 2
+          },
+          {
+            "year": 2020,
+            "works": 1
+          },
+          {
+            "year": 2022,
+            "works": 4
+          },
+          {
+            "year": 2023,
+            "works": 2
+          },
+          {
+            "year": 2024,
+            "works": 2
+          },
+          {
+            "year": 2025,
+            "works": 2
+          },
+          {
+            "year": 2026,
+            "works": 4
+          },
+          {
+            "year": 2027,
+            "works": 3
+          },
+          {
+            "year": 2029,
+            "works": 3
+          },
+          {
+            "year": 2030,
+            "works": 1
+          },
+          {
+            "year": 2031,
+            "works": 1
+          }
+        ]
+      }
+    ]
+  }
+}
