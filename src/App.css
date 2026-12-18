@@ -310,8 +310,6 @@ button {
   border-radius: 16px;
 }
 
-/* Card headings */
-
 .panel h2,
 .panel h3,
 .card h2,
@@ -319,120 +317,172 @@ button {
   color: #f1f5f9;
 }
 
-/* Card descriptions */
-
 .panel p,
 .card p {
   color: #94a3b8;
 }
 
+
+
 /* ================================
-   ENTITY DISTRIBUTION DONUT
+   ENTITY DISTRIBUTION
 ================================ */
 
-.donut-row {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 32px;
+.panel .entity-distribution {
+  display: grid !important;
+  grid-template-columns: 180px minmax(0, 1fr) !important;
+  align-items: center !important;
+  gap: 24px !important;
+  width: 100% !important;
   min-height: 260px;
-  padding: 20px 0;
+  padding: 24px 16px !important;
 }
 
-/* Donut chart */
+.panel .entity-chart-wrapper {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px !important;
+  width: 180px !important;
+}
 
-.donut {
+.panel .entity-chart-wrapper .donut {
   position: relative;
-  width: 180px;
-  height: 180px;
-  flex: 0 0 180px;
+  width: 160px;
+  height: 160px;
+  flex: 0 0 160px;
   border-radius: 50%;
 }
 
-.donut::before {
+.panel .entity-chart-wrapper .donut::before {
   content: "";
   position: absolute;
-  inset: 24px;
+  inset: 25px;
   border-radius: 50%;
   background: #111827;
 }
 
-/* Donut center text */
-
-.donut-center {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
+.panel .entity-total {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  gap: 3px;
   text-align: center;
 }
 
-.donut-center strong {
-  margin: 0;
+.panel .entity-total strong {
   color: #f1f5f9;
-  font-size: 28px;
-  font-weight: 700;
-  line-height: 1.2;
+  font-size: 24px;
 }
 
-.donut-center span {
-  margin-top: 4px;
+.panel .entity-total span {
   color: #94a3b8;
-  font-size: 14px;
-  line-height: 1.2;
+  font-size: 12px;
 }
 
-/* Donut legend */
-
-.donut-legend {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  width: 220px;
+.panel .donut-legend {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center;
+  gap: 18px;
+  width: 100%;
   min-width: 0;
 }
 
-/* Each legend row */
-
-.donut-legend-item {
-  display: grid;
-  grid-template-columns: 10px minmax(0, 1fr) 55px;
+.panel .donut-legend-item {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) 65px 48px !important;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   width: 100%;
 }
 
-/* Color indicator */
-
-.donut-legend-item i {
-  display: block;
-  width: 10px;
-  height: 10px;
-  border-radius: 3px;
-}
-
-/* Entity name */
-
-.donut-legend-name {
+.panel .legend-name-group {
+  display: flex !important;
+  align-items: center;
+  gap: 9px;
   min-width: 0;
+}
+
+.panel .legend-name-group i {
+  display: block !important;
+  width: 11px;
+  height: 11px;
+  min-width: 11px;
+  flex: 0 0 11px;
+  border-radius: 50%;
+}
+
+.panel .donut-legend-name {
   color: #cbd5e1;
-  font-size: 14px;
+  font-size: 13px;
   white-space: nowrap;
 }
 
-/* Entity count */
-
-.donut-legend-item strong {
-  display: block;
-  margin: 0;
+.panel .donut-legend-item .legend-count {
   color: #f1f5f9;
-  font-size: 14px;
-  font-weight: 600;
+  font-size: 13px;
   text-align: right;
-  white-space: nowrap;
+  margin: 0;
+}
+
+.panel .donut-legend-item .donut-percentage {
+  color: #94a3b8;
+  font-size: 12px;
+  text-align: right;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1200px) {
+  .panel .entity-distribution {
+    grid-template-columns: 150px minmax(0, 1fr) !important;
+    gap: 16px !important;
+  }
+
+  .panel .entity-chart-wrapper {
+    width: 150px !important;
+  }
+
+  .panel .entity-chart-wrapper .donut {
+    width: 140px;
+    height: 140px;
+    flex-basis: 140px;
+  }
+}
+
+@media (max-width: 600px) {
+  .panel .entity-distribution {
+    grid-template-columns: 112px minmax(0, 1fr) !important;
+    gap: 10px !important;
+    padding: 20px 6px !important;
+  }
+
+  .panel .entity-chart-wrapper {
+    width: 112px !important;
+  }
+
+  .panel .entity-chart-wrapper .donut {
+    width: 105px;
+    height: 105px;
+    flex-basis: 105px;
+  }
+
+  .panel .entity-total strong {
+    font-size: 19px;
+  }
+
+  .panel .donut-legend-item {
+    grid-template-columns: minmax(0, 1fr) 47px 38px !important;
+    gap: 4px;
+  }
+
+  .panel .donut-legend-name,
+  .panel .donut-legend-item .legend-count,
+  .panel .donut-legend-item .donut-percentage {
+    font-size: 10px;
+  }
 }
 
 /* ================================
@@ -507,24 +557,6 @@ button {
   .metrics {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
-  .donut-row {
-    gap: 20px;
-  }
-
-  .donut {
-    width: 150px;
-    height: 150px;
-    flex-basis: 150px;
-  }
-
-  .donut::before {
-    inset: 20px;
-  }
-
-  .donut-legend {
-    width: 190px;
-  }
 }
 
 @media (max-width: 900px) {
@@ -551,17 +583,6 @@ button {
     align-items: flex-start;
     flex-direction: column;
     gap: 8px;
-  }
-
-  .donut-row {
-    flex-direction: column;
-    gap: 24px;
-    padding: 16px 0;
-  }
-
-  .donut-legend {
-    width: 100%;
-    max-width: 260px;
   }
 
   .quality-grid {

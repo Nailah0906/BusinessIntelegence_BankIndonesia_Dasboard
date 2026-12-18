@@ -1,10 +1,13 @@
+
 import { useState } from 'react'
 import SailorImpactSection from '../components/SailorImpactSection'
 import {
   Card,
-  Bars,
   Graph,
   Icon,
+  LollipopChart,
+  DotPlot,
+  Treemap,
 } from '../components/DashboardPrimitives'
 
 export default function ArtistRelationships({
@@ -14,23 +17,29 @@ export default function ArtistRelationships({
   collaborators,
 }) {
   const safeMeta = meta ?? data?.meta ?? {}
+
   const safeArtists = Array.isArray(artistList)
     ? artistList
     : data?.industry_artists?.top_influential ?? []
+
   const safeCollaborators = Array.isArray(collaborators)
     ? collaborators
     : data?.industry_artists?.top_collaborative ?? []
+
   const safePopular = Array.isArray(data?.industry_artists?.top_popular)
     ? data.industry_artists.top_popular
     : []
 
   const sailorProfile = data?.q1_sailor?.profile ?? {}
+
   const sailorCollaborators = Array.isArray(data?.q1_sailor?.collaborators)
     ? data.q1_sailor.collaborators
     : []
+
   const egoNodes = Array.isArray(data?.q1_sailor?.ego_graph?.nodes)
     ? data.q1_sailor.ego_graph.nodes
     : []
+
   const egoLinks = Array.isArray(data?.q1_sailor?.ego_graph?.links)
     ? data.q1_sailor.ego_graph.links
     : []
@@ -38,11 +47,23 @@ export default function ArtistRelationships({
   const activeArtistsCount = Number(
     data?.industry_artists?.total_active_artists ?? 0
   )
+
   const notableWorksCount = Number(
     safeMeta?.notable_with_notoriety_date ?? 0
   )
 
-  // Gabungkan daftar artis unik untuk fitur pencarian & detail
+  // Sailor Shift work composition
+  const totalWorks = Number(sailorProfile.total_works || 0)
+  const notableWorks = Number(sailorProfile.notable_works || 0)
+  const otherWorks = Math.max(0, totalWorks - notableWorks)
+
+  const notablePercentage =
+    totalWorks > 0 ? (notableWorks / totalWorks) * 100 : 0
+
+  const otherPercentage =
+    totalWorks > 0 ? (otherWorks / totalWorks) * 100 : 0
+
+  // Unique artist directory
   const artistDirectory = Array.from(
     new Map(
       [...safeArtists, ...safeCollaborators, ...safePopular]
@@ -55,8 +76,10 @@ export default function ArtistRelationships({
   const [selectedArtistId, setSelectedArtistId] = useState(null)
 
   const normalizedQuery = artistQuery.trim().toLowerCase()
+
   const filteredDirectory = artistDirectory.filter((artist) => {
     if (!normalizedQuery) return true
+
     return (
       String(artist.name || '').toLowerCase().includes(normalizedQuery) ||
       String(artist.primary_genre || '').toLowerCase().includes(normalizedQuery)
@@ -71,6 +94,7 @@ export default function ArtistRelationships({
 
   const handlePickArtistByName = (name) => {
     const match = artistDirectory.find((artist) => artist.name === name)
+
     if (match) {
       setSelectedArtistId(match.id)
     }
@@ -78,7 +102,7 @@ export default function ArtistRelationships({
 
   return (
     <>
-      {/* 1. Ringkasan Statistik Artis */}
+      {/* 1. Artist Statistics */}
       <div className="metrics">
         {[
           [
@@ -127,7 +151,7 @@ export default function ArtistRelationships({
         ))}
       </div>
 
-      {/* 2. Knowledge Graph Sailor Shift */}
+      {/* 2. Sailor Shift Knowledge Graph */}
       {egoNodes.length > 0 ? (
         <Graph nodes={egoNodes} links={egoLinks} />
       ) : (
@@ -139,15 +163,16 @@ export default function ArtistRelationships({
         </Card>
       )}
 
-      {/* 3. Pencarian & Detail Artis */}
+      {/* 3. Artist Search & Detail */}
       <div className="mt-4">
         <Card
           title="Artist Search & Detail"
-          sub="Search by artist name or genre, or click any bar below to inspect metrics."
+          sub="Search by artist name or genre, or select an artist to inspect metrics."
         >
           <div className="toolbar mt-4">
             <label className="search">
               <Icon i={9} />
+
               <input
                 aria-label="Search artist profile"
                 placeholder="Search artist or genre…"
@@ -157,7 +182,9 @@ export default function ArtistRelationships({
             </label>
 
             {artistQuery && (
-              <button onClick={() => setArtistQuery('')}>Clear</button>
+              <button onClick={() => setArtistQuery('')}>
+                Clear
+              </button>
             )}
           </div>
 
@@ -174,11 +201,15 @@ export default function ArtistRelationships({
                     onClick={() => setSelectedArtistId(artist.id)}
                   >
                     <strong>{artist.name}</strong>{' '}
-                    <span className="sub">· {artist.primary_genre}</span>
+                    <span className="sub">
+                      · {artist.primary_genre}
+                    </span>
                   </button>
                 ))
               ) : (
-                <p className="empty">No artist matches that search.</p>
+                <p className="empty">
+                  No artist matches that search.
+                </p>
               )}
             </div>
 
@@ -188,41 +219,48 @@ export default function ArtistRelationships({
               {selectedArtist ? (
                 <>
                   <h2>{selectedArtist.name}</h2>
+
                   <p className="sub">
                     {selectedArtist.type} · {selectedArtist.primary_genre}
                   </p>
+
                   <p>
                     Active period: {selectedArtist.debut_year ?? '—'}–
                     {selectedArtist.latest_year ?? '—'}
                   </p>
+
                   <p>
                     Total works: {selectedArtist.total_works ?? 0} (
                     {selectedArtist.notable_works ?? 0} notable ·{' '}
                     {selectedArtist.notable_rate ?? 0}%)
                   </p>
+
                   <p>
                     Collaborators: {selectedArtist.collaborator_count ?? 0}
                   </p>
+
                   <p>
                     Influenced others: {selectedArtist.influenced_others ?? 0}
                   </p>
                 </>
               ) : (
-                <p className="empty">Select an artist to inspect details.</p>
+                <p className="empty">
+                  Select an artist to inspect details.
+                </p>
               )}
             </div>
           </div>
         </Card>
       </div>
 
-      {/* 4. Analisis Pengaruh & Kolaborasi Artis */}
+      {/* 4. Artist Influence & Collaboration Analysis */}
       <div className="grid-cards mt-4">
         <Card
           title="Top Influential Artists"
           sub="Influenced others · top 10 (click to inspect)"
         >
           {safeArtists.length > 0 ? (
-            <Bars
+            <LollipopChart
               items={safeArtists.slice(0, 10).map((artist) => [
                 String(artist.name),
                 Number(artist.influenced_others || 0),
@@ -230,7 +268,9 @@ export default function ArtistRelationships({
               onPick={handlePickArtistByName}
             />
           ) : (
-            <p className="empty">No matching artists found.</p>
+            <p className="empty">
+              No matching artists found.
+            </p>
           )}
         </Card>
 
@@ -239,7 +279,7 @@ export default function ArtistRelationships({
           sub="Number of collaborators · top 10 (click to inspect)"
         >
           {safeCollaborators.length > 0 ? (
-            <Bars
+            <DotPlot
               items={safeCollaborators.slice(0, 10).map((artist) => [
                 String(artist.name),
                 Number(artist.collaborator_count || 0),
@@ -247,60 +287,181 @@ export default function ArtistRelationships({
               onPick={handlePickArtistByName}
             />
           ) : (
-            <p className="empty">No collaborator data available.</p>
+            <p className="empty">
+              No collaborator data available.
+            </p>
           )}
         </Card>
 
+        {/* Sailor Shift Profile */}
         <Card
           title="Sailor Shift Profile"
-          sub="Artist selected for MC1 analysis"
+          sub="Artist profile and composition of recorded works"
         >
           <div
-            className="metrics mt-4"
             style={{
-              gridTemplateColumns: 'repeat(2,minmax(0,1fr))',
+              display: 'grid',
+              gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
+              gap: '20px',
+              marginTop: '20px',
+              alignItems: 'center',
             }}
           >
-            <div>
-              <p className="sub">Total works</p>
-              <strong>{sailorProfile.total_works ?? '—'}</strong>
+            {/* Profile statistics */}
+            <div
+              style={{
+                display: 'grid',
+                gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
+                gap: '20px 12px',
+              }}
+            >
+              <div>
+                <p className="sub">Total works</p>
+                <strong>{totalWorks.toLocaleString()}</strong>
+              </div>
+
+              <div>
+                <p className="sub">Notable works</p>
+                <strong>{notableWorks.toLocaleString()}</strong>
+              </div>
+
+              <div>
+                <p className="sub">Debut</p>
+                <strong>{sailorProfile.debut_year ?? '—'}</strong>
+              </div>
+
+              <div>
+                <p className="sub">Latest</p>
+                <strong>{sailorProfile.latest_year ?? '—'}</strong>
+              </div>
             </div>
 
-            <div>
-              <p className="sub">Notable works</p>
-              <strong>{sailorProfile.notable_works ?? '—'}</strong>
-            </div>
+            {/* Donut chart */}
+            <div
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: '16px',
+                flexWrap: 'wrap',
+              }}
+            >
+              <div
+                style={{
+                  width: '112px',
+                  height: '112px',
+                  borderRadius: '50%',
+                  background:
+                    totalWorks > 0
+                      ? `conic-gradient(
+                          #508bff 0% ${notablePercentage}%,
+                          #263247 ${notablePercentage}% 100%
+                        )`
+                      : '#263247',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  flexShrink: 0,
+                }}
+              >
+                <div
+                  style={{
+                    width: '76px',
+                    height: '76px',
+                    borderRadius: '50%',
+                    background: '#111827',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                  }}
+                >
+                  <strong style={{ fontSize: '20px' }}>
+                    {totalWorks.toLocaleString()}
+                  </strong>
 
-            <div>
-              <p className="sub">Debut</p>
-              <strong>{sailorProfile.debut_year ?? '—'}</strong>
-            </div>
+                  <span
+                    style={{
+                      fontSize: '10px',
+                      color: '#94a3b8',
+                    }}
+                  >
+                    Total works
+                  </span>
+                </div>
+              </div>
 
-            <div>
-              <p className="sub">Latest</p>
-              <strong>{sailorProfile.latest_year ?? '—'}</strong>
+              <div style={{ minWidth: '110px' }}>
+                <div
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '7px',
+                    marginBottom: '12px',
+                  }}
+                >
+                  <span
+                    style={{
+                      width: '9px',
+                      height: '9px',
+                      borderRadius: '50%',
+                      background: '#508bff',
+                    }}
+                  />
+
+                  <div>
+                    <p className="sub">Notable</p>
+                    <strong>{notablePercentage.toFixed(1)}%</strong>
+                  </div>
+                </div>
+
+                <div
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '7px',
+                  }}
+                >
+                  <span
+                    style={{
+                      width: '9px',
+                      height: '9px',
+                      borderRadius: '50%',
+                      background: '#263247',
+                    }}
+                  />
+
+                  <div>
+                    <p className="sub">Other works</p>
+                    <strong>{otherPercentage.toFixed(1)}%</strong>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </Card>
 
+        {/* Sailor Shift collaborators */}
         <Card
           title="Sailor Shift Collaborators"
-          sub="Collaboration count"
+          sub="Relative contribution of each collaborator"
         >
           {sailorCollaborators.length > 0 ? (
-            <Bars
+            <Treemap
               items={sailorCollaborators.slice(0, 10).map((artist) => [
                 String(artist.name),
                 Number(artist.count || 0),
               ])}
             />
           ) : (
-            <p className="empty">No Sailor Shift collaborators found.</p>
+            <p className="empty">
+              No Sailor Shift collaborators found.
+            </p>
           )}
         </Card>
       </div>
 
-      {/* 5. Analisis Pengaruh & Dampak Kolaborator Sailor Shift */}
+      {/* 5. Sailor Shift Impact Analysis */}
       <SailorImpactSection sailorData={data?.q1_sailor} />
     </>
   )

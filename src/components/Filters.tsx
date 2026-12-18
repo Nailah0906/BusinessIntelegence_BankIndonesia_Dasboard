@@ -27,41 +27,29 @@ export default function Filters({
   exportCsv
 }: Props) {
   return (
-    <>
-      <div className="toolbar filters">
-        <label className="search">
-          <Icon i={9} />
-          <input
-            aria-label="Search dashboard"
-            placeholder="Search artists, genres, labels, years…"
-            value={search}
-            onChange={e => setSearch(e.target.value)}
-          />
-        </label>
+    <div className="toolbar filters">
+      <Select
+        label="Release decade"
+        value={year}
+        onChange={setYear}
+        options={yearOptions}
+      />
 
-        <Select
-          label="Release decade"
-          value={year}
-          onChange={setYear}
-          options={yearOptions}
-        />
+      <Select
+        label="Genre"
+        value={genre}
+        onChange={setGenre}
+        options={[
+          'All genres',
+          ...genres.map(x => String(x.genre))
+        ]}
+      />
 
-        <Select
-          label="Genre"
-          value={genre}
-          onChange={setGenre}
-          options={[
-            'All genres',
-            ...genres.map(x => String(x.genre))
-          ]}
-        />
+      <button onClick={reset}>Reset</button>
 
-        <button onClick={reset}>Reset</button>
-
-        <button className="export" onClick={exportCsv}>
-          <Icon i={8} /> Export CSV
-        </button>
-      </div>
-    </>
+      <button className="export" onClick={exportCsv}>
+        <Icon i={8} /> Export CSV
+      </button>
+    </div>
   )
 }

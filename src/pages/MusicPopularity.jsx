@@ -1,8 +1,10 @@
 
 import {
   Card,
-  Bars,
   LineChart,
+  LollipopChart,
+  DotPlot,
+  Treemap,
 } from '../components/DashboardPrimitives'
 
 export default function MusicPopularity({
@@ -16,6 +18,7 @@ export default function MusicPopularity({
 
   const searchText = (search || '').trim().toLowerCase()
 
+  // Filter popular artists
   const popularArtists = popularData.filter(artist => {
     const matchesGenre =
       genre === 'All genres' ||
@@ -29,7 +32,8 @@ export default function MusicPopularity({
     return matchesGenre && matchesSearch
   })
 
-  const popularGenres = data.overview.genres
+  // Filter and rank popular genres
+  const popularGenres = (data.overview.genres || [])
     .filter(item => {
       const matchesGenre =
         genre === 'All genres' ||
@@ -48,13 +52,16 @@ export default function MusicPopularity({
     )
     .slice(0, 10)
 
+  // Filter yearly trend
   const yearlyTrend = (oceanus.yearly_trend || []).filter(item => {
     if (year === 'All years') return true
 
     const decade = Number(year.slice(0, 4))
+
     return Math.floor(Number(item.year) / 10) * 10 === decade
   })
 
+  // Filter influenced genres
   const influencedGenres = (oceanus.influenced_genres || [])
     .filter(item => {
       return (
@@ -79,6 +86,7 @@ export default function MusicPopularity({
 
   return (
     <>
+      {/* 1. Music Popularity Statistics */}
       <div className="metrics">
         {[
           [
@@ -106,30 +114,44 @@ export default function MusicPopularity({
             <div className="metric-top">
               <span>{name}</span>
             </div>
+
             <strong>{value}</strong>
             <p>{caption}</p>
           </div>
         ))}
       </div>
 
+      {/* 2. Section Heading */}
       <div className="section-label">
         <h2>Music Popularity Analysis</h2>
-        <span>Popularity and influence from the processed dataset</span>
+        <span>
+          Popularity and influence from the processed dataset
+        </span>
       </div>
 
+      {/* 3. Music Popularity Visualizations */}
       <div className="grid-cards">
+
+        {/* Lollipop Chart */}
         <Card
           title="Popular Genres"
           sub="Top genres by total songs and albums"
         >
-          <Bars
-            items={popularGenres.map(item => [
-              String(item.genre),
-              Number(item.total_works),
-            ])}
-          />
+          {popularGenres.length > 0 ? (
+            <LollipopChart
+              items={popularGenres.map(item => [
+                String(item.genre),
+                Number(item.total_works || 0),
+              ])}
+            />
+          ) : (
+            <p className="empty">
+              No genre data available for this filter.
+            </p>
+          )}
         </Card>
 
+        {/* Line Chart */}
         <Card
           title="Popularity Trends · Oceanus Folk"
           sub="Yearly releases in the Oceanus Folk analysis"
@@ -141,32 +163,46 @@ export default function MusicPopularity({
           />
         </Card>
 
+        {/* Dot Plot */}
         <Card
           title="Top Popular Artists"
           sub="Artists ranked in the prepared popularity list"
         >
-          <Bars
-            items={popularArtists.slice(0, 10).map(artist => [
-              String(artist.name),
-              Number(artist.total_works || 0),
-            ])}
-          />
+          {popularArtists.length > 0 ? (
+            <DotPlot
+              items={popularArtists.slice(0, 10).map(artist => [
+                String(artist.name),
+                Number(artist.total_works || 0),
+              ])}
+            />
+          ) : (
+            <p className="empty">
+              No popular artists match the current filter.
+            </p>
+          )}
         </Card>
 
+        {/* Treemap */}
         <Card
           title="Genre Influence"
-          sub="Genres influenced by Oceanus Folk"
+          sub="Relative contribution of genres influenced by Oceanus Folk"
         >
-          <Bars
-            items={influencedGenres.map(item => [
-              String(item.genre),
-              Number(item.count || 0),
-            ])}
-          />
+          {influencedGenres.length > 0 ? (
+            <Treemap
+              items={influencedGenres.map(item => [
+                String(item.genre),
+                Number(item.count || 0),
+              ])}
+            />
+          ) : (
+            <p className="empty">
+              No influenced genres available.
+            </p>
+          )}
         </Card>
       </div>
 
-      {/* Genre details table */}
+      {/* 4. Genre Details Table */}
       <section
         className="panel"
         style={{

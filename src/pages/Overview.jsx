@@ -17,6 +17,59 @@ export default function Overview({
   setSearch,
   setPage,
 }) {
+  // Menghitung total seluruh node
+  const totalNodes = Number(meta.total_nodes) || 0
+
+  // Menghitung posisi setiap bagian diagram
+  let currentPercentage = 0
+
+  const donutSegments = nodeCounts.map(([name, value], i) => {
+    const numericValue = Number(value) || 0
+
+    const percentage =
+      totalNodes > 0
+        ? (numericValue / totalNodes) * 100
+        : 0
+
+    const start = currentPercentage
+    const end = start + percentage
+
+    currentPercentage = end
+
+    // Posisi angka di tengah setiap irisan
+    const middleAngle = ((start + end) / 2) * 3.6 - 90
+    const radius = 108
+
+    const x =
+      150 + radius * Math.cos((middleAngle * Math.PI) / 180)
+
+    const y =
+      150 + radius * Math.sin((middleAngle * Math.PI) / 180)
+
+    return {
+      name,
+      value: numericValue,
+      percentage,
+      color: colors[i % colors.length],
+      x,
+      y,
+    }
+  })
+
+  const gradient = donutSegments
+    .map((segment, i) => {
+      let start = 0
+
+      for (let j = 0; j < i; j++) {
+        start += donutSegments[j].percentage
+      }
+
+      const end = start + segment.percentage
+
+      return `${segment.color} ${start}% ${end}%`
+    })
+    .join(', ')
+
   return (
     <>
       {/* 1. Main Statistics */}
@@ -72,64 +125,151 @@ export default function Overview({
       </div>
 
       <div className="grid-cards">
+
         {/* Entity Distribution */}
         <Card
           title="Entity Distribution"
           sub="Node counts by type"
         >
-          <div className="donut-row">
+          <div
+            className="donut-row"
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              gap: '36px',
+              flexWrap: 'wrap',
+              padding: '20px 8px',
+            }}
+          >
+            {/* BIG DONUT CHART */}
             <div
-              className="donut"
               style={{
-                background: `conic-gradient(
-                  ${nodeCounts
-                    .map((x, i) => {
-                      const start =
-                        (nodeCounts
-                          .slice(0, i)
-                          .reduce((s, a) => s + a[1], 0) /
-                          meta.total_nodes) *
-                        100
-
-                      const end =
-                        (nodeCounts
-                          .slice(0, i + 1)
-                          .reduce((s, a) => s + a[1], 0) /
-                          meta.total_nodes) *
-                        100
-
-                      return `${colors[i]} ${start}% ${end}%`
-                    })
-                    .join(',')}
-                )`,
+                position: 'relative',
+                width: '300px',
+                height: '300px',
+                minWidth: '300px',
+                flexShrink: 0,
               }}
             >
-              <div className="donut-center">
-                <strong>
-                  {meta.total_nodes.toLocaleString()}
-                </strong>
-                <span>Entities</span>
+              <div
+                className="donut"
+                style={{
+                  width: '300px',
+                  height: '300px',
+                  borderRadius: '50%',
+                  background: `conic-gradient(${gradient})`,
+                  position: 'relative',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  boxShadow: '0 0 35px rgba(59, 130, 246, 0.12)',
+                }}
+              >
+                {/* Donut Hole */}
+                <div
+                  className="donut-center"
+                  style={{
+                    position: 'absolute',
+                    width: '166px',
+                    height: '166px',
+                    borderRadius: '50%',
+                    background: '#0B1424',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    zIndex: 2,
+                  }}
+                >
+                  <strong
+                    style={{
+                      fontSize: '32px',
+                      fontWeight: 800,
+                      letterSpacing: '-1px',
+                    }}
+                  >
+                    {totalNodes.toLocaleString()}
+                  </strong>
+
+                  <span
+                    style={{
+                      fontSize: '13px',
+                      color: '#94A3B8',
+                      marginTop: '4px',
+                    }}
+                  >
+                    Total Entities
+                  </span>
+                </div>
               </div>
+
+              {/* NUMBER LABELS ON DONUT */}
+              {donutSegments.map((segment) => (
+                <div
+                  key={segment.name}
+                  title={`${segment.name}: ${segment.value.toLocaleString()}`}
+                  style={{
+                    position: 'absolute',
+                    left: `${segment.x}px`,
+                    top: `${segment.y}px`,
+                    transform: 'translate(-50%, -50%)',
+                    zIndex: 3,
+                    background: 'rgba(10, 20, 37, 0.85)',
+                    color: '#FFFFFF',
+                    border: `1px solid ${segment.color}`,
+                    borderRadius: '7px',
+                    padding: '4px 7px',
+                    fontSize: '11px',
+                    fontWeight: 800,
+                    whiteSpace: 'nowrap',
+                    boxShadow: '0 2px 8px rgba(0,0,0,0.3)',
+                    pointerEvents: 'none',
+                  }}
+                >
+                  {segment.value.toLocaleString()}
+                </div>
+              ))}
             </div>
 
-            <div className="donut-legend">
-              {nodeCounts.map(([name, value], i) => (
+            {/* LEGEND */}
+            <div
+              className="donut-legend"
+              style={{
+                flex: '1',
+                minWidth: '190px',
+                maxWidth: '280px',
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '15px',
+              }}
+            >
+              {donutSegments.map((segment) => (
                 <div
                   className="donut-legend-item"
-                  key={name}
+                  key={segment.name}
+                  style={{
+                    display: 'grid',
+                    gridTemplateColumns: '12px 1fr auto',
+                    alignItems: 'center',
+                    gap: '10px',
+                  }}
                 >
                   <i
                     style={{
-                      background: colors[i],
+                      background: segment.color,
+                      width: '11px',
+                      height: '11px',
+                      borderRadius: '3px',
                     }}
                   />
 
                   <span className="donut-legend-name">
-                    {name}
+                    {segment.name}
                   </span>
 
                   <strong>
-                    {Number(value).toLocaleString()}
+                    {segment.value.toLocaleString()}
                   </strong>
                 </div>
               ))}

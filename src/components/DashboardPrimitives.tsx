@@ -1,3 +1,4 @@
+
 import { useState, type ReactNode } from 'react'
 import { nodeTypes, typeLabels, colors } from '../dashboardConstants'
 import type { Obj } from '../dashboardConstants'
@@ -6,7 +7,7 @@ export { pages, titles, nodeTypes, typeLabels, colors } from '../dashboardConsta
 
 const iconPaths = [
   'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
-  'M6 6l12 12M6 18L18 6M3 6a3 3 0 1 0 6 0 3 3 0 1 0-6 0M15 18a3 3 0 1 0 6 0 3 3 0 1 0-6 0',
+  'M6 6l12 12M6 18L18 6M3 6a3 3 0 1 0 6 0 3 3 0 1 0-6 0M15 18a3 3 0 1 0 6 0 3 3 0 1 0 6 0',
   'M3 17l5-5 4 3 8-10M15 5h5v5',
   'M3 21h18M5 21V8l7-5 7 5v13M9 11v2m6-2v2m-6 3v2m6-2v2',
   'M4 7h16M4 17h16M8 4v6m8 4v6',
@@ -17,7 +18,13 @@ const iconPaths = [
   'M10 4a6 6 0 1 0 0 12 6 6 0 1 0 0-12m5 11 5 5'
 ]
 
-export function Icon({ i, size = 18 }: { i: number; size?: number }) {
+export function Icon({
+  i,
+  size = 18
+}: {
+  i: number
+  size?: number
+}) {
   return (
     <svg
       width={size}
@@ -77,6 +84,7 @@ export function Select({
   )
 }
 
+// Horizontal bar chart
 export function Bars({
   items,
   onPick
@@ -84,33 +92,332 @@ export function Bars({
   items: [string, number][]
   onPick?: (s: string) => void
 }) {
-  const max = Math.max(1, ...items.map(x => x[1]))
+  const max = Math.max(1, ...items.map(x => Number(x[1])))
 
   return (
-    <div className="bars">
+    <div
+      className="bars"
+      style={{
+        display: 'flex',
+        flexDirection: 'column',
+        gap: '12px',
+      }}
+    >
       {items.map(([name, n], i) => (
         <button
           key={name}
           disabled={!onPick}
           onClick={() => onPick?.(name)}
           title={`${name}: ${n}`}
+          style={{
+            display: 'grid',
+            gridTemplateColumns: '150px minmax(0, 1fr) 36px',
+            alignItems: 'center',
+            columnGap: '8px',
+            width: '100%',
+            minWidth: 0,
+            padding: 0,
+            border: 'none',
+            background: 'transparent',
+            textAlign: 'left',
+            cursor: onPick ? 'pointer' : 'default',
+            color: 'inherit',
+          }}
         >
-          <span>{name}</span>
-          <i>
+          <span
+            style={{
+              display: 'block',
+              width: '150px',
+              minWidth: 0,
+              overflow: 'hidden',
+              whiteSpace: 'nowrap',
+              textOverflow: 'ellipsis',
+            }}
+          >
+            {name}
+          </span>
+
+          <i
+            style={{
+              display: 'block',
+              width: '100%',
+              minWidth: 0,
+              height: '7px',
+              background: '#202d43',
+              borderRadius: '10px',
+              overflow: 'hidden',
+            }}
+          >
             <b
               style={{
-                width: `${(n / max) * 100}%`,
-                background: i === 0 ? '#508bff' : undefined
+                display: 'block',
+                height: '100%',
+                width: `${(Number(n) / max) * 100}%`,
+                background: i === 0 ? '#508bff' : undefined,
+                borderRadius: '10px',
               }}
             />
           </i>
-          <strong>{n.toLocaleString()}</strong>
+
+          <strong
+            style={{
+              display: 'block',
+              width: '36px',
+              textAlign: 'right',
+              fontVariantNumeric: 'tabular-nums',
+            }}
+          >
+            {Number(n).toLocaleString()}
+          </strong>
         </button>
       ))}
     </div>
   )
 }
 
+// Lollipop Chart: compare influence scores
+export function LollipopChart({
+  items,
+  onPick,
+}: {
+  items: [string, number][]
+  onPick?: (name: string) => void
+}) {
+  const max = Math.max(1, ...items.map(x => Number(x[1])))
+
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '15px' }}>
+      {items.map(([name, value], i) => {
+        const percentage = (Number(value) / max) * 100
+
+        return (
+          <button
+            key={name}
+            onClick={() => onPick?.(name)}
+            disabled={!onPick}
+            title={`${name}: ${value}`}
+            style={{
+              display: 'grid',
+              gridTemplateColumns: '150px minmax(0, 1fr) 40px',
+              alignItems: 'center',
+              gap: '10px',
+              border: 'none',
+              background: 'transparent',
+              color: 'inherit',
+              textAlign: 'left',
+              cursor: onPick ? 'pointer' : 'default',
+              padding: 0,
+              width: '100%',
+            }}
+          >
+            <span style={{
+              overflow: 'hidden',
+              textOverflow: 'ellipsis',
+              whiteSpace: 'nowrap',
+            }}>
+              {name}
+            </span>
+
+            <div style={{
+              height: '2px',
+              background: '#263247',
+              position: 'relative',
+            }}>
+              <span style={{
+                position: 'absolute',
+                left: `${percentage}%`,
+                top: '50%',
+                transform: 'translate(-50%, -50%)',
+                width: '11px',
+                height: '11px',
+                borderRadius: '50%',
+                background: i === 0 ? '#508bff' : '#8ba9d9',
+                boxShadow: '0 0 0 3px #508bff22',
+              }} />
+            </div>
+
+            <strong style={{ textAlign: 'right' }}>
+              {Number(value).toLocaleString()}
+            </strong>
+          </button>
+        )
+      })}
+    </div>
+  )
+}
+
+// Cleveland Dot Plot: compare collaboration counts
+export function DotPlot({
+  items,
+  onPick,
+}: {
+  items: [string, number][]
+  onPick?: (name: string) => void
+}) {
+  const max = Math.max(1, ...items.map(x => Number(x[1])))
+
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '15px' }}>
+      {items.map(([name, value], i) => {
+        const percentage = (Number(value) / max) * 100
+
+        return (
+          <button
+            key={name}
+            disabled={!onPick}
+            onClick={() => onPick?.(name)}
+            title={`${name}: ${value}`}
+            style={{
+              display: 'grid',
+              gridTemplateColumns: '150px minmax(0, 1fr) 40px',
+              alignItems: 'center',
+              gap: '10px',
+              border: 'none',
+              background: 'transparent',
+              color: 'inherit',
+              textAlign: 'left',
+              cursor: onPick ? 'pointer' : 'default',
+              padding: 0,
+              width: '100%',
+            }}
+          >
+            <span style={{
+              overflow: 'hidden',
+              textOverflow: 'ellipsis',
+              whiteSpace: 'nowrap',
+            }}>
+              {name}
+            </span>
+
+            <div style={{
+              height: '24px',
+              position: 'relative',
+              background: 'linear-gradient(to bottom, transparent 48%, #263247 49%, #263247 51%, transparent 52%)',
+            }}>
+              {[0, 25, 50, 75, 100].map(tick => (
+                <span
+                  key={tick}
+                  style={{
+                    position: 'absolute',
+                    left: `${tick}%`,
+                    top: '3px',
+                    height: '18px',
+                    borderLeft: '1px solid #263247',
+                  }}
+                />
+              ))}
+
+              <span style={{
+                position: 'absolute',
+                left: `${percentage}%`,
+                top: '50%',
+                transform: 'translate(-50%, -50%)',
+                width: '10px',
+                height: '10px',
+                borderRadius: '50%',
+                background: i === 0 ? '#508bff' : '#8ba9d9',
+                border: '2px solid #0b1120',
+                boxSizing: 'content-box',
+              }} />
+            </div>
+
+            <strong style={{ textAlign: 'right' }}>
+              {Number(value).toLocaleString()}
+            </strong>
+          </button>
+        )
+      })}
+    </div>
+  )
+}
+
+// Treemap-style proportional blocks for collaborators
+export function Treemap({
+  items,
+}: {
+  items: [string, number][]
+}) {
+  const validItems = items
+    .filter(([, value]) => Number(value) > 0)
+    .sort((a, b) => Number(b[1]) - Number(a[1]))
+
+  const total = validItems.reduce(
+    (sum, item) => sum + Number(item[1]),
+    0
+  )
+
+  if (!validItems.length || total === 0) {
+    return <p className="empty">No collaborator data available.</p>
+  }
+
+  const shades = [
+    '#508bff',
+    '#3974d8',
+    '#315fae',
+    '#274c89',
+    '#607fae',
+    '#7795bf',
+    '#3e638f',
+    '#4d719e',
+    '#829ab9',
+    '#35577e',
+  ]
+
+  return (
+    <div
+      style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(4, minmax(0, 1fr))',
+        gridAutoRows: '85px',
+        gridAutoFlow: 'dense',
+        gap: '5px',
+      }}
+    >
+      {validItems.slice(0, 10).map(([name, value], i) => {
+        const percentage = (Number(value) / total) * 100
+        const span = percentage >= 25 ? 2 : 1
+
+        return (
+          <div
+            key={name}
+            title={`${name}: ${value} (${percentage.toFixed(1)}%)`}
+            style={{
+              gridColumn: `span ${span}`,
+              background: shades[i % shades.length],
+              borderRadius: '8px',
+              padding: '10px',
+              display: 'flex',
+              flexDirection: 'column',
+              justifyContent: 'space-between',
+              minWidth: 0,
+              overflow: 'hidden',
+            }}
+          >
+            <strong style={{
+              fontSize: '12px',
+              overflow: 'hidden',
+              textOverflow: 'ellipsis',
+              whiteSpace: 'nowrap',
+            }}>
+              {name}
+            </strong>
+
+            <div>
+              <strong style={{ fontSize: '17px' }}>
+                {Number(value).toLocaleString()}
+              </strong>
+              <div style={{ fontSize: '10px', opacity: 0.8 }}>
+                {percentage.toFixed(1)}%
+              </div>
+            </div>
+          </div>
+        )
+      })}
+    </div>
+  )
+}
+
+// Line chart: show trends over time
 export function LineChart({
   items,
   valueKey = 'total',
@@ -185,6 +492,7 @@ export function LineChart({
   )
 }
 
+// Interactive knowledge graph
 export function Graph({
   nodes,
   links
@@ -192,9 +500,10 @@ export function Graph({
   nodes: Obj[]
   links: Obj[]
 }) {
-  const [picked, setPicked] = useState<number>(
-    nodes.find(n => n.role === 'focus')?.id ?? nodes[0]?.id
-  )
+  const focusNode = nodes.find(n => n.role === 'focus') ?? nodes[0]
+  const focusId = focusNode?.id
+
+  const [picked, setPicked] = useState<number>(focusId)
   const [q, setQ] = useState('')
 
   const center = nodes.find(n => n.id === picked)
@@ -213,19 +522,36 @@ export function Graph({
     e => e.source === picked || e.target === picked
   )
 
+  const otherNodes = visible.filter(
+    n => n.id !== focusId && n.id !== picked
+  )
+
   const positions = new Map(
-    visible.map((n, i) => {
+    visible.map(n => {
+      if (n.id === focusId) {
+        return [n.id, [260, 165]]
+      }
+
+      if (n.id === picked) {
+        return [n.id, [535, 165]]
+      }
+
+      const i = otherNodes.findIndex(x => x.id === n.id)
       const a = i * 2.39996
-      const r = 20 + Math.sqrt(i / Math.max(1, visible.length)) * 130
+      const r =
+        55 + Math.sqrt((i + 1) / Math.max(1, otherNodes.length)) * 95
 
       return [
         n.id,
-        n.id === picked
-          ? [310, 165]
-          : [310 + Math.cos(a) * r * 1.55, 165 + Math.sin(a) * r]
+        [
+          260 + Math.cos(a) * r * 1.3,
+          165 + Math.sin(a) * r
+        ]
       ]
     })
   )
+
+  const availableTypes = [...new Set(nodes.map(n => n.type))]
 
   return (
     <Card
@@ -249,6 +575,13 @@ export function Graph({
             aria-label="Sailor Shift ego network"
           >
             {edges.map((e, i) => {
+              if (
+                picked !== focusId &&
+                (e.source === picked || e.target === picked)
+              ) {
+                return null
+              }
+
               const a = positions.get(e.source)
               const b = positions.get(e.target)
 
@@ -272,6 +605,8 @@ export function Graph({
             {visible.map(n => {
               const p = positions.get(n.id)!
               const type = nodeTypes.indexOf(n.type)
+              const isSelected = n.id === picked
+              const isFocus = n.id === focusId
 
               return (
                 <g
@@ -279,6 +614,7 @@ export function Graph({
                   role="button"
                   tabIndex={0}
                   aria-label={`Select ${n.name}`}
+                  style={{ cursor: 'pointer' }}
                   onClick={() => setPicked(n.id)}
                   onKeyDown={e => {
                     if (e.key === 'Enter' || e.key === ' ') {
@@ -294,24 +630,46 @@ export function Graph({
                     fill="transparent"
                   />
 
+                  {isSelected && (
+                    <circle
+                      cx={p[0]}
+                      cy={p[1]}
+                      r="19"
+                      fill="none"
+                      stroke="#ff4d8d"
+                      strokeWidth="3"
+                    />
+                  )}
+
                   <circle
                     cx={p[0]}
                     cy={p[1]}
-                    r={n.id === picked ? 13 : 7}
-                    fill={colors[Math.max(0, type)]}
-                    stroke={n.id === picked ? 'white' : '#0b1120'}
-                    strokeWidth="2"
+                    r={isSelected ? 12 : isFocus ? 10 : 7}
+                    fill={
+                      isSelected
+                        ? '#ff4d8d'
+                        : colors[Math.max(0, type)]
+                    }
+                    stroke={isSelected ? '#ffffff' : '#0b1120'}
+                    strokeWidth={isSelected ? 3 : 2}
                   />
 
                   <title>
                     {n.name} · {n.type}
                   </title>
 
-                  {(n.id === picked || n.role === 'focus') && (
+                  {isSelected && (
                     <text
                       x={p[0]}
-                      y={p[1] + 24}
+                      y={p[1] + 30}
                       textAnchor="middle"
+                      fill="#ff8ab5"
+                      fontSize="12"
+                      fontWeight="600"
+                      paintOrder="stroke"
+                      stroke="#0b1120"
+                      strokeWidth="4"
+                      strokeLinejoin="round"
                     >
                       {n.name}
                     </text>
@@ -328,6 +686,7 @@ export function Graph({
           {center ? (
             <>
               <h2>{center.name}</h2>
+
               <p className="sub">
                 {typeLabels[center.type] || center.type} · {related.length} connections
               </p>
@@ -347,7 +706,10 @@ export function Graph({
                 const n = nodeById.get(id)
 
                 return n ? (
-                  <button key={i} onClick={() => setPicked(id)}>
+                  <button
+                    key={i}
+                    onClick={() => setPicked(id)}
+                  >
                     {n.name} <span className="sub">· {e.relation}</span>
                   </button>
                 ) : null
@@ -360,12 +722,20 @@ export function Graph({
       </div>
 
       <div className="legend flex flex-wrap gap-4">
-        {nodeTypes.map((t, i) => (
-          <span key={t}>
-            <i style={{ background: colors[i] }} />
-            {typeLabels[t]}
-          </span>
-        ))}
+        {availableTypes.map(t => {
+          const colorIndex = nodeTypes.indexOf(t)
+
+          return (
+            <span key={t}>
+              <i
+                style={{
+                  background: colors[Math.max(0, colorIndex)]
+                }}
+              />
+              {typeLabels[t] || t}
+            </span>
+          )
+        })}
       </div>
     </Card>
   )
